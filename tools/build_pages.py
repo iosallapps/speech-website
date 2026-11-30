@@ -12,7 +12,7 @@ sys.path.insert(0, str(LEGAL))
 import content as legal
 SITE = "https://sayloudapp.com"
 V = "20261130c"
-EMAIL = "iosallapps@gmail.com"
+EMAIL = "iosallapps@icloud.com"
 UPDATED = "November 30, 2026"
 
 APPS = {

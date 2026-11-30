@@ -3,7 +3,7 @@
 Every fact here was checked against the app code (Apps/<app>/Resources/PrivacyInfo.xcprivacy, Config/<app>.xcconfig
 permission prompts, Shared/Core/Services). Change a fact only after checking the code again."""
 
-EMAIL = "iosallapps@gmail.com"
+EMAIL = "iosallapps@icloud.com"
 UPDATED = "November 30, 2026"
 OPERATOR = "Visto Apps is the brand of Darius Cirjan"
 
