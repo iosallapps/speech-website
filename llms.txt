@@ -11,7 +11,7 @@ Live transcription and audio or video file transcription on the device (Apple sp
 ## Sayloud: Teleprompter
 A teleprompter whose script follows your voice (on-device speech recognition) or scrolls at a set pace, with recording from the front camera saved to Photos, a countdown, mirroring for prompter glass, a reading line, text size, a scripts library and keyboard control. Free with ads and two sessions a month; a plan removes ads and the session limit. App Store: https://apps.apple.com/app/id6840685000
 
-Plans in each app: weekly, monthly or yearly subscription, or a one-time lifetime purchase. A plan applies only to the app it was bought in. All three need iOS 18 or later. Each app has its own Privacy Policy and Terms of Use.
+Plans in each app: weekly, monthly or yearly subscription, or a one-time lifetime purchase. A plan applies only to the app it was bought in. All three need iOS 18 or later. Each app has its own Support page, Privacy Policy and Terms of Use. On the Home Screen the apps are called Sayloud TTS, Sayloud STT and Sayloud Cue.
 
 ## For organizations
 Organizations buy seats of the three apps through Apple Business Manager or Apple School Manager and assign them with their MDM. Volume discounts from 11 seats; education pricing for verified schools. Managed app configuration (AppConfig) keys, both Boolean: disableAds (no ads, no consent form, no tracking prompt) and disableAnalytics (no analytics or crash reports leave the device).
@@ -23,11 +23,14 @@ Organizations buy seats of the three apps through Apple Business Manager or Appl
 - [Sayloud: Text to Speech](https://sayloudapp.com/text-to-speech/)
 - [Sayloud: Speech to Text](https://sayloudapp.com/speech-to-text/)
 - [Sayloud: Teleprompter](https://sayloudapp.com/teleprompter/)
-- [Support](https://sayloudapp.com/support.html)
+- [Support chooser, all three apps](https://sayloudapp.com/support.html)
+- [Sayloud: Text to Speech Support](https://sayloudapp.com/text-to-speech/support/)
 - [Sayloud: Text to Speech Privacy Policy](https://sayloudapp.com/text-to-speech/privacy/)
 - [Sayloud: Text to Speech Terms of Use](https://sayloudapp.com/text-to-speech/terms/)
+- [Sayloud: Speech to Text Support](https://sayloudapp.com/speech-to-text/support/)
 - [Sayloud: Speech to Text Privacy Policy](https://sayloudapp.com/speech-to-text/privacy/)
 - [Sayloud: Speech to Text Terms of Use](https://sayloudapp.com/speech-to-text/terms/)
+- [Sayloud: Teleprompter Support](https://sayloudapp.com/teleprompter/support/)
 - [Sayloud: Teleprompter Privacy Policy](https://sayloudapp.com/teleprompter/privacy/)
 - [Sayloud: Teleprompter Terms of Use](https://sayloudapp.com/teleprompter/terms/)
 - [Privacy Policy chooser, all three apps](https://sayloudapp.com/privacy.html)
