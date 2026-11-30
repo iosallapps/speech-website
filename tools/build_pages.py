@@ -11,25 +11,25 @@ LEGAL = ROOT / "tools" / "legal"
 sys.path.insert(0, str(LEGAL))
 import content as legal
 SITE = "https://sayloudapp.com"
-V = "20261130a"
+V = "20261130b"
 EMAIL = "iosallapps@gmail.com"
 UPDATED = "November 30, 2026"
 
 APPS = {
     "tts": dict(slug="text-to-speech", name="Sayloud: Text to Speech", short="Text to Speech", id="6832241608",
-                icon="tts", tint="tint-tts", kicker="Read aloud",
+                icon="tts", tint="app-tts", home="Sayloud TTS", art_alt="A black square studio speaker with glowing blue sound bars.", kicker="Read aloud",
                 hero="Hear anything you would rather not read.",
                 bullets=["PDFs, EPUBs, web pages and photographed pages",
                          "Natural voices that work offline, speed up to 4x, sleep timer",
                          "Lock Screen controls and a library with folders"]),
     "stt": dict(slug="speech-to-text", name="Sayloud: Speech to Text", short="Speech to Text", id="6840684756",
-                icon="stt", tint="tint-stt", kicker="Transcribe",
+                icon="stt", tint="app-stt", home="Sayloud STT", art_alt="A black studio microphone with a mint green ring.", kicker="Transcribe",
                 hero="Say it. Get the text.",
                 bullets=["Live dictation, transcribed on your device",
                          "Audio and video files to text, with SRT and WebVTT export",
                          "Edit, copy and share, and tidy up with Apple Intelligence where available"]),
     "prompter": dict(slug="teleprompter", name="Sayloud: Teleprompter", short="Teleprompter", id="6840685000",
-                     icon="prompter", tint="tint-prompter", kicker="Read to camera",
+                     icon="prompter", tint="app-prompter", home="Sayloud Cue", art_alt="A black teleprompter on a tripod with amber lines of text on its glass.", kicker="Read to camera",
                      hero="Look at the lens. Your script follows your voice.",
                      bullets=["Voice follow scrolling, on your device",
                               "Record with the front camera, saved to Photos",
@@ -109,12 +109,37 @@ def faq_ld(faqs):
 
 ORG = {"@type": "Organization", "@id": "https://vistoapps.com/#org", "name": "Visto Apps", "url": "https://vistoapps.com", "email": EMAIL}
 
-def head(title, desc, path, og_title=None, og_image="/og-image.png", og_alt="The three Sayloud app icons: sound bars, a microphone and a teleprompter, in clear glass.", ld=(), preload=None, app_id=None):
+FAMILY_OG_ALT = "The three Sayloud objects: a black speaker with blue light, a microphone with a mint ring and a teleprompter with amber text lines."
+THEME = {None: ("#f5f5f7", "#0b0b0c")}
+
+def obj_img(a, sizes, alt="", eager=False, width=600):
+    """The app's object art, 600 and 1200 px WebP, transparent."""
+    k = APPS[a]["icon"]
+    load = ' fetchpriority="high"' if eager else ' loading="lazy"'
+    return (f'<img src="/img/obj-{k}-600.webp" srcset="/img/obj-{k}-600.webp 600w, /img/obj-{k}-1200.webp 1200w" '
+            f'sizes="{sizes}" alt="{esc(alt)}" width="{width}" height="{width}" decoding="async"{load}>')
+
+def head(title, desc, path, og_title=None, og_image="/img/og-sayloud.jpg", og_alt=FAMILY_OG_ALT, ld=(), preload=None, app_id=None, a=None):
     url = SITE + path
     og_title = og_title or title
     lds = "".join(f'<script type="application/ld+json">\n{json.dumps(x, indent=1, ensure_ascii=False)}\n</script>\n' for x in ld)
-    pre = f'<link rel="preload" href="{preload}" as="image" fetchpriority="high">\n' if preload else ""
+    if isinstance(preload, tuple):
+        src, srcset, sizes = preload
+        pre = f'<link rel="preload" as="image" href="{src}" imagesrcset="{srcset}" imagesizes="{sizes}" fetchpriority="high">\n'
+    else:
+        pre = f'<link rel="preload" href="{preload}" as="image" fetchpriority="high">\n' if preload else ""
     itunes = f'<meta name="apple-itunes-app" content="app-id={app_id}">\n' if app_id else ""
+    if a:
+        k = APPS[a]["icon"]
+        icons = (f'<link rel="icon" type="image/png" sizes="32x32" href="/img/{k}-favicon-32.png">\n'
+                 f'<link rel="icon" type="image/png" sizes="16x16" href="/img/{k}-favicon-16.png">\n'
+                 f'<link rel="apple-touch-icon" sizes="180x180" href="/img/{k}-touch-180.png">\n')
+        site_name, web_title = APPS[a]["name"], APPS[a]["home"]
+    else:
+        icons = ('<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">\n'
+                 '<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">\n'
+                 '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">\n')
+        site_name, web_title = "Sayloud", "Sayloud"
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -128,14 +153,11 @@ def head(title, desc, path, og_title=None, og_image="/og-image.png", og_alt="The
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#eceef1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#08090b" media="(prefers-color-scheme: dark)">
-<meta name="apple-mobile-web-app-title" content="Sayloud">
-{itunes}<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Sayloud">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="{esc(web_title)}">
+{itunes}{icons}<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(site_name)}">
 <meta property="og:title" content="{esc(og_title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
@@ -152,65 +174,116 @@ def head(title, desc, path, og_title=None, og_image="/og-image.png", og_alt="The
 {lds}</head>
 '''
 
-def header(current=None):
-    items = [("/text-to-speech/", "Text to Speech", "tts"), ("/speech-to-text/", "Speech to Text", "stt"),
-             ("/teleprompter/", "Teleprompter", "prompter"), ("/support.html", "Support", "support")]
-    lis = "".join(f'<li><a href="{h}"{CUR if k == current else ""}>{t}</a></li>' for h, t, k in items)
-    return f'''<body>
+MENU_BTN = ('<button class="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">'
+            '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+            'aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>')
+
+def header(current=None, a=None):
+    """Family header (Sayloud mark, the three apps, Support) or, with a, the app's own header:
+    its icon and name, Overview, Support, Privacy, Terms and a way back to the family page."""
+    if a:
+        d = APPS[a]
+        base = f"/{d['slug']}/"
+        items = [(base, "Overview", "overview"), (base + "support/", "Support", "support"),
+                 (base + "privacy/", "Privacy", "privacy"), (base + "terms/", "Terms", "terms")]
+        lis = "".join(f'<li><a href="{h}"{CUR if k == current else ""}>{t}</a></li>' for h, t, k in items)
+        lis += '<li class="nav-family"><a href="/">All Sayloud apps</a></li>'
+        brand = (f'<a href="{base}" class="logo" aria-label="{esc(d["name"])}, overview">'
+                 f'<img class="logo-icon" src="/img/{d["icon"]}-160.webp" alt="" width="30" height="30">'
+                 f'<span class="logo-name"><span class="logo-family">Sayloud </span>{d["short"]}</span></a>')
+        cta = f'<a class="btn-header" href="{store_url(a)}" rel="noopener">Get the app</a>'
+        body_cls = f' class="{d["tint"]}"'
+        nav_label = f'{d["short"]}'
+    else:
+        items = [("/text-to-speech/", "Text to Speech", "tts"), ("/speech-to-text/", "Speech to Text", "stt"),
+                 ("/teleprompter/", "Teleprompter", "prompter"), ("/support.html", "Support", "support")]
+        lis = "".join(f'<li><a href="{h}"{CUR if k == current else ""}>{t}</a></li>' for h, t, k in items)
+        brand = f'<a href="/" class="logo" aria-label="Sayloud home">{LOGO}Sayloud</a>'
+        cta, body_cls, nav_label = "", "", "Main"
+    return f'''<body{body_cls}>
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="site">
   <div class="container">
-    <a href="/" class="logo" aria-label="Sayloud home">{LOGO}Sayloud</a>
-    <button class="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav aria-label="Main">
-      <ul class="nav-links glass" id="site-nav">{lis}</ul>
+    {brand}
+    {MENU_BTN}
+    <nav aria-label="{nav_label}">
+      <ul class="nav-links" id="site-nav">{lis}</ul>
     </nav>
+    {cta}
   </div>
 </header>
 '''
 
 def footer(a=None):
-    priv, terms = (f"/{APPS[a]['slug']}/privacy/", f"/{APPS[a]['slug']}/terms/") if a else ("/privacy.html", "/terms.html")
-    help_link = f"/{APPS[a]['slug']}/#help" if a else "/support.html"
-    legal_title = f"Legal: {APPS[a]['short']}" if a else "Legal"
+    year = "© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved."
+    if a:
+        d = APPS[a]
+        base = f"/{d['slug']}/"
+        others = "".join(f'<li><a href="/{APPS[o]["slug"]}/">{APPS[o]["name"]}</a></li>' for o in ORDER if o != a)
+        cols = f'''<div class="footer-section">
+        <p class="footer-brand"><img src="/img/{d['icon']}-160.webp" alt="" width="32" height="32" loading="lazy">{d['name']}</p>
+        <p>{d['hero']} For iPhone and iPad.</p>
+        {store_btn(a)}
+      </div>
+      <div class="footer-section">
+        <h4>{d['short']}</h4>
+        <ul>
+          <li><a href="{base}">Overview</a></li>
+          <li><a href="{base}support/">Support</a></li>
+          <li><a href="{base}privacy/">Privacy Policy</a></li>
+          <li><a href="{base}terms/">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+          <li><a href="{base}support/#purchases">Restore or cancel a plan</a></li>
+          <li><a href="{base}support/#privacy">Your data</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Sayloud</h4>
+        <ul>
+          <li><a href="/">All Sayloud apps</a></li>
+          {others}
+          <li><a href="/business/">For Business</a></li>
+          <li><a href="/education/">For Education</a></li>
+        </ul>
+      </div>'''
+        cls = "footer-content"
+    else:
+        per_app = "".join(f'''
+      <div class="footer-section">
+        <h4>{APPS[k]['short']}</h4>
+        <ul>
+          <li><a href="/{APPS[k]['slug']}/">Overview<span class="visually-hidden">: {APPS[k]['name']}</span></a></li>
+          <li><a href="/{APPS[k]['slug']}/support/">Support<span class="visually-hidden">: {APPS[k]['name']}</span></a></li>
+          <li><a href="/{APPS[k]['slug']}/privacy/">Privacy Policy<span class="visually-hidden">: {APPS[k]['name']}</span></a></li>
+          <li><a href="/{APPS[k]['slug']}/terms/">Terms of Use<span class="visually-hidden">: {APPS[k]['name']}</span></a></li>
+        </ul>
+      </div>''' for k in ORDER)
+        cols = f'''<div class="footer-section">
+        <p class="footer-brand">{LOGO}Sayloud</p>
+        <p>Three apps for iPhone and iPad: text to speech, speech to text and a teleprompter.</p>
+      </div>{per_app}
+      <div class="footer-section">
+        <h4>Sayloud</h4>
+        <ul>
+          <li><a href="/business/">For Business</a></li>
+          <li><a href="/education/">For Education</a></li>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+        </ul>
+      </div>'''
+        cls = "footer-content cols-5"
     return f'''<footer class="site">
   <div class="container">
-    <div class="footer-content">
-      <div class="footer-section">
-        <h3>Sayloud</h3>
-        <p>Three apps for iPhone and iPad: text to speech, speech to text and a teleprompter.</p>
-      </div>
-      <div class="footer-section">
-        <h4>Apps</h4>
-        <ul>
-          <li><a href="/text-to-speech/">Sayloud: Text to Speech</a></li>
-          <li><a href="/speech-to-text/">Sayloud: Speech to Text</a></li>
-          <li><a href="/teleprompter/">Sayloud: Teleprompter</a></li>
-          <li><a href="/business/">Sayloud for Business</a></li>
-          <li><a href="/education/">Sayloud for Education</a></li>
-        </ul>
-      </div>
-      <div class="footer-section">
-        <h4>{legal_title}</h4>
-        <ul>
-          <li><a href="{priv}">Privacy Policy</a></li>
-          <li><a href="{terms}">Terms of Use</a></li>
-        </ul>
-      </div>
-      <div class="footer-section">
-        <h4>Support</h4>
-        <ul>
-          <li><a href="{help_link}">Help</a></li>
-          <li><a href="/support.html">Help Center</a></li>
-          <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-          <li><a href="https://vistoapps.com/apps.html" rel="noopener">More apps by Visto Apps</a></li>
-        </ul>
-      </div>
+    <div class="{cls}">
+      {cols}
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Visto Apps, the brand of Darius Cirjan. All rights reserved.</p>
+      <p>{year}</p>
       <p>Made by <a href="https://vistoapps.com" rel="noopener">Visto Apps</a></p>
     </div>
   </div>
@@ -255,18 +328,19 @@ def build_index():
         d = APPS[a]
         cards += f'''
         <li class="app-card glass {d['tint']}">
-          <img class="app-icon" src="/img/{d['icon']}-160.webp" alt="" width="72" height="72" loading="lazy">
-          <p class="kicker">{d['kicker']}</p>
-          <h3>{d['name']}</h3>
+          <div class="stage">{obj_img(a, "(max-width: 1000px) 26rem, 17rem")}</div>
+          <div class="card-title">
+            <img src="/img/{d['icon']}-160.webp" alt="" width="44" height="44" loading="lazy">
+            <div><p class="kicker">{d['kicker']}</p><h3><a href="/{d['slug']}/">{d['name']}</a></h3></div>
+          </div>
           <p class="hero-line">{d['hero']}</p>
           {checks(d['bullets'])}
           <div class="cta-row">
             {store_btn(a)}
-            <a class="btn-ghost" href="/{d['slug']}/" aria-label="More about {esc(d['name'])}">More</a>
           </div>
-          <p class="card-legal"><a href="/{d['slug']}/privacy/">Privacy Policy<span class="visually-hidden"> for {esc(d['name'])}</span></a><a href="/{d['slug']}/terms/">Terms of Use<span class="visually-hidden"> for {esc(d['name'])}</span></a><a href="/{d['slug']}/#help">Help<span class="visually-hidden"> with {esc(d['name'])}</span></a></p>
+          <p class="card-legal"><a href="/{d['slug']}/support/">Support<span class="visually-hidden"> for {esc(d['name'])}</span></a><a href="/{d['slug']}/privacy/">Privacy Policy<span class="visually-hidden"> for {esc(d['name'])}</span></a><a href="/{d['slug']}/terms/">Terms of Use<span class="visually-hidden"> for {esc(d['name'])}</span></a></p>
         </li>'''
-    icons = "".join(f'<a href="/{APPS[a]["slug"]}/" aria-label="{esc(APPS[a]["name"])}"><img src="/img/{APPS[a]["icon"]}-384.webp" alt="" width="120" height="120"{FP if a == "tts" else ""}></a>' for a in ORDER)
+    trio = "".join(f'<li><a class="stage {APPS[a]["tint"]}" href="/{APPS[a]["slug"]}/">{obj_img(a, "(max-width: 600px) 30vw, 18rem", eager=(a == "stt"))}<span>{APPS[a]["short"]}</span></a></li>' for a in ORDER)
     ld_main = {"@context": "https://schema.org", "@graph": [
         ORG,
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/", "name": "Sayloud", "inLanguage": "en", "publisher": {"@id": "https://vistoapps.com/#org"}},
@@ -280,7 +354,7 @@ def build_index():
       <h1 id="hero-title">Listen. Speak. <span class="soft">Read to camera.</span></h1>
       <p class="lede">Sayloud is a family of three focused apps. One reads to you, one writes down what you say, and one keeps your script with your voice while you film. No account, and the speech work happens on your device.</p>
       <div class="cta-row"><a class="btn-ghost" href="#apps">Choose your app</a></div>
-      <div class="hero-icons">{icons}</div>
+      <ul class="hero-trio">{trio}</ul>
     </div>
   </section>
 
@@ -361,7 +435,7 @@ def build_index():
 '''
     write("index.html", head("Sayloud: Text to Speech, Speech to Text and Teleprompter apps", desc, "/",
                              og_title="Sayloud: three apps to listen, speak and read to camera",
-                             ld=(ld_main, faq_ld(FAMILY_FAQ)), preload="/img/tts-384.webp") + header() + body + footer())
+                             ld=(ld_main, faq_ld(FAMILY_FAQ))) + header() + body + footer())
 
 # ------------------------------------------------------------------ app pages
 PAGES = {
@@ -452,30 +526,27 @@ PAGES = {
     ]),
 }
 
+HERO_SIZES = "(max-width: 600px) 88vw, 30rem"
+
 def build_app(a):
     d, p = APPS[a], PAGES[a]
     path = f"/{d['slug']}/"
     feats = "".join(f'<li class="card glass">{glyph(k)}<h3>{t}</h3><p>{x}</p></li>' for k, t, x in p["features"])
-    sib = "".join(f'''<li><a class="sibling glass" href="/{APPS[o]['slug']}/"><img src="/img/{APPS[o]['icon']}-160.webp" alt="" width="56" height="56" loading="lazy"><span><strong>{APPS[o]['name']}</strong><span>{APPS[o]['hero']}</span></span></a></li>''' for o in ORDER if o != a)
+    k = d["icon"]
     body = f'''
-<main id="main" class="{d['tint']}">
+<main id="main">
   <section class="app-hero" aria-labelledby="hero-title">
     <div class="container">
-      <div>
-        <p class="eyebrow">{d['name']}</p>
-        <h1 id="hero-title">{d['hero']}</h1>
-        <p class="lede">{p['lede']}</p>
-        {checks(d['bullets'])}
-        <div class="cta-row">{store_btn(a)}</div>
-        <p class="trust-line">Free to download. iPhone and iPad, iOS 18 or later. No account.</p>
-      </div>
-      <div class="app-hero-art">
-        <img class="app-icon" src="/img/{d['icon']}-384.webp" alt="The {esc(d['name'])} app icon" width="272" height="272" fetchpriority="high">
-      </div>
+      <p class="eyebrow"><img src="/img/{k}-160.webp" alt="" width="32" height="32">{d['name']}</p>
+      <h1 id="hero-title">{d['hero']}</h1>
+      <p class="lede">{p['lede']}</p>
+      <div class="cta-row">{store_btn(a)}<a class="text-link" href="#features">See what it does</a></div>
+      <p class="trust-line">Free to download. iPhone and iPad, iOS 18 or later. No account.</p>
+      <div class="stage">{obj_img(a, HERO_SIZES, alt=d['art_alt'], eager=True)}</div>
     </div>
   </section>
 
-  <section class="block" aria-labelledby="features-title">
+  <section class="block" id="features" aria-labelledby="features-title">
     <div class="container">
       <div class="block-head"><h2 id="features-title">Everything it does</h2></div>
       <ul class="grid grid-3">{feats}</ul>
@@ -503,24 +574,22 @@ def build_app(a):
   </section>
 
   <section class="block" id="help" aria-labelledby="help-title">
-    <div class="container faq-wrap">
-      <h2 id="help-title">Help</h2>
-      <p class="intro">Write to <a href="mailto:{EMAIL}">{EMAIL}</a> and say that you use {d['name']}, what happened and which iPhone or iPad and iOS version you have.</p>
-      {faq_html(SUPPORT_COMMON + SUPPORT_APP[a])}
-      <p class="more"><a href="/{d['slug']}/privacy/">Privacy Policy</a> &middot; <a href="/{d['slug']}/terms/">Terms of Use</a></p>
-    </div>
-  </section>
-
-  <section class="block" aria-labelledby="family-title">
     <div class="container">
-      <div class="block-head"><h2 id="family-title">Also from Sayloud</h2></div>
-      <ul class="siblings">{sib}</ul>
+      <div class="help-card glass">
+        <div>
+          <h2 id="help-title">Need a hand?</h2>
+          <p class="intro">Support for {d['name']} covers your plan, your data, permissions and the questions people ask most. Or write to us and say that you use {d['short']}.</p>
+          <div class="cta-row"><a class="btn-ghost" href="{path}support/">Open Support</a><a class="text-link" href="mailto:{EMAIL}">{EMAIL}</a></div>
+        </div>
+        {faq_html(SUPPORT_APP[a])}
+      </div>
     </div>
   </section>
 
   <section class="cta-band" aria-labelledby="closing-title">
     <div class="container">
       <div class="inner glass">
+        <img class="app-icon cta-icon" src="/img/{k}-160.webp" alt="" width="72" height="72" loading="lazy">
         <h2 id="closing-title">{d['hero']}</h2>
         <div class="cta-row">{store_btn(a)}</div>
       </div>
@@ -530,8 +599,9 @@ def build_app(a):
 '''
     ld = app_ld(a, p["desc"], [t for _, t, _ in p["features"]])
     write(f"{d['slug']}/index.html", head(p["title"], p["desc"], path, og_title=f"{d['name']}. {d['hero']}",
-          og_image=f"/img/og-{d['icon']}.png", og_alt=f"The {d['name']} app icon next to the line: {d['hero']}",
-          ld=(ld, faq_ld(p["faq"])), preload=f"/img/{d['icon']}-384.webp", app_id=d["id"]) + header(a) + body + footer(a))
+          og_image=f"/img/og-{k}.jpg", og_alt=f"{d['art_alt']} Next to it: {d['name']}. {d['hero']}",
+          ld=(ld, faq_ld(p["faq"])), preload=(f"/img/obj-{k}-600.webp", f"/img/obj-{k}-600.webp 600w, /img/obj-{k}-1200.webp 1200w", HERO_SIZES),
+          app_id=d["id"], a=a) + header("overview", a) + body + footer(a))
 
 # ------------------------------------------------------------------ support
 SUPPORT_COMMON = [
@@ -558,42 +628,143 @@ SUPPORT_APP = {
     ],
 }
 
+# Per-app support facts. Each line comes from the app pages above or the legal sources, which were checked against the code.
+SUPPORT_DATA = {
+    "tts": dict(
+        plan="The free version has ads, every built-in voice, two natural voices and two prompter sessions a month. A Sayloud plan removes the ads and adds all 28 natural voices, which work offline, and unlimited prompter sessions.",
+        delete="Delete any document from the Library in the app. Deleting the app removes everything it stored on your device.",
+        reqs=["An iPhone or iPad with iOS 18 or later.",
+              "The natural voices read English, with American and British accents. Other languages use the voices installed on your device; add more in the iOS Settings app under Accessibility, Spoken Content, Voices.",
+              "Reading works offline. Importing a web page needs a connection.",
+              "The camera, only if you want to scan printed pages."]),
+    "stt": dict(
+        plan="The free version has ads, 10 minutes of transcription a month, files up to 10 minutes and two prompter sessions a month. A Sayloud plan removes the ads and the limits, takes files up to 3 hours, and adds speaker identification and unlimited prompter sessions.",
+        delete="Delete any transcript in the app. To keep only the text, turn on the setting that deletes the audio once the transcription is done. Deleting the app removes everything it stored on your device.",
+        reqs=["An iPhone or iPad with iOS 18 or later. The Apple Watch app records on your wrist and sends the recording to your iPhone.",
+              "The languages your device can recognise on the device. Audio is never sent to a server to recognise it.",
+              "A connection the first time a file needs the on-device speech model, and the first time you identify speakers. Each model downloads once.",
+              "Title, summary, key points and clean up need a device where Apple Intelligence is available."]),
+    "prompter": dict(
+        plan="The free version has ads and two prompter sessions a month, with voice follow and recording included. A Sayloud plan removes the ads and the session limit.",
+        delete="Delete any script in the app. Videos you record are in your Photos library, where you manage them. Deleting the app removes everything it stored on your device.",
+        reqs=["An iPhone or iPad with iOS 18 or later.",
+              "The microphone and speech recognition for voice follow. The steady pace works without them, in every language.",
+              "The front camera and permission to add to Photos, only if you record your take.",
+              "A keyboard is optional: arrow keys step a line, the space bar pauses."]),
+}
+
+def support_purchases(a):
+    d, p = APPS[a], PAGES[a]
+    return [
+        ("What is free, and what does a plan add?", SUPPORT_DATA[a]["plan"]),
+        ("How do I restore my purchase?", "Open the app, go to Settings and, under Support, tap Restore purchases. Use the same Apple Account you bought with. This works for subscriptions and for the lifetime purchase."),
+        ("I paid in another Sayloud app. Why is this one not unlocked?", f"Each Sayloud app sells its own plan. A plan bought in {d['name']} works only in {d['name']}, and a plan from one of the other two apps does not carry over."),
+        ("How do I cancel or change my subscription?", "Subscriptions are managed by Apple. While you subscribe, Settings in the app shows your plan with a Manage button that opens Apple's subscription screen. You can also open the iOS Settings app, tap your name, then Subscriptions. Cancel at least 24 hours before the renewal date. Deleting the app does not cancel a subscription."),
+        ("Is there a one-time purchase?", "Yes. Besides the weekly, monthly and yearly subscriptions, there is a lifetime purchase: one payment, no renewal. Prices for your region are shown in the app before you buy."),
+        ("How do I ask for a refund?", "Apple handles payments and refunds, at reportaproblem.apple.com. We cannot issue refunds ourselves."),
+    ]
+
+def support_privacy(a):
+    d = APPS[a]
+    return [
+        ("Do I need an account?", f"No. {d['name']} has no account and no sign up."),
+        ("How do I change my privacy choices for ads?", "Where your region requires it, open the app's Settings and, under Legal, tap Privacy choices to see Google's consent form again. To change whether apps can ask to track you, open the iOS Settings app, then Privacy & Security, Tracking. A Sayloud plan removes the ads."),
+        ("How do I delete my data?", SUPPORT_DATA[a]["delete"] + f" For data held by Google or RevenueCat, write to {EMAIL}, say that you use {d['name']}, and we forward the request."),
+    ]
+
+def support_using(a):
+    return [x for x in PAGES[a]["faq"] if not x[0].startswith("Is it free")] + SUPPORT_APP[a]
+
+def build_app_support(a):
+    d = APPS[a]
+    base = f"/{d['slug']}/"
+    path = base + "support/"
+    k = d["icon"]
+    pv = legal.APP_PRIVACY[a]
+    perms = "".join(f"<li>{x}</li>" for x in pv["permissions"])
+    reqs = "".join(f"<li>{esc(x)}</li>" for x in SUPPORT_DATA[a]["reqs"])
+    using, buy, priv = support_using(a), support_purchases(a), support_privacy(a)
+    body = f'''
+<main id="main" class="legal-page support-page">
+  <div class="support-hero">
+    <div>
+      <div class="page-kicker"><img src="/img/{k}-160.webp" alt="" width="40" height="40"><p>{d['name']}</p></div>
+      <h1>Support</h1>
+      <p class="lede">Help with {d['name']} for iPhone and iPad. On your Home Screen the app is called {d['home']}.</p>
+    </div>
+    <div class="stage">{obj_img(a, "11rem", alt="", eager=True)}</div>
+  </div>
+  <nav aria-label="On this page"><ul class="jump">
+    <li><a href="#contact">Contact</a></li><li><a href="#using">Using the app</a></li><li><a href="#purchases">Purchases</a></li><li><a href="#privacy">Data and privacy</a></li><li><a href="#requirements">Requirements</a></li>
+  </ul></nav>
+
+  <section class="contact-card glass support-section" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Write to us</h2>
+    <p>In the app, Settings, Support, Contact support starts an email for you. Or write to:</p>
+    <p><a class="mail" href="mailto:{EMAIL}">{EMAIL}</a></p>
+    <p>Say that you use {d['name']}, what happened, which iPhone or iPad and iOS version you have, and the app version shown at the bottom of Settings. A screenshot helps.</p>
+  </section>
+
+  <section class="support-section" id="using" aria-labelledby="using-title">
+    <h2 id="using-title">Using {d['short']}</h2>
+    {faq_html(using)}
+  </section>
+
+  <section class="support-section" id="purchases" aria-labelledby="purchases-title">
+    <h2 id="purchases-title">Purchases and your plan</h2>
+    {faq_html(buy)}
+  </section>
+
+  <section class="support-section" id="privacy" aria-labelledby="privacy-title">
+    <h2 id="privacy-title">Data and privacy</h2>
+    <p>{esc(pv['glance_extra'])} What you create in the app and your settings stay on your device.</p>
+    <div class="list-card glass"><h3>Permissions it may ask for</h3><ul>{perms}</ul><p>Each one is asked only when you use the feature, and you can change it in the iOS Settings app.</p></div>
+    {faq_html(priv)}
+    <p style="margin-top:1.25rem">The full details are in the <a href="{base}privacy/">Privacy Policy for {d['name']}</a> and the <a href="{base}terms/">Terms of Use</a>.</p>
+  </section>
+
+  <section class="support-section" id="requirements" aria-labelledby="req-title">
+    <h2 id="req-title">What you need</h2>
+    <div class="list-card glass"><ul>{reqs}</ul></div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="closing-title" style="padding-bottom:0;margin-top:3rem">
+    <div class="inner glass">
+      <h2 id="closing-title">{d['hero']}</h2>
+      <div class="cta-row">{store_btn(a)}<a class="btn-ghost" href="{base}">Back to the overview</a></div>
+    </div>
+  </section>
+</main>
+'''
+    desc = f"Support for {d['name']}: contact, restoring and managing your plan, your data and permissions, and answers about the app's features."
+    write(f"{d['slug']}/support/index.html",
+          head(f"Support | {d['name']}", desc, path, og_image=f"/img/og-{k}.jpg", og_alt=f"{d['art_alt']} Next to it: {d['name']}.",
+               ld=(crumbs([("Sayloud", "/"), (d["short"], base), ("Support", path)]), faq_ld(using + buy + priv)), a=a)
+          + header("support", a) + body + footer(a))
+
 def build_support():
-    sections = ""
-    for a in ORDER:
-        d = APPS[a]
-        sections += f'''
-  <section class="support-app {d['tint']}" id="{d['slug']}" aria-labelledby="{a}-title">
-    <div class="support-app-head"><img src="/img/{d['icon']}-160.webp" alt="" width="48" height="48" loading="lazy"><h2 id="{a}-title">{d['name']}</h2></div>
-    {faq_html(SUPPORT_APP[a])}
-    <p><a href="/{d['slug']}/">About {d['name']}</a> &middot; <a href="/{d['slug']}/privacy/">Privacy Policy</a> &middot; <a href="/{d['slug']}/terms/">Terms of Use</a></p>
-  </section>'''
+    links = "".join(f'''<li id="{APPS[a]['slug']}"><a class="sibling glass" href="/{APPS[a]['slug']}/support/"><img src="/img/{APPS[a]['icon']}-160.webp" alt="" width="56" height="56"><span><strong>{APPS[a]['name']}</strong><span>Support, called {APPS[a]['home']} on your Home Screen</span></span></a></li>''' for a in ORDER)
     body = f'''
 <main id="main" class="legal-page">
   <h1>Support</h1>
-  <p class="last-updated">Help with the three Sayloud apps for iPhone and iPad.</p>
+  <p class="last-updated">Each Sayloud app has its own Support page. Choose your app:</p>
+  <ul class="siblings chooser">{links}</ul>
 
   <section class="contact-card glass" aria-labelledby="contact-title">
     <h2 id="contact-title">Write to us</h2>
     <p>Tell us which Sayloud app you use, what happened and which iPhone or iPad and iOS version you have. A screenshot helps.</p>
-    <a href="mailto:{EMAIL}">{EMAIL}</a>
+    <p><a class="mail" href="mailto:{EMAIL}">{EMAIL}</a></p>
   </section>
 
   <section aria-labelledby="common-title">
     <h2 id="common-title">All three apps</h2>
     {faq_html(SUPPORT_COMMON)}
   </section>
-{sections}
-
-  <p style="margin-top:2.5rem">Each app has its own Privacy Policy and Terms of Use, linked in its section above.</p>
 </main>
 '''
-    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Sayloud", "item": f"{SITE}/"},
-        {"@type": "ListItem", "position": 2, "name": "Support", "item": f"{SITE}/support.html"}]}
-    allfaq = SUPPORT_COMMON + [x for a in ORDER for x in SUPPORT_APP[a]]
-    write("support.html", head("Support | Sayloud", "Help with Sayloud: Text to Speech, Sayloud: Speech to Text and Sayloud: Teleprompter: purchases, privacy choices and common questions for each app.",
-                               "/support.html", ld=(bc, faq_ld(allfaq))) + header("support") + body + footer())
+    desc = "Choose the Support page for Sayloud: Text to Speech, Sayloud: Speech to Text or Sayloud: Teleprompter, or write to us."
+    write("support.html", head("Support | Sayloud", desc, "/support.html",
+                               ld=(crumbs([("Sayloud", "/"), ("Support", "/support.html")]), faq_ld(SUPPORT_COMMON))) + header("support") + body + footer())
 
 def build_404():
     body = '''
@@ -620,9 +791,9 @@ def build_app_legal(a, kind):
     other = "terms" if kind == "privacy" else "privacy"
     text = (legal.privacy if kind == "privacy" else legal.terms)(dict(d, key=a))
     body = f'''
-<main id="main" class="legal-page {d['tint']}">
+<main id="main" class="legal-page">
 <!--legal:start-->
-<div class="support-app-head legal-app"><img src="/img/{d['icon']}-160.webp" alt="" width="48" height="48"><p>{d['name']}</p></div>
+<div class="page-kicker"><img src="/img/{d['icon']}-160.webp" alt="" width="40" height="40"><p>{d['name']}</p></div>
 <h1>{label}</h1>
 <p class="last-updated">Last updated: {legal.UPDATED}. Also see the <a href="/{d['slug']}/{other}/">{KIND[other][0]}</a> for {d['name']}.</p>
 {text}
@@ -631,8 +802,9 @@ def build_app_legal(a, kind):
 '''
     write(f"{d['slug']}/{kind}/index.html",
           head(f"{label} | {d['name']}", desc.format(name=d["name"]), path,
-               ld=(crumbs([("Sayloud", "/"), (d["short"], f"/{d['slug']}/"), (label, path)]),))
-          + header(a) + body + footer(a))
+               og_image=f"/img/og-{d['icon']}.jpg", og_alt=f"{d['art_alt']} Next to it: {d['name']}.",
+               ld=(crumbs([("Sayloud", "/"), (d["short"], f"/{d['slug']}/"), (label, path)]),), a=a)
+          + header(kind, a) + body + footer(a))
 
 def build_chooser(kind):
     label = KIND[kind][0]
@@ -710,7 +882,7 @@ def build_org(k):
       <h1 id="hero-title">{o['h1']}</h1>
       <p class="lede">{o['lede']}</p>
       <div class="cta-row"><a class="btn-ghost" href="#buy">How to buy</a><a class="btn-ghost" href="#it">Setup for IT</a></div>
-      <div class="hero-icons">{"".join(f'<a href="/{APPS[a]["slug"]}/" aria-label="{esc(APPS[a]["name"])}"><img src="/img/{APPS[a]["icon"]}-384.webp" alt="" width="120" height="120"></a>' for a in ORDER)}</div>
+      <ul class="hero-trio">{"".join(f'<li><a class="stage {APPS[a]["tint"]}" href="/{APPS[a]["slug"]}/">{obj_img(a, "(max-width: 600px) 30vw, 18rem")}<span>{APPS[a]["short"]}</span></a></li>' for a in ORDER)}</ul>
     </div>
   </section>
 
@@ -810,11 +982,12 @@ def build_org(k):
           {"@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Sayloud", "item": f"{SITE}/"},
               {"@type": "ListItem", "position": 2, "name": f"Sayloud for {o['short']}", "item": SITE + path}]}]}
-    write(f"{o['slug']}/index.html", head(o["title"], o["desc"], path, ld=(ld,), preload="/img/tts-384.webp") + header(k) + body + footer())
+    write(f"{o['slug']}/index.html", head(o["title"], o["desc"], path, ld=(ld,)) + header(k) + body + footer())
 
 if __name__ == "__main__":
     build_index()
     for a in ORDER: build_app(a)
+    for a in ORDER: build_app_support(a)
     build_support()
     build_org("business")
     build_org("education")
