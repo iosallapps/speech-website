@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Builds every HTML page of sayloudapp.com: python3 tools/build_pages.py
 
-Edit copy here (APPS, PAGES, FAMILY_FAQ, SUPPORT_*) or in tools/legal/*.main.html, then run this script and commit
+Edit copy here (APPS, PAGES, FAMILY_FAQ, SUPPORT_*) or the legal text in tools/legal/content.py, then run this script and commit
 the regenerated pages. Header, footer and head tags are shared, so change them once here. Bump V to bust caches."""
 import json, sys, html
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEGAL = ROOT / "tools" / "legal"
+sys.path.insert(0, str(LEGAL))
+import content as legal
 SITE = "https://sayloudapp.com"
 V = "20261130a"
 EMAIL = "iosallapps@gmail.com"
@@ -159,7 +161,11 @@ def header(current=None):
 </header>
 '''
 
-FOOTER = f'''<footer class="site">
+def footer(a=None):
+    priv, terms = (f"/{APPS[a]['slug']}/privacy/", f"/{APPS[a]['slug']}/terms/") if a else ("/privacy.html", "/terms.html")
+    help_link = f"/{APPS[a]['slug']}/#help" if a else "/support.html"
+    legal_title = f"Legal: {APPS[a]['short']}" if a else "Legal"
+    return f'''<footer class="site">
   <div class="container">
     <div class="footer-content">
       <div class="footer-section">
@@ -175,15 +181,16 @@ FOOTER = f'''<footer class="site">
         </ul>
       </div>
       <div class="footer-section">
-        <h4>Legal</h4>
+        <h4>{legal_title}</h4>
         <ul>
-          <li><a href="/privacy.html">Privacy Policy</a></li>
-          <li><a href="/terms.html">Terms of Use</a></li>
+          <li><a href="{priv}">Privacy Policy</a></li>
+          <li><a href="{terms}">Terms of Use</a></li>
         </ul>
       </div>
       <div class="footer-section">
         <h4>Support</h4>
         <ul>
+          <li><a href="{help_link}">Help</a></li>
           <li><a href="/support.html">Help Center</a></li>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
           <li><a href="https://vistoapps.com/apps.html" rel="noopener">More apps by Visto Apps</a></li>
@@ -245,6 +252,7 @@ def build_index():
             {store_btn(a)}
             <a class="btn-ghost" href="/{d['slug']}/" aria-label="More about {esc(d['name'])}">More</a>
           </div>
+          <p class="card-legal"><a href="/{d['slug']}/privacy/">Privacy Policy<span class="visually-hidden"> for {esc(d['name'])}</span></a><a href="/{d['slug']}/terms/">Terms of Use<span class="visually-hidden"> for {esc(d['name'])}</span></a><a href="/{d['slug']}/#help">Help<span class="visually-hidden"> with {esc(d['name'])}</span></a></p>
         </li>'''
     icons = "".join(f'<a href="/{APPS[a]["slug"]}/" aria-label="{esc(APPS[a]["name"])}"><img src="/img/{APPS[a]["icon"]}-384.webp" alt="" width="120" height="120"{FP if a == "tts" else ""}></a>' for a in ORDER)
     ld_main = {"@context": "https://schema.org", "@graph": [
@@ -328,7 +336,7 @@ def build_index():
 '''
     write("index.html", head("Sayloud: Text to Speech, Speech to Text and Teleprompter apps", desc, "/",
                              og_title="Sayloud: three apps to listen, speak and read to camera",
-                             ld=(ld_main, faq_ld(FAMILY_FAQ)), preload="/img/tts-384.webp") + header() + body + FOOTER)
+                             ld=(ld_main, faq_ld(FAMILY_FAQ)), preload="/img/tts-384.webp") + header() + body + footer())
 
 # ------------------------------------------------------------------ app pages
 PAGES = {
@@ -461,6 +469,15 @@ def build_app(a):
     </div>
   </section>
 
+  <section class="block" id="help" aria-labelledby="help-title">
+    <div class="container faq-wrap">
+      <h2 id="help-title">Help</h2>
+      <p class="intro">Write to <a href="mailto:{EMAIL}">{EMAIL}</a> and say that you use {d['name']}, what happened and which iPhone or iPad and iOS version you have.</p>
+      {faq_html(SUPPORT_COMMON + SUPPORT_APP[a])}
+      <p class="more"><a href="/{d['slug']}/privacy/">Privacy Policy</a> &middot; <a href="/{d['slug']}/terms/">Terms of Use</a></p>
+    </div>
+  </section>
+
   <section class="block" aria-labelledby="family-title">
     <div class="container">
       <div class="block-head"><h2 id="family-title">Also from Sayloud</h2></div>
@@ -481,7 +498,7 @@ def build_app(a):
     ld = app_ld(a, p["desc"], [t for _, t, _ in p["features"]])
     write(f"{d['slug']}/index.html", head(p["title"], p["desc"], path, og_title=f"{d['name']}. {d['hero']}",
           og_image=f"/img/og-{d['icon']}.png", og_alt=f"The {d['name']} app icon next to the line: {d['hero']}",
-          ld=(ld, faq_ld(p["faq"])), preload=f"/img/{d['icon']}-384.webp", app_id=d["id"]) + header(a) + body + FOOTER)
+          ld=(ld, faq_ld(p["faq"])), preload=f"/img/{d['icon']}-384.webp", app_id=d["id"]) + header(a) + body + footer(a))
 
 # ------------------------------------------------------------------ support
 SUPPORT_COMMON = [
@@ -516,7 +533,7 @@ def build_support():
   <section class="support-app {d['tint']}" id="{d['slug']}" aria-labelledby="{a}-title">
     <div class="support-app-head"><img src="/img/{d['icon']}-160.webp" alt="" width="48" height="48" loading="lazy"><h2 id="{a}-title">{d['name']}</h2></div>
     {faq_html(SUPPORT_APP[a])}
-    <p><a href="/{d['slug']}/">About {d['name']}</a></p>
+    <p><a href="/{d['slug']}/">About {d['name']}</a> &middot; <a href="/{d['slug']}/privacy/">Privacy Policy</a> &middot; <a href="/{d['slug']}/terms/">Terms of Use</a></p>
   </section>'''
     body = f'''
 <main id="main" class="legal-page">
@@ -535,7 +552,7 @@ def build_support():
   </section>
 {sections}
 
-  <p style="margin-top:2.5rem">For details on data and purchases, read the <a href="/privacy.html">Privacy Policy</a> and the <a href="/terms.html">Terms of Use</a>.</p>
+  <p style="margin-top:2.5rem">Each app has its own Privacy Policy and Terms of Use, linked in its section above.</p>
 </main>
 '''
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -543,7 +560,7 @@ def build_support():
         {"@type": "ListItem", "position": 2, "name": "Support", "item": f"{SITE}/support.html"}]}
     allfaq = SUPPORT_COMMON + [x for a in ORDER for x in SUPPORT_APP[a]]
     write("support.html", head("Support | Sayloud", "Help with Sayloud: Text to Speech, Sayloud: Speech to Text and Sayloud: Teleprompter: purchases, privacy choices and common questions for each app.",
-                               "/support.html", ld=(bc, faq_ld(allfaq))) + header("support") + body + FOOTER)
+                               "/support.html", ld=(bc, faq_ld(allfaq))) + header("support") + body + footer())
 
 def build_404():
     body = '''
@@ -554,22 +571,59 @@ def build_404():
 '''
     t = head("Page not found | Sayloud", "This page does not exist on sayloudapp.com.", "/404.html")
     t = t.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">')
-    write("404.html", t + header() + body + FOOTER)
+    write("404.html", t + header() + body + footer())
 
-def build_legal(fname, title, desc, current_main_html):
-    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Sayloud", "item": f"{SITE}/"},
-        {"@type": "ListItem", "position": 2, "name": title.split(" |")[0], "item": f"{SITE}/{fname}"}]}
-    write(fname, head(title, desc, f"/{fname}", ld=(bc,)) + header() + current_main_html + FOOTER)
+KIND = {"privacy": ("Privacy Policy", "How {name} handles your data: what stays on your device, what ads, analytics and purchases receive, its permissions and your choices."),
+        "terms": ("Terms of Use", "The terms for {name}: license, purchases and subscriptions, ads, and your rights.")}
+
+def crumbs(items):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(items)]}
+
+def build_app_legal(a, kind):
+    d = APPS[a]
+    label, desc = KIND[kind]
+    path = f"/{d['slug']}/{kind}/"
+    other = "terms" if kind == "privacy" else "privacy"
+    text = (legal.privacy if kind == "privacy" else legal.terms)(dict(d, key=a))
+    body = f'''
+<main id="main" class="legal-page {d['tint']}">
+<!--legal:start-->
+<div class="support-app-head legal-app"><img src="/img/{d['icon']}-160.webp" alt="" width="48" height="48"><p>{d['name']}</p></div>
+<h1>{label}</h1>
+<p class="last-updated">Last updated: {legal.UPDATED}. Also see the <a href="/{d['slug']}/{other}/">{KIND[other][0]}</a> for {d['name']}.</p>
+{text}
+<!--legal:end-->
+</main>
+'''
+    write(f"{d['slug']}/{kind}/index.html",
+          head(f"{label} | {d['name']}", desc.format(name=d["name"]), path,
+               ld=(crumbs([("Sayloud", "/"), (d["short"], f"/{d['slug']}/"), (label, path)]),))
+          + header(a) + body + footer(a))
+
+def build_chooser(kind):
+    label = KIND[kind][0]
+    links = "".join(f'''<li><a class="sibling glass" href="/{APPS[a]['slug']}/{kind}/"><img src="/img/{APPS[a]['icon']}-160.webp" alt="" width="56" height="56"><span><strong>{APPS[a]['name']}</strong><span>{label}</span></span></a></li>''' for a in ORDER)
+    body = f'''
+<main id="main" class="legal-page">
+<h1>{label}</h1>
+<p class="last-updated">Last updated: {legal.UPDATED}. Each Sayloud app has its own {label}. Choose your app:</p>
+<ul class="siblings chooser">{links}</ul>
+{legal.chooser_shared(kind)}
+</main>
+'''
+    desc = (f"Choose the {label} for Sayloud: Text to Speech, Sayloud: Speech to Text or Sayloud: Teleprompter. "
+            "Each app has its own, and the shared parts are summarised here.")
+    write(f"{kind}.html", head(f"{label} | Sayloud", desc, f"/{kind}.html",
+                               ld=(crumbs([("Sayloud", "/"), (label, f"/{kind}.html")]),)) + header() + body + footer())
 
 if __name__ == "__main__":
     build_index()
     for a in ORDER: build_app(a)
     build_support()
     build_404()
-    for fname, title, desc in [
-        ("privacy.html", "Privacy Policy | Sayloud", "How the three Sayloud apps handle your data: what stays on your device, what ads, analytics, purchases and downloads receive, and your choices."),
-        ("terms.html", "Terms of Use | Sayloud", "The terms for Sayloud: Text to Speech, Sayloud: Speech to Text and Sayloud: Teleprompter: license, purchases and subscriptions, and your rights."),
-    ]:
-        main = (LEGAL / fname.replace(".html", ".main.html")).read_text()
-        build_legal(fname, title, desc, main)
+    for a in ORDER:
+        build_app_legal(a, "privacy")
+        build_app_legal(a, "terms")
+    build_chooser("privacy")
+    build_chooser("terms")

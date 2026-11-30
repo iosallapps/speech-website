@@ -11,7 +11,7 @@ Live transcription and audio or video file transcription on the device (Apple sp
 ## Sayloud: Teleprompter
 A teleprompter whose script follows your voice (on-device speech recognition) or scrolls at a set pace, with recording from the front camera saved to Photos, a countdown, mirroring for prompter glass, a reading line, text size, a scripts library and keyboard control. Free with ads and two sessions a month; a plan removes ads and the session limit. App Store: https://apps.apple.com/app/id6840685000
 
-Plans in each app: weekly, monthly or yearly subscription, or a one-time lifetime purchase. A plan applies only to the app it was bought in. All three need iOS 18 or later.
+Plans in each app: weekly, monthly or yearly subscription, or a one-time lifetime purchase. A plan applies only to the app it was bought in. All three need iOS 18 or later. Each app has its own Privacy Policy and Terms of Use.
 
 ## Pages
 - [Home](https://sayloudapp.com/)
@@ -19,6 +19,12 @@ Plans in each app: weekly, monthly or yearly subscription, or a one-time lifetim
 - [Sayloud: Speech to Text](https://sayloudapp.com/speech-to-text/)
 - [Sayloud: Teleprompter](https://sayloudapp.com/teleprompter/)
 - [Support](https://sayloudapp.com/support.html)
-- [Privacy Policy](https://sayloudapp.com/privacy.html)
-- [Terms of Use](https://sayloudapp.com/terms.html)
+- [Sayloud: Text to Speech Privacy Policy](https://sayloudapp.com/text-to-speech/privacy/)
+- [Sayloud: Text to Speech Terms of Use](https://sayloudapp.com/text-to-speech/terms/)
+- [Sayloud: Speech to Text Privacy Policy](https://sayloudapp.com/speech-to-text/privacy/)
+- [Sayloud: Speech to Text Terms of Use](https://sayloudapp.com/speech-to-text/terms/)
+- [Sayloud: Teleprompter Privacy Policy](https://sayloudapp.com/teleprompter/privacy/)
+- [Sayloud: Teleprompter Terms of Use](https://sayloudapp.com/teleprompter/terms/)
+- [Privacy Policy chooser, all three apps](https://sayloudapp.com/privacy.html)
+- [Terms of Use chooser, all three apps](https://sayloudapp.com/terms.html)
 - [Visto Apps, the studio](https://vistoapps.com)

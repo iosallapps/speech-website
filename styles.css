@@ -321,3 +321,13 @@ footer.site { margin-top: 1rem; border-top: 1px solid var(--line); }
 @media (max-width: 860px), (hover: none) {
   header.site.is-scrolled, header.site:has(.nav-links.active) { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg); }
 }
+
+/* ---------- per-app legal links ---------- */
+.card-legal { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-top: 1.1rem; font-size: .85rem; }
+.card-legal a { color: var(--text-3); text-underline-offset: 3px; }
+.card-legal a:hover { color: var(--text); }
+.legal-app { margin-bottom: 1rem; }
+.legal-app img { width: 2.5rem; }
+.legal-app p { font-weight: 650; color: var(--tint); }
+.chooser { margin: 1.5rem 0 1rem; grid-template-columns: 1fr; }
+.legal-page .chooser a { text-decoration: none; color: var(--text); }

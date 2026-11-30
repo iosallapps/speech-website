@@ -42,4 +42,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/terms.html"/>
   </url>
+  <url>
+    <loc>https://sayloudapp.com/text-to-speech/privacy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/text-to-speech/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/text-to-speech/privacy/"/>
+  </url>
+  <url>
+    <loc>https://sayloudapp.com/text-to-speech/terms/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/text-to-speech/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/text-to-speech/terms/"/>
+  </url>
+  <url>
+    <loc>https://sayloudapp.com/speech-to-text/privacy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/speech-to-text/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/speech-to-text/privacy/"/>
+  </url>
+  <url>
+    <loc>https://sayloudapp.com/speech-to-text/terms/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/speech-to-text/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/speech-to-text/terms/"/>
+  </url>
+  <url>
+    <loc>https://sayloudapp.com/teleprompter/privacy/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/teleprompter/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/teleprompter/privacy/"/>
+  </url>
+  <url>
+    <loc>https://sayloudapp.com/teleprompter/terms/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/teleprompter/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/teleprompter/terms/"/>
+  </url>
 </urlset>
