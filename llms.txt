@@ -1,14 +1,24 @@
 # Sayloud
 
-> Text to speech, speech to text and a teleprompter for iPhone and iPad, by Visto Apps (https://vistoapps.com).
+> Three apps for iPhone and iPad by Visto Apps (https://vistoapps.com): Sayloud: Text to Speech, Sayloud: Speech to Text and Sayloud: Teleprompter. Each is a separate App Store app, free to download, with no account.
 
-Sayloud reads PDFs, EPUBs, web articles, scanned pages and pasted text aloud with the current word highlighted, using built-in Apple voices on the device and optional cloud voices. It turns live speech and audio or video files into text on the device (Transcribe), and runs a teleprompter whose script follows your voice and can record video (Prompter). It needs iOS 18 or later, has no account, and is not yet on the App Store.
+## Sayloud: Text to Speech
+Reads PDFs, EPUBs, TXT and RTF files, web pages by link, scanned printed pages and pasted text aloud, highlighting each word. 28 natural English voices (American and British accents) run on the device and work offline; other languages use the device's built-in voices. Speed from 0.5x to 4x, sleep timer, custom pronunciations, Lock Screen controls and a Live Activity, Home and Lock Screen widgets, Siri and Shortcuts, a library with folders, reading themes including OpenDyslexic, and a simple prompter. Free with ads, two natural voices and two prompter sessions a month; a plan removes ads and adds all natural voices and unlimited prompter sessions. App Store: https://apps.apple.com/app/id6832241608
 
-Free to download with ads and monthly limits on transcription and Prompter sessions. A paid level removes ads and unlocks cloud voices, unlimited transcription and Prompter sessions and longer files, as a weekly or monthly subscription or a one-time lifetime purchase.
+## Sayloud: Speech to Text
+Live transcription and audio or video file transcription on the device (Apple speech recognition, plus an on-device speech model downloaded once for files). Export as plain text, SRT or WebVTT, a transcript editor with search, title, summary, key points and clean up with Apple Intelligence where available, and a simple prompter. Free with ads, 10 minutes of transcription a month and files up to 10 minutes; a plan removes ads and limits, with files up to 3 hours. App Store: https://apps.apple.com/app/id6840684756
+
+## Sayloud: Teleprompter
+A teleprompter whose script follows your voice (on-device speech recognition) or scrolls at a set pace, with recording from the front camera saved to Photos, a countdown, mirroring for prompter glass, a reading line, text size, a scripts library and keyboard control. Free with ads and two sessions a month; a plan removes ads and the session limit. App Store: https://apps.apple.com/app/id6840685000
+
+Plans in each app: weekly, monthly or yearly subscription, or a one-time lifetime purchase. A plan applies only to the app it was bought in. All three need iOS 18 or later.
 
 ## Pages
 - [Home](https://sayloudapp.com/)
+- [Sayloud: Text to Speech](https://sayloudapp.com/text-to-speech/)
+- [Sayloud: Speech to Text](https://sayloudapp.com/speech-to-text/)
+- [Sayloud: Teleprompter](https://sayloudapp.com/teleprompter/)
 - [Support](https://sayloudapp.com/support.html)
 - [Privacy Policy](https://sayloudapp.com/privacy.html)
-- [Terms of Service](https://sayloudapp.com/terms.html)
+- [Terms of Use](https://sayloudapp.com/terms.html)
 - [Visto Apps, the studio](https://vistoapps.com)

@@ -2,25 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sayloudapp.com/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/"/>
   </url>
   <url>
+    <loc>https://sayloudapp.com/text-to-speech/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/text-to-speech/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/text-to-speech/"/>
+  </url>
+  <url>
+    <loc>https://sayloudapp.com/speech-to-text/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/speech-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/speech-to-text/"/>
+  </url>
+  <url>
+    <loc>https://sayloudapp.com/teleprompter/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/teleprompter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/teleprompter/"/>
+  </url>
+  <url>
     <loc>https://sayloudapp.com/support.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/support.html"/>
   </url>
   <url>
     <loc>https://sayloudapp.com/privacy.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/privacy.html"/>
   </url>
   <url>
     <loc>https://sayloudapp.com/terms.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sayloudapp.com/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sayloudapp.com/terms.html"/>
   </url>
