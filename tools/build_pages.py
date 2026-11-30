@@ -537,7 +537,7 @@ def build_app(a):
 SUPPORT_COMMON = [
     ("How do I restore my purchase?", "Open the app, go to Settings and tap Restore purchases. Use the same Apple Account you bought with. This works for subscriptions and for the lifetime purchase. Each app has its own purchases: a plan bought in one Sayloud app does not carry over to the others."),
     ("How do I cancel my subscription?", "Subscriptions are managed by Apple. Open the iOS Settings app, tap your name, then Subscriptions, and choose the Sayloud app. Cancel at least 24 hours before the renewal date. Deleting the app does not cancel a subscription."),
-    ("How do I change my privacy choices for ads?", "Where your region requires it, open the app's Settings and, under Support, tap Privacy choices to see Google's consent form again. To change whether apps can ask to track you, open the iOS Settings app, then Privacy & Security, Tracking."),
+    ("How do I change my privacy choices for ads?", "Where your region requires it, open the app's Settings and, under Legal, tap Privacy choices to see Google's consent form again. To change whether apps can ask to track you, open the iOS Settings app, then Privacy & Security, Tracking."),
     ("Do I need an account?", "No. None of the Sayloud apps has an account or a sign up."),
 ]
 SUPPORT_APP = {

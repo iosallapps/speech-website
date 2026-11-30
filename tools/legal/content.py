@@ -197,7 +197,7 @@ def privacy(app):
                 "platform under the IAB Transparency and Consent Framework). Until you answer it, no ad is requested and no "
                 "usage statistics are sent. If you refuse personalised ads, you still get limited, non-personalised ads.</p>"
                 "<p>The App Tracking Transparency prompt comes after the consent form. Ads load only once it is answered.</p>"
-                "<p>Change your choice anytime: in the app, Settings, Support, Privacy choices (shown where Google's consent "
+                "<p>Change your choice anytime: in the app, Settings, Legal, Privacy choices (shown where Google's consent "
                 "form applies). On iOS, also Settings, Privacy &amp; Security, Tracking.</p><p>Buying the app's plan removes "
                 "ads.</p>"),
         section("purchases", 7, "Purchases",
