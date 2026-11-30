@@ -331,3 +331,18 @@ footer.site { margin-top: 1rem; border-top: 1px solid var(--line); }
 .legal-app p { font-weight: 650; color: var(--tint); }
 .chooser { margin: 1.5rem 0 1rem; grid-template-columns: 1fr; }
 .legal-page .chooser a { text-decoration: none; color: var(--text); }
+
+/* ---------- business + education ---------- */
+.org-mark { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; flex: none; border-radius: 22.5%; background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+.org-mark svg { width: 1.6rem; height: 1.6rem; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 2.2rem; height: 2.2rem; margin-bottom: 1rem; border-radius: .75rem; font-weight: 700; background: var(--accent-soft); border: 1px solid var(--line-2); color: var(--accent); }
+.pricing { margin-top: 1rem; padding: 1.1rem 1.4rem; border-radius: 1.1rem; color: var(--text-2); }
+.code-label { margin: 1.5rem 0 .6rem; color: var(--text-2); }
+.code { margin: 0; padding: 1.2rem 1.4rem; border-radius: 1.1rem; overflow-x: auto; font: .85rem/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--text); white-space: pre; }
+code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .92em; }
+.plain-links { display: grid; gap: .4rem; margin: .75rem 0 0; padding-left: 1.2rem; color: var(--text-2); }
+.plain-links a { color: var(--accent); text-underline-offset: 3px; }
+.cta-note { margin: -0.75rem 0 1.25rem; color: var(--text-2); }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }

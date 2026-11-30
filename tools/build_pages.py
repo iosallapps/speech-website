@@ -78,8 +78,18 @@ I = {
  "phone": '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>',
  "scan": '<path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7 12h10"/>',
  "send": '<path d="M4 12h14M13 6l6 6-6 6"/>',
+ "users": '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/>',
+ "watch": '<rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 6l1-3h4l1 3M9 18l1 3h4l1-3M12 10v2.5l1.5 1"/>',
+ "grid": '<rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><circle cx="17.25" cy="17.25" r="3.75"/>',
+ "share": '<path d="M12 3v12M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/>',
+ "briefcase": '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>',
+ "cap": '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/>',
  "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
 }
+def glyph_svg(k):
+    return (f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
+            f'stroke-linejoin="round">{I[k]}</svg>')
+
 def glyph(k):
     return (f'<span class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
             f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{I[k]}</svg></span>')
@@ -178,6 +188,8 @@ def footer(a=None):
           <li><a href="/text-to-speech/">Sayloud: Text to Speech</a></li>
           <li><a href="/speech-to-text/">Sayloud: Speech to Text</a></li>
           <li><a href="/teleprompter/">Sayloud: Teleprompter</a></li>
+          <li><a href="/business/">Sayloud for Business</a></li>
+          <li><a href="/education/">Sayloud for Education</a></li>
         </ul>
       </div>
       <div class="footer-section">
@@ -283,6 +295,19 @@ def build_index():
     </div>
   </section>
 
+  <section class="block" aria-labelledby="orgs-title">
+    <div class="container">
+      <div class="block-head">
+        <h2 id="orgs-title">For teams and schools.</h2>
+        <p class="intro">Buy seats for your organization through Apple Business Manager or Apple School Manager, and set the apps up with your device management.</p>
+      </div>
+      <ul class="siblings">
+        <li><a class="sibling glass" href="/business/"><span class="org-mark" aria-hidden="true">{glyph_svg("briefcase")}</span><span><strong>Sayloud for Business</strong><span>Meetings, interviews, video and accessibility, on the device.</span></span></a></li>
+        <li><a class="sibling glass" href="/education/"><span class="org-mark" aria-hidden="true">{glyph_svg("cap")}</span><span><strong>Sayloud for Education</strong><span>Listening, lecture notes and presentations, on the device.</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="block" aria-labelledby="private-title">
     <div class="container">
       <div class="block-head">
@@ -368,29 +393,37 @@ PAGES = {
     ]),
  "stt": dict(
     title="Sayloud: Speech to Text for iPhone. Transcribe audio and video",
-    desc="Sayloud: Speech to Text turns live speech, audio files and videos into text on your iPhone or iPad. Export SRT and WebVTT subtitles. Your audio stays on the device.",
+    desc="Sayloud: Speech to Text turns live speech, audio files and videos into text on your iPhone or iPad, tells speakers apart and exports SRT and WebVTT. Your audio stays on the device.",
     lede="Press record and watch your words appear, or turn a recording or a video into text with timed subtitles. Everything is transcribed on your device.",
     features=[
-      ("mic", "Dictate live", "Watch the words appear as you speak. Pause and resume when you like, and choose the language you speak or let it pick."),
-      ("film", "Recordings and videos", "Pick an audio file or a video (MOV, MP4, M4V) and Sayloud writes it out with a progress bar, even for long files."),
-      ("export", "Export with times", "Share plain text, or export subtitles as SRT or WebVTT with the timing of every line."),
-      ("edit", "Edit and reuse", "Fix a word in the editor, copy or share the text, and find your recent transcripts with search."),
+      ("mic", "Dictate live", "Watch the words appear as you speak. Pause and resume when you like, and choose the language you speak or leave it on Automatic."),
+      ("film", "Recordings and videos", "Pick an audio file or a video (MOV, MP4, M4V) and Sayloud writes it out with a progress bar, even for long files. It can detect the language of a file by itself."),
+      ("users", "Know who said what", "Identify speakers on the device, let Sayloud count them or pick from two to six, and give each one a name. Included with a Sayloud plan."),
+      ("export", "Export text and audio", "Share plain text, export subtitles as SRT or WebVTT with the timing of every line, or export the recording as M4A or WAV."),
+      ("edit", "Edit, find and replace", "Fix a word in the editor, find and replace across the transcript, copy or share it, and search your transcripts."),
+      ("type", "Your own dictionary", "Add names, jargon and acronyms so Sayloud expects them and spells them your way."),
       ("list", "Tidy up with Apple Intelligence", "Where Apple Intelligence is available, add a title, a summary or key points, or clean up punctuation and paragraphs, on the device."),
+      ("folder", "Folders and a calendar", "Sort transcripts into folders, or find one by the day you made it."),
+      ("watch", "Apple Watch", "Start a recording on your wrist. The Watch sends it to your iPhone, which turns it into text."),
+      ("grid", "Widgets and Control Center", "Start recording from a Home Screen or Lock Screen widget, or from a control in Control Center."),
+      ("share", "From any app", "Share an audio file or a video from another app straight into Sayloud to transcribe it."),
       ("send", "Read it back to camera", "Send a transcript to the built-in prompter and read it back at a steady pace."),
-      ("shield", "On your device", "Live speech uses Apple's on-device recognition. Files use it too, or an on-device speech model that downloads once, the first time a file needs it."),
-      ("phone", "iPhone and iPad", "Works on both, with iOS 18 or later. No account and no sign up."),
+      ("shield", "On your device", "Recognition, speaker identification and your recordings stay on your device. Keep the audio with each transcript, or have it deleted once the text is done."),
       ("globe", "Many languages", "Transcribe the languages your device can recognise on the device. Audio is never sent to a server to recognise it."),
+      ("phone", "iPhone, iPad and Watch", "Works on iPhone and iPad with iOS 18 or later, with a companion app on Apple Watch. No account and no sign up."),
     ],
     free=["10 minutes of transcription a month", "Files up to 10 minutes", "Two prompter sessions a month"],
-    full=["No ads", "Unlimited transcription", "Files up to 3 hours", "Unlimited prompter sessions"],
+    full=["No ads", "Unlimited transcription", "Files up to 3 hours", "Know who said what, with speaker identification", "Unlimited prompter sessions"],
     faq=[
-      ("Does my audio leave my phone?", "No. Live and file transcription run on your device. Your audio and video are not uploaded."),
-      ("Which files can I transcribe?", "Audio files and videos such as MOV, MP4 and M4V. Sayloud takes the sound from the video and writes it out."),
-      ("Which export formats are there?", "Plain text, SRT and WebVTT. SRT and WebVTT keep the timing of every line for video editors and players."),
-      ("Does it need a connection?", "Live transcription runs on your device. The first time a file needs the on-device speech model, the app downloads it once; after that, files are transcribed on the device too."),
+      ("Does my audio leave my phone?", "No. Live and file transcription and speaker identification run on your device. A recording made on Apple Watch goes from the Watch to your iPhone over Apple's own connection between your devices, never to our servers."),
+      ("Which files can I transcribe?", "Audio files and videos such as MOV, MP4 and M4V, picked in the app or shared into it from another app. Sayloud takes the sound from the video and writes it out."),
+      ("Which export formats are there?", "Plain text, SRT and WebVTT for the transcript, with the timing of every line in SRT and WebVTT. The recording itself exports as M4A or WAV."),
+      ("Can it tell speakers apart?", "Yes, with a Sayloud plan. Speaker identification runs on the device: let it count the speakers or choose from two to six, then name them."),
+      ("Does it need a connection?", "Live transcription runs on your device. The first time a file needs the on-device speech model, and the first time you identify speakers, the app downloads that model once; after that, everything runs on the device."),
+      ("Is the audio kept?", "Yes, on your device, beside its transcript, so you can play it back and export it. Turn on the setting to delete the audio after transcription if you only want the text."),
       ("What can Apple Intelligence do here?", "On devices where Apple Intelligence is available, it can write a title, a summary or key points for a transcript, or clean up punctuation and paragraphs. It runs on the device."),
       ("How long can a file be?", "Up to 10 minutes on the free version, and up to 3 hours with a Sayloud plan. A live session can run for up to 2 hours."),
-      ("Is it free?", "Yes, with ads and 10 minutes of transcription a month. A weekly, monthly or yearly subscription, or a one-time lifetime purchase, removes the ads and the limits."),
+      ("Is it free?", "Yes, with ads and 10 minutes of transcription a month. A weekly, monthly or yearly subscription, or a one-time lifetime purchase, removes the ads and the limits and adds speaker identification."),
     ]),
  "prompter": dict(
     title="Sayloud: Teleprompter for iPhone. Voice follow video prompter",
@@ -617,10 +650,174 @@ def build_chooser(kind):
     write(f"{kind}.html", head(f"{label} | Sayloud", desc, f"/{kind}.html",
                                ld=(crumbs([("Sayloud", "/"), (label, f"/{kind}.html")]),)) + header() + body + footer())
 
+
+# ------------------------------------------------------------------ business + education
+APPCONFIG_XML = """<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>disableAds</key>
+    <true/>
+    <key>disableAnalytics</key>
+    <true/>
+</dict>
+</plist>"""
+
+ORGS = {
+ "business": dict(
+    slug="business", manager="Apple Business Manager", short="Business", icon="briefcase",
+    title="Sayloud for Business: transcription, teleprompter and text to speech for teams",
+    desc="Buy seats of the Sayloud apps for your team through Apple Business Manager. Transcription, a teleprompter and text to speech that run on the device, with managed configuration for IT.",
+    h1="Voice tools for your team. On the device.",
+    lede="Buy seats of the three Sayloud apps through Apple Business Manager, assign them with your device management, and keep every word, recording and document on your team's devices.",
+    fits=[("stt", "Meetings, interviews, legal and journalism", "Transcribe meetings and interviews on the device, tell speakers apart and name them, and export text, SRT or WebVTT. Record on Apple Watch when a phone on the table would be in the way."),
+          ("prompter", "Communications, creators and agencies", "Read statements, updates and client videos to camera while the script follows the speaker's voice, and record the take with the front camera."),
+          ("tts", "Accessibility", "Let anyone listen to PDFs, documents and web pages, with the current word highlighted, natural voices that work offline and an OpenDyslexic reading font.")],
+    pricing="Volume discounts from 11 seats. Prices depend on the plan and the country, and Apple Business Manager shows them before you buy.",
+    who="your organization"),
+ "education": dict(
+    slug="education", manager="Apple School Manager", short="Education", icon="cap",
+    title="Sayloud for Education: text to speech, lecture transcription and a teleprompter for schools",
+    desc="Buy seats of the Sayloud apps for your school through Apple School Manager. Listening for dyslexia, lecture notes and presentation practice, all on the device, with managed configuration for IT.",
+    h1="Listen, take notes, present. On the device.",
+    lede="Buy seats of the three Sayloud apps through Apple School Manager, assign them with your device management, and keep students' documents, recordings and notes on their devices.",
+    fits=[("tts", "Dyslexia and studying by listening", "Students listen to readings, PDFs and web pages while each word is highlighted, at their own speed, with an OpenDyslexic reading font and voices that work offline."),
+          ("stt", "Lecture notes", "Record a lecture and turn it into text on the device, search it, sort it into folders by course, and export it as text."),
+          ("prompter", "Presentations", "Practise and record a talk with the script beside the lens, moving with the student's voice, with a countdown and a reading line.")],
+    pricing="Education pricing for verified schools through Apple School Manager, and volume discounts from 11 seats. Prices depend on the plan and the country, and Apple School Manager shows them before you buy.",
+    who="your school"),
+}
+
+def build_org(k):
+    o = ORGS[k]
+    path = f"/{o['slug']}/"
+    fits = "".join(f"""
+        <li class="app-card glass {APPS[a]['tint']}">
+          <img class="app-icon" src="/img/{APPS[a]['icon']}-160.webp" alt="" width="72" height="72" loading="lazy">
+          <p class="kicker">{team}</p>
+          <h3>{APPS[a]['name']}</h3>
+          <p class="hero-line">{text}</p>
+          <p class="card-legal"><a href="/{APPS[a]['slug']}/">About the app</a><a href="/{APPS[a]['slug']}/privacy/">Privacy Policy<span class="visually-hidden"> for {esc(APPS[a]['name'])}</span></a><a href="/{APPS[a]['slug']}/terms/">Terms of Use<span class="visually-hidden"> for {esc(APPS[a]['name'])}</span></a></p>
+        </li>""" for a, team, text in o["fits"])
+    privacy_links = "".join(f'<li><a href="/{APPS[a]["slug"]}/privacy/">{APPS[a]["name"]} Privacy Policy</a></li>' for a in ORDER)
+    kids = ("<li><strong>Age.</strong> The apps are not designed for children under 13, and their terms ask users to be at least 13. "
+            "Deploy them to older students and staff.</li>") if k == "education" else ""
+    body = f"""
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <p class="eyebrow">Sayloud for {o['short']}</p>
+      <h1 id="hero-title">{o['h1']}</h1>
+      <p class="lede">{o['lede']}</p>
+      <div class="cta-row"><a class="btn-ghost" href="#buy">How to buy</a><a class="btn-ghost" href="#it">Setup for IT</a></div>
+      <div class="hero-icons">{"".join(f'<a href="/{APPS[a]["slug"]}/" aria-label="{esc(APPS[a]["name"])}"><img src="/img/{APPS[a]["icon"]}-384.webp" alt="" width="120" height="120"></a>' for a in ORDER)}</div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="fit-title">
+    <div class="container">
+      <div class="block-head"><h2 id="fit-title">Which app fits which team</h2></div>
+      <ul class="apps">{fits}
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="device-title">
+    <div class="container">
+      <div class="block-head">
+        <h2 id="device-title">Everything runs on the device.</h2>
+        <p class="intro">The argument for IT: there is no account, no sign in and no server of ours that receives your content.</p>
+      </div>
+      <ul class="grid grid-3">
+        <li class="card glass">{glyph("shield")}<h3>No content leaves the device</h3><p>Reading aloud, transcription, speaker identification and voice follow run on the iPhone or iPad. Documents, recordings, transcripts and scripts stay in each app's storage.</p></li>
+        <li class="card glass">{glyph("lock")}<h3>No accounts to manage</h3><p>Nobody signs up or signs in. There is no user directory and no data of ours to export or delete.</p></li>
+        <li class="card glass">{glyph("keys")}<h3>Managed configuration</h3><p>Turn off ads and analytics for every managed device with two AppConfig keys, below.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="buy" aria-labelledby="buy-title">
+    <div class="container">
+      <div class="block-head"><h2 id="buy-title">How to buy</h2></div>
+      <ol class="steps">
+        <li class="card glass"><h3>Find the app</h3><p>In {o['manager']}, open Apps and Books and search for the Sayloud app you need.</p></li>
+        <li class="card glass"><h3>Buy seats</h3><p>Choose the plan and the number of seats for {o['who']}, and buy.</p></li>
+        <li class="card glass"><h3>Assign with your MDM</h3><p>Assign the seats to devices or people with your device management, and push the managed configuration if you want it.</p></li>
+      </ol>
+      <p class="pricing glass">{o['pricing']}</p>
+    </div>
+  </section>
+
+  <section class="block" id="it" aria-labelledby="it-title">
+    <div class="container">
+      <div class="block-head">
+        <h2 id="it-title">Managed configuration for IT</h2>
+        <p class="intro">The three apps read the standard managed app configuration (AppConfig) that your MDM sends. Both keys are optional and off unless you set them.</p>
+      </div>
+      <div class="table-wrap"><table class="legal-table">
+        <thead><tr><th scope="col">Key</th><th scope="col">Type</th><th scope="col">When true</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>disableAds</code></th><td data-label="Type">Boolean</td><td data-label="When true">No ads, no Google consent form and no App Tracking Transparency prompt.</td></tr>
+          <tr><th scope="row"><code>disableAnalytics</code></th><td data-label="Type">Boolean</td><td data-label="When true">No analytics and no crash reports leave the device.</td></tr>
+        </tbody>
+      </table></div>
+      <p class="code-label">Ready to paste into your MDM's app configuration for each Sayloud app. If your MDM asks only for the keys, use the part inside <code>&lt;dict&gt;</code>.</p>
+      <pre class="code glass" tabindex="0"><code>{esc(APPCONFIG_XML)}</code></pre>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="gdpr-title">
+    <div class="container">
+      <div class="block-head"><h2 id="gdpr-title">Privacy and GDPR, in short</h2></div>
+      <div class="ledger">
+        <section class="glass" aria-labelledby="gdpr-a">
+          <h3 id="gdpr-a">What stays on the device</h3>
+          <ul>
+            <li>Every document, recording, transcript, script and setting, in each app's own storage.</li>
+            <li>Speech recognition, speaker identification, reading aloud and voice follow.</li>
+            <li>No account, so we hold no personal data about your users.</li>
+            {kids}
+          </ul>
+        </section>
+        <section class="glass" aria-labelledby="gdpr-b">
+          <h3 id="gdpr-b">The few services involved</h3>
+          <ul>
+            <li><strong>Apple and RevenueCat</strong> check which plan the app has.</li>
+            <li><strong>Google AdMob and Firebase</strong> show ads and collect usage statistics and crash reports, unless you turn them off with the keys above.</li>
+            <li><strong>Hugging Face</strong> serves the speech models Speech to Text downloads once; the download carries the IP address and no audio.</li>
+          </ul>
+        </section>
+      </div>
+      <p class="more">Visto Apps, the brand of Darius Cirjan, is the publisher and data controller. Each app's policy lists exactly what it collects and which permissions it asks for:</p>
+      <ul class="plain-links">{privacy_links}</ul>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="inner glass">
+        <h2 id="contact-title">Questions about seats or setup?</h2>
+        <p class="cta-note">Write to us with the apps, the number of seats and your country.</p>
+        <div class="cta-row"><a class="btn-ghost" href="mailto:{EMAIL}">{EMAIL}</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+"""
+    ld = {"@context": "https://schema.org", "@graph": [ORG,
+          {"@type": "WebPage", "@id": SITE + path, "url": SITE + path, "name": o["title"], "description": o["desc"], "inLanguage": "en",
+           "publisher": {"@id": "https://vistoapps.com/#org"}},
+          {"@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Sayloud", "item": f"{SITE}/"},
+              {"@type": "ListItem", "position": 2, "name": f"Sayloud for {o['short']}", "item": SITE + path}]}]}
+    write(f"{o['slug']}/index.html", head(o["title"], o["desc"], path, ld=(ld,), preload="/img/tts-384.webp") + header(k) + body + footer())
+
 if __name__ == "__main__":
     build_index()
     for a in ORDER: build_app(a)
     build_support()
+    build_org("business")
+    build_org("education")
     build_404()
     for a in ORDER:
         build_app_legal(a, "privacy")

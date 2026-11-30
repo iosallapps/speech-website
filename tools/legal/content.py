@@ -66,7 +66,9 @@ SHARED_ROWS = [
 ]
 HUGGING_FACE = ("Hugging Face", "https://huggingface.co/privacy", "Hugging Face, Inc. (USA)",
                 "Your IP address and the standard information of a download request. No audio, text or identifier from the app.",
-                "Downloading the on-device Whisper speech model once, the first time a file needs it. Transcription itself then runs on the device.",
+                "Downloading two on-device models, each once: the Whisper speech model, the first time a file needs it, and the "
+                "speaker identification model (about 21.6 MB), the first time you identify speakers. Transcription and speaker "
+                "identification then run on the device.",
                 CONTRACT, "Set by Hugging Face (see its policy). Outside the EEA.")
 
 # ---------------------------------------------------------------- per-app facts
@@ -94,19 +96,40 @@ APP_PRIVACY = {
     ),
     "stt": dict(
         glance_extra="Speech recognition runs on your device. Your audio and videos are not sent to us or to any speech service.",
-        local=("<p>Transcripts, their timings, Prompter scripts and settings are stored only in the app's storage on your device. We "
-               "have no server that receives them and we cannot see them. Live transcription uses Apple's on-device speech "
-               "recognition. Audio and video files you pick are read on the device and transcribed with Apple's on-device "
-               "recognition or with an on-device Whisper speech model (see section 4 for how it is downloaded). Title, Summary, Key "
-               "points and Clean up in the transcript editor use Apple Intelligence on the device, where it is available. You can "
-               "delete any transcript in the app, and deleting the app removes everything.</p>"),
+        local=("<p>Transcripts, their timings, the audio of your recordings, speaker names, folders, your custom dictionary, "
+               "Prompter scripts and settings are stored only in the app's storage on your device. We have no server that "
+               "receives them and we cannot see them.</p><ul>"
+               "<li><strong>Recordings.</strong> The audio of a recording is kept on the device beside its transcript, so you "
+               "can play it back and export it. A setting deletes the audio once the transcription is done.</li>"
+               "<li><strong>Transcription.</strong> Live transcription uses Apple's on-device speech recognition. Audio and video "
+               "files are read on the device and transcribed with Apple's on-device recognition or with an on-device Whisper "
+               "speech model (see section 4 for how it is downloaded).</li>"
+               "<li><strong>Speaker identification.</strong> Runs on the device with a speaker model downloaded once (see section "
+               "4). Your audio is not sent anywhere to tell speakers apart.</li>"
+               "<li><strong>Custom dictionary.</strong> The names and terms you add stay on the device and are only given to the "
+               "on-device recognisers.</li>"
+               "<li><strong>Files shared into the app.</strong> An audio file or a video you share into Sayloud from another app "
+               "with the share sheet is copied into the app's storage on your device and transcribed there.</li>"
+               "<li><strong>Apple Watch.</strong> The Watch app records on your Watch and sends the recording to your iPhone with "
+               "Apple's WatchConnectivity, directly between your own devices. Nothing goes to our servers.</li>"
+               "<li><strong>Widgets and Control Center.</strong> They read what they show from storage shared between the app and "
+               "its widgets on your device.</li>"
+               "<li><strong>Apple Intelligence.</strong> Title, Summary, Key points and Clean up in the transcript editor use "
+               "Apple Intelligence on the device, where it is available.</li></ul>"
+               "<p>You can delete any transcript in the app, and deleting the app removes everything.</p>"),
         extra_rows=[HUGGING_FACE],
         notes=["The app does not send your audio, your videos or your transcripts to any of these services."],
         permissions=["<strong>Microphone.</strong> For live transcription. The audio is turned into text on the device and is not "
                      "sent anywhere.",
+                     "<strong>Microphone on Apple Watch.</strong> To record on the Watch. The recording goes to your iPhone, which "
+                     "turns it into text on the device.",
                      "<strong>Speech recognition.</strong> Apple's recogniser, run on the device. If a language is only recognised "
                      "on Apple's servers, the app reports it unavailable instead of sending audio.",
-                     "<strong>Files and videos you pick.</strong> Only the file you choose is read, on the device.",
+                     "<strong>Files and videos you pick or share into the app.</strong> Only the file you choose is read, on the "
+                     "device.",
+                     "<strong>Notifications (optional).</strong> Asked only from the file screen, never at launch, so the app can "
+                     "tell you \"your transcript is ready\" when a file finishes in the background. These are local alerts "
+                     "posted by the app itself; no push server is involved. Say Not now and the app does not ask again.",
                      "<strong>Tracking (App Tracking Transparency).</strong> Asked once, after the consent form. If you choose Ask "
                      "App Not to Track, the IDFA is not shared and ads are not personalised with it."],
         transfers="Google, RevenueCat and Hugging Face",
@@ -241,11 +264,12 @@ APP_TERMS = {
         voices=True,
     ),
     "stt": dict(
-        does=("turns live speech and audio or video files into text on the device, with export as plain text, SRT or WebVTT, a "
-              "transcript editor and a simple prompter."),
+        does=("turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain "
+              "text, SRT or WebVTT, audio export, a transcript editor, an Apple Watch app and a simple prompter."),
         free="ads, a monthly transcription allowance, shorter files and two prompter sessions a month",
-        plan="removes ads and adds unlimited transcription, longer files and unlimited prompter sessions",
-        accuracy="Transcriptions and summaries are made automatically and can contain mistakes.",
+        plan="removes ads and adds unlimited transcription, longer files, speaker identification and unlimited prompter sessions",
+        plan_note=" Speaker identification is available only with the plan.",
+        accuracy="Transcriptions, speaker labels and summaries are made automatically and can contain mistakes.",
         voices=False,
     ),
     "prompter": dict(
@@ -287,7 +311,7 @@ def terms(app):
         section("purchases", 4, "Purchases and subscriptions", ul([
             f"{name} is free to download, with {f['free']}. Its plan {f['plan']}, as an auto-renewing subscription (weekly, "
             "monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). "
-            "The plan applies only to this app. The limits that apply to you are shown in the app.",
+            "The plan applies only to this app. The limits that apply to you are shown in the app." + f.get("plan_note", ""),
             "Prices are shown in the app and in the store before you buy, in your currency, with VAT where applicable. "
             "Payment is taken by the App Store when you confirm.",
             "Subscriptions renew automatically at the same price for the same period unless you cancel at least 24 hours "

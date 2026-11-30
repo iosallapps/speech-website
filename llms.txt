@@ -6,14 +6,19 @@
 Reads PDFs, EPUBs, TXT and RTF files, web pages by link, scanned printed pages and pasted text aloud, highlighting each word. 28 natural English voices (American and British accents) run on the device and work offline; other languages use the device's built-in voices. Speed from 0.5x to 4x, sleep timer, custom pronunciations, Lock Screen controls and a Live Activity, Home and Lock Screen widgets, Siri and Shortcuts, a library with folders, reading themes including OpenDyslexic, and a simple prompter. Free with ads, two natural voices and two prompter sessions a month; a plan removes ads and adds all natural voices and unlimited prompter sessions. App Store: https://apps.apple.com/app/id6832241608
 
 ## Sayloud: Speech to Text
-Live transcription and audio or video file transcription on the device (Apple speech recognition, plus an on-device speech model downloaded once for files). Export as plain text, SRT or WebVTT, a transcript editor with search, title, summary, key points and clean up with Apple Intelligence where available, and a simple prompter. Free with ads, 10 minutes of transcription a month and files up to 10 minutes; a plan removes ads and limits, with files up to 3 hours. App Store: https://apps.apple.com/app/id6840684756
+Live transcription and audio or video file transcription on the device (Apple speech recognition, plus an on-device speech model downloaded once for files), with automatic language detection for files. Speaker identification on the device (with a plan), a custom dictionary, find and replace, folders and a calendar, title, summary, key points and clean up with Apple Intelligence where available. Export as plain text, SRT or WebVTT, and the audio as M4A or WAV; recordings keep their audio on the device unless set to delete it after transcription. Apple Watch app, widgets, a Control Center control, a share extension and a simple prompter. Free with ads, 10 minutes of transcription a month and files up to 10 minutes; a plan removes ads and limits, with files up to 3 hours and speaker identification. App Store: https://apps.apple.com/app/id6840684756
 
 ## Sayloud: Teleprompter
 A teleprompter whose script follows your voice (on-device speech recognition) or scrolls at a set pace, with recording from the front camera saved to Photos, a countdown, mirroring for prompter glass, a reading line, text size, a scripts library and keyboard control. Free with ads and two sessions a month; a plan removes ads and the session limit. App Store: https://apps.apple.com/app/id6840685000
 
 Plans in each app: weekly, monthly or yearly subscription, or a one-time lifetime purchase. A plan applies only to the app it was bought in. All three need iOS 18 or later. Each app has its own Privacy Policy and Terms of Use.
 
+## For organizations
+Organizations buy seats of the three apps through Apple Business Manager or Apple School Manager and assign them with their MDM. Volume discounts from 11 seats; education pricing for verified schools. Managed app configuration (AppConfig) keys, both Boolean: disableAds (no ads, no consent form, no tracking prompt) and disableAnalytics (no analytics or crash reports leave the device).
+
 ## Pages
+- [Sayloud for Business](https://sayloudapp.com/business/)
+- [Sayloud for Education](https://sayloudapp.com/education/)
 - [Home](https://sayloudapp.com/)
 - [Sayloud: Text to Speech](https://sayloudapp.com/text-to-speech/)
 - [Sayloud: Speech to Text](https://sayloudapp.com/speech-to-text/)
