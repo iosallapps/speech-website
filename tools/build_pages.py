@@ -692,7 +692,7 @@ def build_app_support(a):
       <h1>Support</h1>
       <p class="lede">Help with {d['name']} for iPhone and iPad. On your Home Screen the app is called {d['home']}.</p>
     </div>
-    <div class="stage">{obj_img(a, "11rem", alt="", eager=True)}</div>
+    <div class="stage">{obj_img(a, "11rem", alt="")}</div>
   </div>
   <nav aria-label="On this page"><ul class="jump">
     <li><a href="#contact">Contact</a></li><li><a href="#using">Using the app</a></li><li><a href="#purchases">Purchases</a></li><li><a href="#privacy">Data and privacy</a></li><li><a href="#requirements">Requirements</a></li>

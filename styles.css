@@ -391,3 +391,9 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .plain-links a { color: var(--ink); text-underline-offset: 3px; }
 .cta-note { margin: -0.75rem 0 1.25rem; color: var(--text-2); }
 @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+.legal-page .btn-store:hover { color: var(--btn-text); }
+.legal-page .cta-band h2 { margin: 0 auto 1.6rem; }
+@media (min-width: 861px) and (max-width: 1080px) {
+  .logo-family { display: none; }
+  .nav-links a { padding: .45rem .6rem; }
+}
