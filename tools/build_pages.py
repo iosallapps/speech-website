@@ -3,7 +3,7 @@
 
 Edit copy here (APPS, PAGES, FAMILY_FAQ, SUPPORT_*) or the legal text in tools/legal/content.py, then run this script and commit
 the regenerated pages. Header, footer and head tags are shared, so change them once here. Bump V to bust caches."""
-import json, sys, html
+import json, sys, html, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -11,7 +11,7 @@ LEGAL = ROOT / "tools" / "legal"
 sys.path.insert(0, str(LEGAL))
 import content as legal
 SITE = "https://sayloudapp.com"
-V = "20261130b"
+V = "20261130c"
 EMAIL = "iosallapps@gmail.com"
 UPDATED = "November 30, 2026"
 
@@ -112,10 +112,10 @@ ORG = {"@type": "Organization", "@id": "https://vistoapps.com/#org", "name": "Vi
 FAMILY_OG_ALT = "The three Sayloud objects: a black speaker with blue light, a microphone with a mint ring and a teleprompter with amber text lines."
 THEME = {None: ("#f5f5f7", "#0b0b0c")}
 
-def obj_img(a, sizes, alt="", eager=False, width=600):
+def obj_img(a, sizes, alt="", eager=False, width=600, lazy=True):
     """The app's object art, 600 and 1200 px WebP, transparent."""
     k = APPS[a]["icon"]
-    load = ' fetchpriority="high"' if eager else ' loading="lazy"'
+    load = ' fetchpriority="high"' if eager else (' loading="lazy"' if lazy else "")
     return (f'<img src="/img/obj-{k}-600.webp" srcset="/img/obj-{k}-600.webp 600w, /img/obj-{k}-1200.webp 1200w" '
             f'sizes="{sizes}" alt="{esc(alt)}" width="{width}" height="{width}" decoding="async"{load}>')
 
@@ -131,8 +131,10 @@ def head(title, desc, path, og_title=None, og_image="/img/og-sayloud.jpg", og_al
     itunes = f'<meta name="apple-itunes-app" content="app-id={app_id}">\n' if app_id else ""
     if a:
         k = APPS[a]["icon"]
-        icons = (f'<link rel="icon" type="image/png" sizes="32x32" href="/img/{k}-favicon-32.png">\n'
-                 f'<link rel="icon" type="image/png" sizes="16x16" href="/img/{k}-favicon-16.png">\n'
+        icons = (f'<link rel="icon" type="image/png" sizes="32x32" href="/img/{k}-favicon-32.png" media="(prefers-color-scheme: light)">\n'
+                 f'<link rel="icon" type="image/png" sizes="16x16" href="/img/{k}-favicon-16.png" media="(prefers-color-scheme: light)">\n'
+                 f'<link rel="icon" type="image/png" sizes="32x32" href="/img/{k}-dark-favicon-32.png" media="(prefers-color-scheme: dark)">\n'
+                 f'<link rel="icon" type="image/png" sizes="16x16" href="/img/{k}-dark-favicon-16.png" media="(prefers-color-scheme: dark)">\n'
                  f'<link rel="apple-touch-icon" sizes="180x180" href="/img/{k}-touch-180.png">\n')
         site_name, web_title = APPS[a]["name"], APPS[a]["home"]
     else:
@@ -293,7 +295,15 @@ def footer(a=None):
 </html>
 '''
 
+ICON_IMG = re.compile(r'<img ([^>]*?)src="/img/(tts|stt|prompter)-(160|384)\.webp"([^>]*)>')
+
+def dark_icons(text):
+    """Every app icon gets its dark twin in dark mode (<picture> is display: contents, so layout is unchanged)."""
+    return ICON_IMG.sub(lambda m: (f'<picture><source srcset="/img/{m[2]}-dark-{m[3]}.webp" media="(prefers-color-scheme: dark)">'
+                                   f'<img {m[1]}src="/img/{m[2]}-{m[3]}.webp"{m[4]}></picture>'), text)
+
 def write(rel, text):
+    text = dark_icons(text)
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text)
@@ -340,7 +350,7 @@ def build_index():
           </div>
           <p class="card-legal"><a href="/{d['slug']}/support/">Support<span class="visually-hidden"> for {esc(d['name'])}</span></a><a href="/{d['slug']}/privacy/">Privacy Policy<span class="visually-hidden"> for {esc(d['name'])}</span></a><a href="/{d['slug']}/terms/">Terms of Use<span class="visually-hidden"> for {esc(d['name'])}</span></a></p>
         </li>'''
-    trio = "".join(f'<li><a class="stage {APPS[a]["tint"]}" href="/{APPS[a]["slug"]}/">{obj_img(a, "(max-width: 600px) 30vw, 18rem", eager=(a == "stt"))}<span>{APPS[a]["short"]}</span></a></li>' for a in ORDER)
+    trio = "".join(f'<li><a class="stage {APPS[a]["tint"]}" href="/{APPS[a]["slug"]}/">{obj_img(a, "(max-width: 600px) 30vw, 18rem", lazy=False)}<span>{APPS[a]["short"]}</span></a></li>' for a in ORDER)
     ld_main = {"@context": "https://schema.org", "@graph": [
         ORG,
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/", "name": "Sayloud", "inLanguage": "en", "publisher": {"@id": "https://vistoapps.com/#org"}},
