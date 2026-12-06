@@ -396,7 +396,6 @@
  "When you import a web page by its link, the app downloads that page straight from the website, like a browser would, so the site sees your IP address. We never receive the link or the page.": "当你通过链接导入网页时，App 会像浏览器一样直接从该网站下载页面，因此该网站会看到你的 IP 地址。我们永远不会收到该链接或页面。",
  "<strong>Camera.</strong> To scan printed pages. Text is recognised on the device, images are not uploaded.": "<strong>相机。</strong>用于扫描印刷页面。文字在设备上识别，图像不会上传。",
  "<strong>Files you pick.</strong> Only the file you choose to import is read, on the device.": "<strong>你选择的文件。</strong>只读取你选择导入的文件，在设备上读取。",
- "<strong>Notifications.</strong> Local alerts posted by the app itself, for example when a link you saved for import has been fetched. No push server is involved.": "<strong>通知。</strong>由 App 自身发出的本地提醒，例如你保存待导入的链接已获取完成时。不涉及任何推送服务器。",
  "<strong>Tracking (App Tracking Transparency).</strong> Asked once, after the consent form. If you choose Ask App Not to Track, the IDFA is not shared and ads are not personalised with it.": "<strong>追踪（App Tracking Transparency）。</strong>在同意表单之后询问一次。如果你选择“要求App不追踪”，IDFA 不会被共享，也不会用于个性化广告。",
  "Google and RevenueCat": "Google 和 RevenueCat",
  "What is free, and what does a plan add?": "哪些免费，方案又增加了什么？",
@@ -455,7 +454,6 @@
  "<strong>Microphone on Apple Watch.</strong> To record on the Watch. The recording goes to your iPhone, which turns it into text on the device.": "<strong>Apple Watch 上的麦克风。</strong>用于在 Watch 上录音。录音会传到你的 iPhone，由 iPhone 在设备上转成文字。",
  "<strong>Speech recognition.</strong> Apple's recogniser, run on the device. If a language is only recognised on Apple's servers, the app reports it unavailable instead of sending audio.": "<strong>语音识别。</strong>Apple 的识别器，在设备上运行。如果某种语言只能在 Apple 的服务器上识别，App 会提示不可用，而不会发送音频。",
  "<strong>Files and videos you pick or share into the app.</strong> Only the file you choose is read, on the device.": "<strong>你在 App 中选择或分享到 App 的文件和视频。</strong>只读取你选择的文件，在设备上读取。",
- "<strong>Notifications (optional).</strong> Asked only from the file screen, never at launch, so the app can tell you \"your transcript is ready\" when a file finishes in the background. These are local alerts posted by the app itself; no push server is involved. Say Not now and the app does not ask again.": "<strong>通知（可选）。</strong>只在文件界面中询问，绝不在启动时询问，以便文件在后台处理完成时，App 能告诉你“你的转录文本已就绪”。这些是由 App 自身发出的本地提醒，不涉及任何推送服务器。选择“以后”，App 就不会再次询问。",
  "Google, RevenueCat and Hugging Face": "Google、RevenueCat 和 Hugging Face",
  "Voice follow runs on your device. Your voice and your videos are not sent to us or to any speech service.": "语音跟随在你的设备上运行。你的声音和视频不会发送给我们或任何语音服务。",
  "Scripts and settings are stored only in the app's storage on your device. We have no server that receives them and we cannot see them. Voice follow uses Apple's on-device speech recognition. Videos you record are saved to your Photos library, which you manage in Photos. You can delete any script in the app, and deleting the app removes everything it stored.": "文稿和设置只存储在你设备上的 App 存储空间中。我们没有接收这些内容的服务器，也无法查看它们。语音跟随使用 Apple 的设备端语音识别。你录制的视频保存在照片图库中，由你在“照片”中管理。你可以在 App 中删除任意文稿，删除 App 则会移除它存储的所有内容。",
@@ -525,7 +523,6 @@
  "Changes": "变更",
  "Visto Apps is the brand of Darius Cirjan, the developer and data controller. This policy explains what the {name} app for iPhone and iPad and the website https://sayloudapp.com do with personal data. It covers only {name}.": "Visto Apps 是开发者兼数据控制者 Darius Cirjan 旗下的品牌。本政策说明 iPhone 和 iPad 版 {name} App 以及网站 https://sayloudapp.com 如何处理个人数据。本政策仅适用于 {name}。",
  "Contact for any privacy question or request: {email}. Website: {site}. We answer within one month (art. 12 GDPR). We are not required to appoint a Data Protection Officer.": "任何隐私问题或请求的联系方式：{email}。网站：{site}。我们会在一个月内答复（GDPR 第 12 条）。我们无须任命数据保护官。",
- "date|November 30, 2026": "2026年11月30日",
  "Last updated: {date}.": "最后更新：{date}。",
  "No account. The app does not ask for your name, email or phone number.": "没有账户。App 不会询问你的姓名、电子邮件地址或电话号码。",
  "The free version shows ads from Google AdMob. Personalised ads only with your consent; in the EEA, UK and Switzerland no ad loads before you answer the consent form.": "免费版会展示来自 Google AdMob 的广告。个性化广告仅在你同意后展示；在欧洲经济区、英国和瑞士，你回答同意表单之前不会加载任何广告。",
@@ -664,5 +661,9 @@
  "More guides": "更多指南",
  "Is there a free trial?": "有免费试用吗？",
  "Weekly, monthly and yearly plans start with a 7-day free trial for eligible Apple Accounts.": "符合条件的 Apple 账户订阅周付、月付和年付方案时，可先免费试用 7 天。",
- "Yes. The weekly, monthly and yearly plans start with a 7-day free trial for eligible Apple Accounts. The app shows the trial and the price before you subscribe and, if you allow notifications, reminds you 2 days before the trial ends. Cancel at least 24 hours before it ends and you pay nothing. The lifetime purchase has no trial.": "有。符合条件的 Apple 账户订阅周付、月付和年付方案时，可先免费试用 7 天。订阅前 App 会显示试用期和价格；如果你允许通知，App 会在试用结束前 2 天提醒你。在试用结束前至少 24 小时取消，就不会产生任何费用。永久购买没有试用期。"
+ "Yes. The weekly, monthly and yearly plans start with a 7-day free trial for eligible Apple Accounts. The app shows the trial and the price before you subscribe and, if you allow notifications, reminds you 2 days before the trial ends. Cancel at least 24 hours before it ends and you pay nothing. The lifetime purchase has no trial.": "有。符合条件的 Apple 账户订阅周付、月付和年付方案时，可先免费试用 7 天。订阅前 App 会显示试用期和价格；如果你允许通知，App 会在试用结束前 2 天提醒你。在试用结束前至少 24 小时取消，就不会产生任何费用。永久购买没有试用期。",
+ "<strong>Notifications (optional).</strong> Asked during onboarding. Local alerts posted by the app itself: a reminder 2 days before a free trial ends, or a note when a link you saved for import has been fetched. No push server is involved.": "<strong>通知（可选）。</strong> 在初次引导时请求。由 App 自身发出的本地提醒：免费试用结束前 2 天的提醒，或你保存待导入的链接已获取完成的通知。不使用任何推送服务器。",
+ "<strong>Notifications (optional).</strong> Asked during onboarding, so the app can remind you 2 days before a free trial ends and tell you when a file finishes transcribing in the background. These are local alerts posted by the app itself; no push server is involved.": "<strong>通知（可选）。</strong> 在初次引导时请求，以便 App 在免费试用结束前 2 天提醒你，并在文件于后台转写完成时通知你。这些是 App 自身发出的本地提醒；不使用任何推送服务器。",
+ "<strong>Notifications (optional).</strong> Asked during onboarding when a free trial is available, so the app can remind you 2 days before the trial ends. A local alert posted by the app itself; no push server is involved.": "<strong>通知（可选）。</strong> 在有免费试用时于初次引导中请求，以便 App 在试用结束前 2 天提醒你。这是 App 自身发出的本地提醒；不使用任何推送服务器。",
+ "date|December 6, 2026": "2026年12月6日"
 }

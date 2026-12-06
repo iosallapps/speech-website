@@ -10,7 +10,7 @@ MAIL = f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
 
 
 def updated():
-    return _("November 30, 2026", ctx="date")
+    return _("December 6, 2026", ctx="date")
 
 
 def toc(items):
@@ -108,8 +108,9 @@ def app_privacy(key):
                      "would, so the site sees your IP address. We never receive the link or the page.")],
             permissions=[_("<strong>Camera.</strong> To scan printed pages. Text is recognised on the device, images are not uploaded."),
                          _("<strong>Files you pick.</strong> Only the file you choose to import is read, on the device."),
-                         _("<strong>Notifications.</strong> Local alerts posted by the app itself, for example when a link you saved "
-                           "for import has been fetched. No push server is involved."),
+                         _("<strong>Notifications (optional).</strong> Asked during onboarding. Local alerts posted by the app itself: a "
+                           "reminder 2 days before a free trial ends, or a note when a link you saved for import has been fetched. No push "
+                           "server is involved."),
                          tracking_permission()],
             transfers=_("Google and RevenueCat"),
         )
@@ -147,9 +148,9 @@ def app_privacy(key):
                            "on Apple's servers, the app reports it unavailable instead of sending audio."),
                          _("<strong>Files and videos you pick or share into the app.</strong> Only the file you choose is read, on the "
                            "device."),
-                         _("<strong>Notifications (optional).</strong> Asked only from the file screen, never at launch, so the app can "
-                           "tell you \"your transcript is ready\" when a file finishes in the background. These are local alerts "
-                           "posted by the app itself; no push server is involved. Say Not now and the app does not ask again."),
+                         _("<strong>Notifications (optional).</strong> Asked during onboarding, so the app can remind you 2 days before a "
+                           "free trial ends and tell you when a file finishes transcribing in the background. These are local alerts "
+                           "posted by the app itself; no push server is involved."),
                          tracking_permission()],
             transfers=_("Google, RevenueCat and Hugging Face"),
         )
@@ -165,6 +166,9 @@ def app_privacy(key):
                      _("<strong>Speech recognition.</strong> Apple's recogniser, run on the device, to keep the script at your place."),
                      _("<strong>Camera.</strong> To film you with the front camera when you turn on recording."),
                      _("<strong>Photo library (add only).</strong> To save the videos you record. The app never reads your photos."),
+                     _("<strong>Notifications (optional).</strong> Asked during onboarding when a free trial is available, so the "
+                       "app can remind you 2 days before the trial ends. A local alert posted by the app itself; no push server is "
+                       "involved."),
                      tracking_permission()],
         transfers=_("Google and RevenueCat"),
     )

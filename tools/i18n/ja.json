@@ -396,7 +396,6 @@
  "When you import a web page by its link, the app downloads that page straight from the website, like a browser would, so the site sees your IP address. We never receive the link or the page.": "リンクからWebページを読み込むと、アプリはブラウザと同じようにそのページをWebサイトから直接ダウンロードするため、サイト側にはあなたのIPアドレスが伝わります。私たちがリンクやページを受け取ることはありません。",
  "<strong>Camera.</strong> To scan printed pages. Text is recognised on the device, images are not uploaded.": "<strong>カメラ。</strong>印刷されたページをスキャンするため。文字はデバイス上で認識され、画像はアップロードされません。",
  "<strong>Files you pick.</strong> Only the file you choose to import is read, on the device.": "<strong>選んだファイル。</strong>読み込むために選んだファイルだけを、デバイス上で読み取ります。",
- "<strong>Notifications.</strong> Local alerts posted by the app itself, for example when a link you saved for import has been fetched. No push server is involved.": "<strong>通知。</strong>アプリ自体が出すローカル通知です。たとえば、読み込み用に保存したリンクの取得が完了したときに表示されます。プッシュサーバは使用しません。",
  "<strong>Tracking (App Tracking Transparency).</strong> Asked once, after the consent form. If you choose Ask App Not to Track, the IDFA is not shared and ads are not personalised with it.": "<strong>トラッキング（App Tracking Transparency）。</strong>同意フォームのあとに1回だけ確認します。「アプリにトラッキングしないように要求」を選ぶと、IDFAは共有されず、広告のパーソナライズにも使われません。",
  "Google and RevenueCat": "GoogleとRevenueCat",
  "What is free, and what does a plan add?": "無料で使えるものと、プランで追加されるものは？",
@@ -455,7 +454,6 @@
  "<strong>Microphone on Apple Watch.</strong> To record on the Watch. The recording goes to your iPhone, which turns it into text on the device.": "<strong>Apple Watchのマイク。</strong>Watchで録音するため。録音はiPhoneに送られ、iPhoneがデバイス上でテキストにします。",
  "<strong>Speech recognition.</strong> Apple's recogniser, run on the device. If a language is only recognised on Apple's servers, the app reports it unavailable instead of sending audio.": "<strong>音声認識。</strong>デバイス上で動作するAppleの認識機能です。Appleのサーバでしか認識できない言語の場合、アプリはオーディオを送るのではなく、利用不可と表示します。",
  "<strong>Files and videos you pick or share into the app.</strong> Only the file you choose is read, on the device.": "<strong>アプリで選んだファイルやビデオ、アプリに共有したもの。</strong>選んだファイルだけを、デバイス上で読み取ります。",
- "<strong>Notifications (optional).</strong> Asked only from the file screen, never at launch, so the app can tell you \"your transcript is ready\" when a file finishes in the background. These are local alerts posted by the app itself; no push server is involved. Say Not now and the app does not ask again.": "<strong>通知（任意）。</strong>起動時ではなくファイル画面でだけ確認し、ファイルの処理がバックグラウンドで終わったときに「文字起こしができました」と知らせるために使います。アプリ自体が出すローカル通知で、プッシュサーバは使用しません。「今はしない」を選ぶと、再び確認することはありません。",
  "Google, RevenueCat and Hugging Face": "Google、RevenueCat、Hugging Face",
  "Voice follow runs on your device. Your voice and your videos are not sent to us or to any speech service.": "音声追従はデバイス上で動作します。声やビデオが、私たちやどの音声サービスに送られることもありません。",
  "Scripts and settings are stored only in the app's storage on your device. We have no server that receives them and we cannot see them. Voice follow uses Apple's on-device speech recognition. Videos you record are saved to your Photos library, which you manage in Photos. You can delete any script in the app, and deleting the app removes everything it stored.": "原稿と設定は、デバイス上のアプリのストレージにのみ保存されます。私たちにはそれらを受け取るサーバがなく、内容を見ることもできません。音声追従には、Appleのデバイス上の音声認識を使います。録画したビデオは写真ライブラリに保存され、写真アプリで管理します。原稿はアプリ内でいつでも削除でき、アプリを削除すると、アプリが保存したものはすべて削除されます。",
@@ -525,7 +523,6 @@
  "Changes": "変更",
  "Visto Apps is the brand of Darius Cirjan, the developer and data controller. This policy explains what the {name} app for iPhone and iPad and the website https://sayloudapp.com do with personal data. It covers only {name}.": "Visto Appsは、開発者でありデータ管理者であるDarius Cirjanのブランドです。このポリシーでは、iPhoneとiPad用の{name}アプリと、Webサイト（ https://sayloudapp.com ）が個人データをどう扱うかを説明します。対象は{name}のみです。",
  "Contact for any privacy question or request: {email}. Website: {site}. We answer within one month (art. 12 GDPR). We are not required to appoint a Data Protection Officer.": "プライバシーに関する質問や請求の連絡先：{email}。Webサイト：{site}。1か月以内に回答します（GDPR第12条）。当方にはデータ保護責任者を任命する義務はありません。",
- "date|November 30, 2026": "2026年11月30日",
  "Last updated: {date}.": "最終更新日：{date}。",
  "No account. The app does not ask for your name, email or phone number.": "アカウントはありません。アプリが名前、メールアドレス、電話番号を求めることはありません。",
  "The free version shows ads from Google AdMob. Personalised ads only with your consent; in the EEA, UK and Switzerland no ad loads before you answer the consent form.": "無料版では、Google AdMobの広告が表示されます。パーソナライズ広告は同意がある場合のみ表示します。EEA、英国、スイスでは、同意フォームに回答するまで広告は読み込まれません。",
@@ -664,5 +661,9 @@
  "More guides": "その他のガイド",
  "Is there a free trial?": "無料トライアルはありますか？",
  "Weekly, monthly and yearly plans start with a 7-day free trial for eligible Apple Accounts.": "週間・月間・年間プランは、対象のApple Accountなら7日間の無料トライアルから始まります。",
- "Yes. The weekly, monthly and yearly plans start with a 7-day free trial for eligible Apple Accounts. The app shows the trial and the price before you subscribe and, if you allow notifications, reminds you 2 days before the trial ends. Cancel at least 24 hours before it ends and you pay nothing. The lifetime purchase has no trial.": "はい。週間・月間・年間プランは、対象のApple Accountなら7日間の無料トライアルから始まります。登録前にアプリがトライアルと価格を表示し、通知を許可していればトライアル終了の2日前にお知らせします。終了の24時間以上前に解約すれば、料金はかかりません。買い切り購入にはトライアルはありません。"
+ "Yes. The weekly, monthly and yearly plans start with a 7-day free trial for eligible Apple Accounts. The app shows the trial and the price before you subscribe and, if you allow notifications, reminds you 2 days before the trial ends. Cancel at least 24 hours before it ends and you pay nothing. The lifetime purchase has no trial.": "はい。週間・月間・年間プランは、対象のApple Accountなら7日間の無料トライアルから始まります。登録前にアプリがトライアルと価格を表示し、通知を許可していればトライアル終了の2日前にお知らせします。終了の24時間以上前に解約すれば、料金はかかりません。買い切り購入にはトライアルはありません。",
+ "<strong>Notifications (optional).</strong> Asked during onboarding. Local alerts posted by the app itself: a reminder 2 days before a free trial ends, or a note when a link you saved for import has been fetched. No push server is involved.": "<strong>通知（任意）。</strong> 初回の案内中に許可を求めます。アプリ自身が表示するローカル通知で、無料トライアル終了の2日前のリマインダーや、読み込み用に保存したリンクの取得完了をお知らせします。プッシュサーバは使いません。",
+ "<strong>Notifications (optional).</strong> Asked during onboarding, so the app can remind you 2 days before a free trial ends and tell you when a file finishes transcribing in the background. These are local alerts posted by the app itself; no push server is involved.": "<strong>通知（任意）。</strong> 初回の案内中に許可を求めます。無料トライアル終了の2日前にお知らせし、バックグラウンドでファイルの文字起こしが終わったときにも通知するためです。アプリ自身が表示するローカル通知で、プッシュサーバは使いません。",
+ "<strong>Notifications (optional).</strong> Asked during onboarding when a free trial is available, so the app can remind you 2 days before the trial ends. A local alert posted by the app itself; no push server is involved.": "<strong>通知（任意）。</strong> 無料トライアルを利用できる場合に、初回の案内中に許可を求めます。トライアル終了の2日前にお知らせするためです。アプリ自身が表示するローカル通知で、プッシュサーバは使いません。",
+ "date|December 6, 2026": "2026年12月6日"
 }
