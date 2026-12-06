@@ -1,0 +1,237 @@
+{
+ "en": {
+  "tts": "Sayloud: Text to Speech",
+  "stt": "Sayloud: Speech to Text",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "ar": {
+  "tts": "Sayloud: تحويل النص إلى كلام",
+  "stt": "Sayloud: تحويل الكلام إلى نص",
+  "prompter": "Sayloud: تيليبرومبتر"
+ },
+ "bn": {
+  "tts": "Sayloud: লেখা থেকে কথা",
+  "stt": "Sayloud: কথা থেকে লেখা",
+  "prompter": "Sayloud: টেলিপ্রম্পটার"
+ },
+ "ca": {
+  "tts": "Sayloud: Text a veu",
+  "stt": "Sayloud: Veu a text",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "cs": {
+  "tts": "Sayloud: čtečka textu",
+  "stt": "Sayloud: řeč na text",
+  "prompter": "Sayloud: teleprompter"
+ },
+ "da": {
+  "tts": "Sayloud: Tekst til tale",
+  "stt": "Sayloud: Tale til tekst",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "de": {
+  "tts": "Sayloud: Text vorlesen lassen",
+  "stt": "Sayloud: Sprache zu Text",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "el": {
+  "tts": "Sayloud: Κείμενο σε ομιλία",
+  "stt": "Sayloud: Ομιλία σε κείμενο",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "es": {
+  "tts": "Sayloud: Texto a voz",
+  "stt": "Sayloud: Voz a texto",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "es-419": {
+  "tts": "Sayloud: Texto a voz",
+  "stt": "Sayloud: Voz a texto",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "fi": {
+  "tts": "Sayloud: Teksti puheeksi",
+  "stt": "Sayloud: Puhe tekstiksi",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "fr": {
+  "tts": "Sayloud: Synthèse vocale",
+  "stt": "Sayloud: Transcription audio",
+  "prompter": "Sayloud: Téléprompteur"
+ },
+ "fr-CA": {
+  "tts": "Sayloud: Synthèse vocale",
+  "stt": "Sayloud: Transcription audio",
+  "prompter": "Sayloud: Téléprompteur"
+ },
+ "gu": {
+  "tts": "Sayloud: લખાણથી અવાજ",
+  "stt": "Sayloud: અવાજથી લખાણ",
+  "prompter": "Sayloud: ટેલિપ્રોમ્પ્ટર"
+ },
+ "he": {
+  "tts": "Sayloud: טקסט לדיבור",
+  "stt": "Sayloud: דיבור לטקסט",
+  "prompter": "Sayloud: טלפרומפטר"
+ },
+ "hi": {
+  "tts": "Sayloud: टेक्स्ट से आवाज़",
+  "stt": "Sayloud: आवाज़ से टेक्स्ट",
+  "prompter": "Sayloud: टेलीप्रॉम्प्टर"
+ },
+ "hr": {
+  "tts": "Sayloud: čitač teksta",
+  "stt": "Sayloud: govor u tekst",
+  "prompter": "Sayloud: teleprompter"
+ },
+ "hu": {
+  "tts": "Sayloud: szövegfelolvasó",
+  "stt": "Sayloud: beszéd szöveggé",
+  "prompter": "Sayloud: teleprompter"
+ },
+ "id": {
+  "tts": "Sayloud: Teks ke Suara",
+  "stt": "Sayloud: Suara ke Teks",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "it": {
+  "tts": "Sayloud: Sintesi vocale",
+  "stt": "Sayloud: Da voce a testo",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "ja": {
+  "tts": "Sayloud: テキスト読み上げ",
+  "stt": "Sayloud: 音声文字起こし",
+  "prompter": "Sayloud: テレプロンプター"
+ },
+ "kn": {
+  "tts": "Sayloud: ಪಠ್ಯದಿಂದ ಧ್ವನಿ",
+  "stt": "Sayloud: ಧ್ವನಿಯಿಂದ ಪಠ್ಯ",
+  "prompter": "Sayloud: ಟೆಲಿಪ್ರಾಂಪ್ಟರ್"
+ },
+ "ko": {
+  "tts": "Sayloud: 텍스트 음성 변환",
+  "stt": "Sayloud: 음성 텍스트 변환",
+  "prompter": "Sayloud: 텔레프롬프터"
+ },
+ "ml": {
+  "tts": "Sayloud: വാചകം ശബ്ദമാക്കൂ",
+  "stt": "Sayloud: ശബ്ദം വാചകമാക്കൂ",
+  "prompter": "Sayloud: ടെലിപ്രോംപ്റ്റർ"
+ },
+ "mr": {
+  "tts": "Sayloud: मजकूर ते आवाज",
+  "stt": "Sayloud: आवाज ते मजकूर",
+  "prompter": "Sayloud: टेलिप्रॉम्प्टर"
+ },
+ "ms": {
+  "tts": "Sayloud: Teks ke Suara",
+  "stt": "Sayloud: Suara ke Teks",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "nb": {
+  "tts": "Sayloud: Tekst til tale",
+  "stt": "Sayloud: Tale til tekst",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "nl": {
+  "tts": "Sayloud: Tekst naar spraak",
+  "stt": "Sayloud: Spraak naar tekst",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "or": {
+  "tts": "Sayloud: ପାଠ୍ୟରୁ ସ୍ୱର",
+  "stt": "Sayloud: ସ୍ୱରରୁ ପାଠ୍ୟ",
+  "prompter": "Sayloud: ଟେଲିପ୍ରମ୍ପଟର"
+ },
+ "pa": {
+  "tts": "Sayloud: ਲਿਖਤ ਤੋਂ ਆਵਾਜ਼",
+  "stt": "Sayloud: ਆਵਾਜ਼ ਤੋਂ ਲਿਖਤ",
+  "prompter": "Sayloud: ਟੈਲੀਪ੍ਰੌਂਪਟਰ"
+ },
+ "pl": {
+  "tts": "Sayloud: czytanie tekstu",
+  "stt": "Sayloud: mowa na tekst",
+  "prompter": "Sayloud: teleprompter"
+ },
+ "pt-BR": {
+  "tts": "Sayloud: Texto para Voz",
+  "stt": "Sayloud: Voz para Texto",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "pt-PT": {
+  "tts": "Sayloud: Texto para Voz",
+  "stt": "Sayloud: Voz para Texto",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "ro": {
+  "tts": "Sayloud: Citire text cu voce",
+  "stt": "Sayloud: Vorbire în text",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "ru": {
+  "tts": "Sayloud: озвучка текста",
+  "stt": "Sayloud: речь в текст",
+  "prompter": "Sayloud: телесуфлёр"
+ },
+ "sk": {
+  "tts": "Sayloud: čítačka textu",
+  "stt": "Sayloud: reč na text",
+  "prompter": "Sayloud: teleprompter"
+ },
+ "sl": {
+  "tts": "Sayloud: branje besedila",
+  "stt": "Sayloud: govor v besedilo",
+  "prompter": "Sayloud: teleprompter"
+ },
+ "sv": {
+  "tts": "Sayloud: Text till tal",
+  "stt": "Sayloud: Tal till text",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "ta": {
+  "tts": "Sayloud: உரையிலிருந்து குரல்",
+  "stt": "Sayloud: குரலிலிருந்து உரை",
+  "prompter": "Sayloud: டெலிப்ராம்ப்டர்"
+ },
+ "te": {
+  "tts": "Sayloud: చదివి వినిపించు",
+  "stt": "Sayloud: వాయిస్ టైపింగ్",
+  "prompter": "Sayloud: టెలిప్రాంప్టర్"
+ },
+ "th": {
+  "tts": "Sayloud: ข้อความเป็นเสียง",
+  "stt": "Sayloud: เสียงเป็นข้อความ",
+  "prompter": "Sayloud: เทเลพรอมเตอร์"
+ },
+ "tr": {
+  "tts": "Sayloud: Metin Okuyucu",
+  "stt": "Sayloud: Konuşmadan Yazıya",
+  "prompter": "Sayloud: Teleprompter"
+ },
+ "uk": {
+  "tts": "Sayloud: Озвучення тексту",
+  "stt": "Sayloud: Мова в текст",
+  "prompter": "Sayloud: Телесуфлер"
+ },
+ "ur": {
+  "tts": "Sayloud: متن سے آواز",
+  "stt": "Sayloud: آواز سے متن",
+  "prompter": "Sayloud: ٹیلی پرامپٹر"
+ },
+ "vi": {
+  "tts": "Sayloud: Đọc văn bản",
+  "stt": "Sayloud: Giọng nói thành chữ",
+  "prompter": "Sayloud: Máy nhắc lời"
+ },
+ "zh-Hans": {
+  "tts": "Sayloud: 文字转语音朗读",
+  "stt": "Sayloud: 语音转文字",
+  "prompter": "Sayloud: 提词器"
+ },
+ "zh-Hant": {
+  "tts": "Sayloud: 文字轉語音朗讀",
+  "stt": "Sayloud: 語音轉文字",
+  "prompter": "Sayloud: 提詞機"
+ }
+}
