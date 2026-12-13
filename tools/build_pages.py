@@ -414,11 +414,10 @@ def define_copy():
           ("lock", _("Lock Screen and widgets"), _("Keep listening with the screen locked, with Lock Screen controls and a Live Activity. Start again from a Home or Lock Screen widget, or with Siri and Shortcuts.")),
           ("folder", _("A library with folders"), _("Everything you add lands in your library. Sort it into folders and pick up where you left off.")),
           ("type", _("Easy on the eyes"), _("Choose a reading theme and a font, including OpenDyslexic.")),
-          ("line", _("A simple prompter, too"), _("Open a script and let it scroll at a steady pace, with the text size and mirroring you want.")),
           ("phone", _("iPhone and iPad", ctx="feature"), _("Works on both, with iOS 18 or later. No account and no sign up.")),
         ],
-        free=[_("Every built-in voice"), _("Two natural voices"), _("Two prompter sessions a month")],
-        full=[_("No ads"), _("All 28 natural voices, even offline"), _("Unlimited prompter sessions")],
+        free=[_("Every built-in voice"), _("Two natural voices")],
+        full=[_("No ads"), _("All 28 natural voices, even offline"), _("Download audio with subtitles"), _("Unlimited scan pages")],
         faq=[
           (_("Which files can it read?"), _("PDF, EPUB, TXT and RTF files, web pages by their link, photographed or scanned printed pages and any text you paste.")),
           (_("Do the voices need an internet connection?"), _("No. The natural voices and the built-in voices run on your iPhone or iPad, so reading works offline. Importing a web page needs a connection.")),
@@ -427,7 +426,7 @@ def define_copy():
           (_("Can I listen with the screen locked?"), _("Yes. Playback keeps going with the screen locked, with controls on the Lock Screen and in a Live Activity, including play, pause and 15 second skips.")),
           (_("How fast can it read?"), _("Anywhere from half speed up to 4x.")),
         ],
-        faq_free=(_("Is it free?"), _("Yes, with ads. A weekly, monthly or yearly subscription, or a one-time lifetime purchase, removes the ads and adds every natural voice and unlimited prompter sessions."))),
+        faq_free=(_("Is it free?"), _("Yes, with ads. A weekly, monthly or yearly subscription, or a one-time lifetime purchase, removes the ads and adds every natural voice, audio download with subtitles and unlimited scan pages."))),
      "stt": dict(
         title=_("{name} for iPhone. Transcribe audio and video", name=n["stt"]),
         desc=_("{name} turns live speech, audio files and videos into text on your iPhone or iPad, tells speakers apart and exports SRT and WebVTT. Your audio stays on the device.", name=n["stt"]),
@@ -444,13 +443,12 @@ def define_copy():
           ("watch", _("Apple Watch"), _("Start a recording on your wrist. The Watch sends it to your iPhone, which turns it into text.")),
           ("grid", _("Widgets and Control Center"), _("Start recording from a Home Screen or Lock Screen widget, or from a control in Control Center.")),
           ("share", _("From any app"), _("Share an audio file or a video from another app straight into Sayloud to transcribe it.")),
-          ("send", _("Read it back to camera"), _("Send a transcript to the built-in prompter and read it back at a steady pace.")),
           ("shield", _("On your device"), _("Recognition, speaker identification and your recordings stay on your device. Keep the audio with each transcript, or have it deleted once the text is done.")),
           ("globe", _("Many languages"), _("Transcribe the languages your device can recognise on the device. Audio is never sent to a server to recognise it.")),
           ("phone", _("iPhone, iPad and Watch"), _("Works on iPhone and iPad with iOS 18 or later, with a companion app on Apple Watch. No account and no sign up.")),
         ],
-        free=[_("10 minutes of transcription a month"), _("Files up to 10 minutes"), _("Two prompter sessions a month")],
-        full=[_("No ads"), _("Unlimited transcription"), _("Files up to 3 hours"), _("Know who said what, with speaker identification"), _("Unlimited prompter sessions")],
+        free=[_("10 minutes of transcription a month"), _("Files up to 10 minutes")],
+        full=[_("No ads"), _("Unlimited transcription"), _("Files up to 3 hours"), _("Know who said what, with speaker identification")],
         faq=[
           (_("Does my audio leave my phone?"), _("No. Live and file transcription and speaker identification run on your device. A recording made on Apple Watch goes from the Watch to your iPhone over Apple's own connection between your devices, never to our servers.")),
           (_("Which files can I transcribe?"), _("Audio files and videos such as MOV, MP4 and M4V, picked in the app or shared into it from another app. Sayloud takes the sound from the video and writes it out.")),
@@ -515,14 +513,14 @@ def define_copy():
     # Per-app support facts. Each line comes from the app pages above or the legal sources, which were checked against the code.
     SUPPORT_DATA = {
         "tts": dict(
-            plan=_("The free version has ads, every built-in voice, two natural voices and two prompter sessions a month. A Sayloud plan removes the ads and adds all 28 natural voices, which work offline, and unlimited prompter sessions."),
+            plan=_("The free version has ads, every built-in voice and two natural voices. A Sayloud plan removes the ads and adds all 28 natural voices, which work offline, audio download with subtitles and unlimited scan pages."),
             delete=_("Delete any document from the Library in the app. Deleting the app removes everything it stored on your device."),
             reqs=[_("An iPhone or iPad with iOS 18 or later."),
                   _("The natural voices read English, with American and British accents. Other languages use the voices installed on your device; add more in the iOS Settings app under Accessibility, Spoken Content, Voices."),
                   _("Reading works offline. Importing a web page needs a connection."),
                   _("The camera, only if you want to scan printed pages.")]),
         "stt": dict(
-            plan=_("The free version has ads, 10 minutes of transcription a month, files up to 10 minutes and two prompter sessions a month. A Sayloud plan removes the ads and the limits, takes files up to 3 hours, and adds speaker identification and unlimited prompter sessions."),
+            plan=_("The free version has ads, 10 minutes of transcription a month and files up to 10 minutes. A Sayloud plan removes the ads and the limits, takes files up to 3 hours, and adds speaker identification."),
             delete=_("Delete any transcript in the app. To keep only the text, turn on the setting that deletes the audio once the transcription is done. Deleting the app removes everything it stored on your device."),
             reqs=[_("An iPhone or iPad with iOS 18 or later. The Apple Watch app records on your wrist and sends the recording to your iPhone."),
                   _("The languages your device can recognise on the device. Audio is never sent to a server to recognise it."),
@@ -1186,10 +1184,10 @@ LLMS_HEAD = """# Sayloud
 > Three apps for iPhone and iPad by Visto Apps (https://vistoapps.com): Sayloud: Text to Speech, Sayloud: Speech to Text and Sayloud: Teleprompter. Each is a separate App Store app, free to download, with no account.
 
 ## Sayloud: Text to Speech
-Reads PDFs, EPUBs, TXT and RTF files, web pages by link, scanned printed pages and pasted text aloud, highlighting each word. 28 natural English voices (American and British accents) run on the device and work offline; other languages use the device's built-in voices. Speed from 0.5x to 4x, sleep timer, custom pronunciations, Lock Screen controls and a Live Activity, Home and Lock Screen widgets, Siri and Shortcuts, a library with folders, reading themes including OpenDyslexic, and a simple prompter. Free with ads, two natural voices and two prompter sessions a month; a plan removes ads and adds all natural voices and unlimited prompter sessions. App Store: https://apps.apple.com/app/id6832241608
+Reads PDFs, EPUBs, TXT and RTF files, web pages by link, scanned printed pages and pasted text aloud, highlighting each word. 28 natural English voices (American and British accents) run on the device and work offline; other languages use the device's built-in voices. Speed from 0.5x to 4x, sleep timer, custom pronunciations, Lock Screen controls and a Live Activity, Home and Lock Screen widgets, Siri and Shortcuts, a library with folders, and reading themes including OpenDyslexic. Free with ads and two natural voices; a plan removes ads and adds all natural voices, audio download with subtitles and unlimited scan pages. App Store: https://apps.apple.com/app/id6832241608
 
 ## Sayloud: Speech to Text
-Live transcription and audio or video file transcription on the device (Apple speech recognition, plus an on-device speech model downloaded once for files), with automatic language detection for files. Speaker identification on the device (with a plan), a custom dictionary, find and replace, folders and a calendar, title, summary, key points and clean up with Apple Intelligence where available. Export as plain text, SRT or WebVTT, and the audio as M4A or WAV; recordings keep their audio on the device unless set to delete it after transcription. Apple Watch app, widgets, a Control Center control, a share extension and a simple prompter. Free with ads, 10 minutes of transcription a month and files up to 10 minutes; a plan removes ads and limits, with files up to 3 hours and speaker identification. App Store: https://apps.apple.com/app/id6840684756
+Live transcription and audio or video file transcription on the device (Apple speech recognition, plus an on-device speech model downloaded once for files), with automatic language detection for files. Speaker identification on the device (with a plan), a custom dictionary, find and replace, folders and a calendar, title, summary, key points and clean up with Apple Intelligence where available. Export as plain text, SRT or WebVTT, and the audio as M4A or WAV; recordings keep their audio on the device unless set to delete it after transcription. Apple Watch app, widgets, a Control Center control and a share extension. Free with ads, 10 minutes of transcription a month and files up to 10 minutes; a plan removes ads and limits, with files up to 3 hours and speaker identification. App Store: https://apps.apple.com/app/id6840684756
 
 ## Sayloud: Teleprompter
 A teleprompter whose script follows your voice (on-device speech recognition) or scrolls at a set pace, with recording from the front camera saved to Photos, a countdown, mirroring for prompter glass, a reading line, text size, a scripts library and keyboard control. Free with ads and two sessions a month, voice follow and Full HD recording included; a plan removes ads and the session limit and records in 4K on supported devices. App Store: https://apps.apple.com/app/id6840685000

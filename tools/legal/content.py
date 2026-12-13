@@ -10,7 +10,7 @@ MAIL = f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
 
 
 def updated():
-    return _("December 6, 2026", ctx="date")
+    return _("December 13, 2026", ctx="date")
 
 
 def toc(items):
@@ -96,7 +96,7 @@ def app_privacy(key):
         return dict(
             glance_extra=_("Reading aloud runs on your device. The app does not send the text it reads to us or to any speech service."),
             local="<p>" + _("Documents you import (PDF, EPUB, RTF, text), web pages you import, scanned pages, pasted text, folders, custom "
-                            "pronunciations, Prompter scripts and settings are stored only in the app's storage on your device. We have no server "
+                            "pronunciations and settings are stored only in the app's storage on your device. We have no server "
                             "that receives them and we cannot see them. Reading aloud runs on the device: the natural English voices use the "
                             "Kokoro-82M speech model, which ships inside the app, and other languages use Apple's built-in voices. Text "
                             "recognition when you scan a page runs on the device. The widget and the Live Activity show what you were listening "
@@ -117,8 +117,8 @@ def app_privacy(key):
     if key == "stt":
         return dict(
             glance_extra=_("Speech recognition runs on your device. Your audio and videos are not sent to us or to any speech service."),
-            local=("<p>" + _("Transcripts, their timings, the audio of your recordings, speaker names, folders, your custom dictionary, "
-                             "Prompter scripts and settings are stored only in the app's storage on your device. We have no server that "
+            local=("<p>" + _("Transcripts, their timings, the audio of your recordings, speaker names, folders, your custom dictionary "
+                             "and settings are stored only in the app's storage on your device. We have no server that "
                              "receives them and we cannot see them.") + "</p>" + ul([
                 _("<strong>Recordings.</strong> The audio of a recording is kept on the device beside its transcript, so you "
                   "can play it back and export it. A setting deletes the audio once the transcription is done."),
@@ -289,9 +289,9 @@ def app_terms(key):
         return dict(
             does=_("{name} reads PDFs, EPUBs, text and RTF files, web pages, scanned pages and pasted text aloud with the current word "
                    "highlighted, using natural English voices and the built-in voices on the device. It also has a library with "
-                   "folders, custom pronunciations, a sleep timer, widgets and a simple prompter."),
-            plan=_("{name} is free to download, with ads, the built-in voices, two natural voices and two prompter sessions a month. "
-                   "Its plan removes ads and adds every natural voice and unlimited prompter sessions, as an auto-renewing subscription "
+                   "folders, custom pronunciations, a sleep timer and widgets."),
+            plan=_("{name} is free to download, with ads, the built-in voices, and two natural voices. "
+                   "Its plan removes ads and adds every natural voice, audio download with subtitles and unlimited scan pages, as an auto-renewing subscription "
                    "(weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some "
                    "offers). The plan applies only to this app. The limits that apply to you are shown in the app."),
             accuracy=_("Text recognition from scans and pronunciations are made automatically and can contain mistakes."),
@@ -300,10 +300,10 @@ def app_terms(key):
     if key == "stt":
         return dict(
             does=_("{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as "
-                   "plain text, SRT or WebVTT, audio export, a transcript editor, an Apple Watch app and a simple prompter."),
-            plan=_("{name} is free to download, with ads, a monthly transcription allowance, shorter files and two prompter sessions a "
-                   "month. Its plan removes ads and adds unlimited transcription, longer files, speaker identification and unlimited "
-                   "prompter sessions, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time "
+                   "plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app."),
+            plan=_("{name} is free to download, with ads, a monthly transcription allowance and shorter files. "
+                   "Its plan removes ads and adds unlimited transcription, longer files and speaker "
+                   "identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time "
                    "lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that "
                    "apply to you are shown in the app. Speaker identification is available only with the plan."),
             accuracy=_("Transcriptions, speaker labels and summaries are made automatically and can contain mistakes."),
