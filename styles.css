@@ -49,11 +49,11 @@
 
 /* ---------- per-app colours ---------- */
 .app-tts { --glow: #0a6eff; --ink: #0058d6; }
-.app-stt { --glow: #2bd38f; --ink: #0b7a4f; }
+.app-stt { --glow: #1e6bff; --ink: #0b57e0; }
 .app-prompter { --glow: #ffa51f; --ink: #9a5500; }
 @media (prefers-color-scheme: dark) {
   .app-tts { --ink: #5aa2ff; }
-  .app-stt { --ink: #5ee3a8; }
+  .app-stt { --ink: #7fb0ff; }
   .app-prompter { --ink: #ffb547; }
 }
 

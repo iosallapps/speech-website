@@ -15,7 +15,7 @@ def icon_path(k, variant='light'):
     return f"{ICONS}icon-{variant}-{APPS[k]['file']}.png"
 APPS = {
  'tts': dict(art='sayloud-tts-speaker-square', file='tts', glow=(10, 110, 255), name='Sayloud: Text to Speech', line='Hear anything you would rather not read.'),
- 'stt': dict(art='sayloud-stt-mic', file='stt', glow=(40, 205, 140), name='Sayloud: Speech to Text', line='Say it. Get the text.'),
+ 'stt': dict(art='sayloud-stt-mic', file='stt', glow=(30, 110, 255), name='Sayloud: Speech to Text', line='Say it. Get the text.'),
  'prompter': dict(art='sayloud-cue-teleprompter', file='cue', glow=(255, 160, 30), name='Sayloud: Teleprompter', line='Your script follows your voice.'),
 }
 FADE = {'prompter': 0.16}
