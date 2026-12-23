@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} laver live tale og lyd- eller videofiler om til tekst på enheden, genkender talere og har eksport som ren tekst, SRT eller WebVTT, lydeksport, en transskriptionseditor og en Apple Watch-app.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "Appen {name} er gratis at hente, med reklamer, en månedlig transskriptionskvote og kortere filer. Dens plan fjerner reklamer og tilføjer ubegrænset transskription, længere filer og talergenkendelse, som et automatisk fornyet abonnement (ugentligt, månedligt og i nogle tilbud årligt) eller som et engangskøb for livstid (i nogle tilbud også solgt med rabat). Planen gælder kun for denne app. De grænser, der gælder for dig, vises i appen. Talergenkendelse er kun tilgængelig med planen.",
  "Download audio with subtitles": "Download lyd med undertekster",
- "Unlimited scan pages": "Scan ubegrænset antal sider"
+ "Unlimited scan pages": "Scan ubegrænset antal sider",
+ "Coming soon": "Kommer snart",
+ "Coming soon to the App Store": "Kommer snart i App Store",
+ "A pair of glossy blue headphones.": "Et par blanke blå hovedtelefoner.",
+ "A glossy blue studio microphone.": "En blank blå studiemikrofon.",
+ "A black film clapperboard.": "Et sort filmklaptræ."
 }

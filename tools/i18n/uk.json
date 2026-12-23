@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} перетворює живе мовлення й аудіо- чи відеофайли на текст на пристрої, визначає мовців і підтримує експорт у простий текст, SRT чи WebVTT, експорт звуку, редактор розшифровок і застосунок для Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "Застосунок {name} можна завантажити безплатно, з рекламою, щомісячним лімітом розшифровки та коротшими файлами. Його тариф прибирає рекламу й додає необмежену розшифровку, довші файли та визначення мовців, у вигляді підписки з автоматичним поновленням (тижневої, місячної, а в деяких пропозиціях і річної) або разової покупки назавжди (у деяких пропозиціях також зі знижкою). Тариф діє лише в цьому застосунку. Обмеження, що діють для вас, показано в застосунку. Визначення мовців доступне лише з тарифом.",
  "Download audio with subtitles": "Завантаження аудіо із субтитрами",
- "Unlimited scan pages": "Сканування сторінок без обмежень"
+ "Unlimited scan pages": "Сканування сторінок без обмежень",
+ "Coming soon": "Незабаром",
+ "Coming soon to the App Store": "Незабаром в App Store",
+ "A pair of glossy blue headphones.": "Глянцеві сині навушники.",
+ "A glossy blue studio microphone.": "Глянцевий синій студійний мікрофон.",
+ "A black film clapperboard.": "Чорна кінохлопавка."
 }

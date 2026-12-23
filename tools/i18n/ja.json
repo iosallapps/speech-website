@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name}は、話した言葉やオーディオファイル、ビデオファイルをデバイス上でテキストにし、話者を識別します。プレーンテキスト、SRT、WebVTTでの書き出し、オーディオの書き出し、文字起こしエディタ、Apple Watchアプリも備えています。",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "{name}は無料でダウンロードでき、広告、月ごとの文字起こし時間の上限、短めのファイルが含まれます。プランは広告をなくし、無制限の文字起こし、より長いファイル、話者識別を追加するもので、自動更新サブスクリプション（週額、月額、一部のオファーでは年額）または1回払いの買い切り購入（一部のオファーでは割引価格でも販売）として提供されます。プランはこのアプリにのみ適用されます。あなたに適用される制限はアプリ内に表示されます。話者識別はプランでのみ利用できます。",
  "Download audio with subtitles": "字幕つきでオーディオをダウンロード",
- "Unlimited scan pages": "スキャンのページ数無制限"
+ "Unlimited scan pages": "スキャンのページ数無制限",
+ "Coming soon": "近日公開",
+ "Coming soon to the App Store": "App Storeで近日公開",
+ "A pair of glossy blue headphones.": "光沢のある青いヘッドフォン。",
+ "A glossy blue studio microphone.": "光沢のある青いスタジオマイク。",
+ "A black film clapperboard.": "黒い映画のカチンコ。"
 }

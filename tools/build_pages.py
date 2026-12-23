@@ -17,15 +17,16 @@ from i18n_core import _, LANGS, CODES, INFO, folder
 import content as legal
 
 SITE = "https://sayloudapp.com"
-V = "20261215a"
+V = "20261223a"
 EMAIL = "iosallapps@icloud.com"
 LASTMOD = "2026-12-06"
 NAMES = json.loads((ROOT / "tools" / "i18n" / "names.json").read_text())
 
 APP_BASE = {
-    "tts": dict(slug="text-to-speech", id="6832241608", icon="tts", tint="app-tts", home="Sayloud TTS"),
-    "stt": dict(slug="speech-to-text", id="6840684756", icon="stt", tint="app-stt", home="Sayloud STT"),
-    "prompter": dict(slug="teleprompter", id="6840685000", icon="prompter", tint="app-prompter", home="Sayloud Cue"),
+    # live: the App Store page resolves. False shows "Coming soon" and no store link, meta tag or install URL.
+    "tts": dict(slug="text-to-speech", id="6832241608", icon="tts", tint="app-tts", home="Sayloud TTS", live=False),
+    "stt": dict(slug="speech-to-text", id="6840684756", icon="stt", tint="app-stt", home="Sayloud STT", live=True),
+    "prompter": dict(slug="teleprompter", id="6840685000", icon="prompter", tint="app-prompter", home="Sayloud Cue", live=True),
 }
 ORDER = ["tts", "stt", "prompter"]
 
@@ -48,9 +49,11 @@ GLOBE = ('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="cu
          'aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>')
 
 def store_btn(a):
-    aria = esc(_("Download {name} on the App Store", name=APPS[a]["name"]))
-    return (f'<a class="btn-store" href="{store_url(a)}" rel="noopener" aria-label="{aria}">{APPLE}'
-            f'<span>{_("<small>Download on the</small>App Store")}</span></a>')
+    if not APPS[a]["live"]:
+        return f'<span class="btn-store is-soon">{APPLE}<span>{_("Coming soon to the App Store")}</span></span>'
+    # the accessible name starts with the visible text (WCAG 2.5.3), the app name follows for screen readers
+    label = _(VH, label=_("<small>Download on the</small>App Store"), name=esc(APPS[a]["name"]))
+    return f'<a class="btn-store" href="{store_url(a)}" rel="noopener">{APPLE}<span>{label}</span></a>'
 
 # stroke icons for feature cards
 I = {
@@ -106,12 +109,28 @@ def faq_ld(faqs):
 
 ORG = {"@type": "Organization", "@id": "https://vistoapps.com/#org", "name": "Visto Apps", "url": "https://vistoapps.com", "email": EMAIL}
 
+MEDIA = json.loads((ROOT / "tools" / "media_sizes.json").read_text())   # written by build_assets.py
+HERO_OBJ = {"tts": "headphones", "stt": "mic", "prompter": "clapper"}
+HERO_PHONE = {"tts": "tts-reader", "stt": "stt-live", "prompter": "prompter-follow"}
+
+def _load(eager, lazy):
+    return ' fetchpriority="high"' if eager else (' loading="lazy"' if lazy else "")
+
+def obj3d(name, sizes, cls="", alt="", eager=False, lazy=True):
+    """A transparent 3D object, 240 and 480 px wide WebP, drawn at its own aspect ratio."""
+    w, h = MEDIA[f"obj-{name}"]
+    return (f'<img class="obj {cls}" src="/img/obj-{name}-240.webp" srcset="/img/obj-{name}-240.webp 240w, /img/obj-{name}-480.webp 480w" '
+            f'sizes="{sizes}" alt="{esc(alt)}" width="{w}" height="{h}" decoding="async"{_load(eager, lazy)}>')
+
+def phone(name, sizes, cls="", eager=False, lazy=True):
+    """A real app screen in its iPhone frame, 320 and 640 px wide WebP. Decorative: the text next to it says what it shows."""
+    w, h = MEDIA[f"phone-{name}"]
+    return (f'<img class="phone {cls}" src="/img/phone-{name}-320.webp" srcset="/img/phone-{name}-320.webp 320w, /img/phone-{name}-640.webp 640w" '
+            f'sizes="{sizes}" alt="" width="{w}" height="{h}" decoding="async"{_load(eager, lazy)}>')
+
 def obj_img(a, sizes, alt="", eager=False, width=600, lazy=True):
-    """The app's object art, 600 and 1200 px WebP, transparent."""
-    k = APPS[a]["icon"]
-    load = ' fetchpriority="high"' if eager else (' loading="lazy"' if lazy else "")
-    return (f'<img src="/img/obj-{k}-600.webp" srcset="/img/obj-{k}-600.webp 600w, /img/obj-{k}-1200.webp 1200w" '
-            f'sizes="{sizes}" alt="{esc(alt)}" width="{width}" height="{width}" decoding="async"{load}>')
+    """The app's hero object (support pages)."""
+    return obj3d(HERO_OBJ[a], sizes, alt=alt, eager=eager, lazy=lazy)
 
 def url_for(code, path):
     return SITE + folder(code) + path
@@ -135,19 +154,12 @@ def head(title, desc, path, og_title=None, og_image="/img/og-sayloud.jpg", og_al
     else:
         pre = f'<link rel="preload" href="{preload}" as="image" fetchpriority="high">\n' if preload else ""
     itunes = f'<meta name="apple-itunes-app" content="app-id={app_id}">\n' if app_id else ""
-    if a:
-        k = APPS[a]["icon"]
-        icons = (f'<link rel="icon" type="image/png" sizes="32x32" href="/img/{k}-favicon-32.png" media="(prefers-color-scheme: light)">\n'
-                 f'<link rel="icon" type="image/png" sizes="16x16" href="/img/{k}-favicon-16.png" media="(prefers-color-scheme: light)">\n'
-                 f'<link rel="icon" type="image/png" sizes="32x32" href="/img/{k}-dark-favicon-32.png" media="(prefers-color-scheme: dark)">\n'
-                 f'<link rel="icon" type="image/png" sizes="16x16" href="/img/{k}-dark-favicon-16.png" media="(prefers-color-scheme: dark)">\n'
-                 f'<link rel="apple-touch-icon" sizes="180x180" href="/img/{k}-touch-180.png">\n')
-        site_name, web_title = APPS[a]["name"], APPS[a]["home"]
-    else:
-        icons = ('<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">\n'
-                 '<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">\n'
-                 '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">\n')
-        site_name, web_title = "Sayloud", "Sayloud"
+    # every page uses the Visto Apps studio icon (owner, 2026-12-23); /favicon.ico is the same image for browsers that ask for it
+    icons = ('<link rel="icon" href="/favicon.ico" sizes="48x48">\n'
+             '<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">\n'
+             '<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">\n'
+             '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">\n')
+    site_name, web_title = (APPS[a]["name"], APPS[a]["home"]) if a else ("Sayloud", "Sayloud")
     if index:
         alts = "".join(f'<link rel="alternate" hreflang="{c}" href="{url_for(c, path)}">\n' for c in CODES)
         alts += f'<link rel="alternate" hreflang="x-default" href="{url_for("en", path)}">\n'
@@ -206,7 +218,8 @@ def header(current=None, a=None):
         brand = (f'<a href="{base}" class="logo" aria-label="{esc(_("{name}, overview", name=d["name"]))}">'
                  f'<img class="logo-icon" src="/img/{d["icon"]}-160.webp" alt="" width="30" height="30">'
                  f'<span class="logo-name"><span class="logo-family">Sayloud </span>{d["short"]}</span></a>')
-        cta = f'<a class="btn-header" href="{store_url(a)}" rel="noopener">{_("Get the app")}</a>'
+        cta = (f'<a class="btn-header" href="{store_url(a)}" rel="noopener">{_("Get the app")}</a>' if d["live"]
+               else f'<span class="btn-header is-soon">{_("Coming soon")}</span>')
         body_cls = f' class="{d["tint"]}"'
         nav_label = d["short"]
     else:
@@ -249,7 +262,7 @@ def footer(a=None):
         {store_btn(a)}
       </div>
       <div class="footer-section">
-        <h4>{d['short']}</h4>
+        <h3 class="footer-h">{d['short']}</h3>
         <ul>
           <li><a href="{base}">{_("Overview")}</a></li>
           <li><a href="{base}support/">{_("Support")}</a></li>
@@ -258,7 +271,7 @@ def footer(a=None):
         </ul>
       </div>
       <div class="footer-section">
-        <h4>{_("Contact")}</h4>
+        <h3 class="footer-h">{_("Contact")}</h3>
         <ul>
           <li><a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a></li>
           <li><a href="{base}support/#purchases">{_("Restore or cancel a plan")}</a></li>
@@ -266,7 +279,7 @@ def footer(a=None):
         </ul>
       </div>
       <div class="footer-section">
-        <h4>Sayloud</h4>
+        <h3 class="footer-h">Sayloud</h3>
         <ul>
           <li><a href="/">{_("All Sayloud apps")}</a></li>
           {others}
@@ -279,7 +292,7 @@ def footer(a=None):
     else:
         per_app = "".join(f'''
       <div class="footer-section">
-        <h4>{APPS[k]['short']}</h4>
+        <h3 class="footer-h">{APPS[k]['short']}</h3>
         <ul>
           <li><a href="/{APPS[k]['slug']}/">{_(VH, label=_("Overview"), name=esc(APPS[k]['name']))}</a></li>
           <li><a href="/{APPS[k]['slug']}/support/">{_(VH, label=_("Support"), name=esc(APPS[k]['name']))}</a></li>
@@ -292,7 +305,7 @@ def footer(a=None):
         <p>{_("Three apps for iPhone and iPad: text to speech, speech to text and a teleprompter.")}</p>
       </div>{per_app}
       <div class="footer-section">
-        <h4>Sayloud</h4>
+        <h3 class="footer-h">Sayloud</h3>
         <ul>
           <li><a href="/guides/">{_("Guides")}</a></li>
           <li><a href="/business/">{_("For Business")}</a></li>
@@ -357,7 +370,7 @@ def app_ld(a, desc, features):
     return {"@context": "https://schema.org", "@graph": [
         {"@type": "MobileApplication", "@id": f"{u}#app", "name": d["name"], "description": desc,
          "operatingSystem": "iOS 18.0 or later", "applicationCategory": "UtilitiesApplication",
-         "url": u, "downloadUrl": store_url(a), "installUrl": store_url(a),
+         "url": u, **({"downloadUrl": store_url(a), "installUrl": store_url(a)} if d["live"] else {}),
          "image": f"{SITE}/img/{d['icon']}-384.webp", "featureList": features, "inLanguage": L()["code"],
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "author": {"@id": "https://vistoapps.com/#org"}, "publisher": {"@id": "https://vistoapps.com/#org"}},
@@ -372,19 +385,19 @@ def define_copy():
     names = NAMES[i18n.cur]
     APPS = {k: dict(v, name=names[k], short=names[k].split(": ", 1)[1]) for k, v in APP_BASE.items()}
     APPS["tts"].update(
-        art_alt=_("A black square studio speaker with glowing blue sound bars."), kicker=_("Read aloud", ctx="kicker"),
+        art_alt=_("A pair of glossy blue headphones."), kicker=_("Read aloud", ctx="kicker"),
         hero=_("Hear anything you would rather not read."),
         bullets=[_("PDFs, EPUBs, web pages and photographed pages"),
                  _("Natural voices that work offline, speed up to 4x, sleep timer"),
                  _("Lock Screen controls and a library with folders")])
     APPS["stt"].update(
-        art_alt=_("A black studio microphone with a mint green ring."), kicker=_("Transcribe", ctx="kicker"),
+        art_alt=_("A glossy blue studio microphone."), kicker=_("Transcribe", ctx="kicker"),
         hero=_("Say it. Get the text."),
         bullets=[_("Live dictation, transcribed on your device"),
                  _("Audio and video files to text, with SRT and WebVTT export"),
                  _("Edit, copy and share, and tidy up with Apple Intelligence where available")])
     APPS["prompter"].update(
-        art_alt=_("A black teleprompter on a tripod with amber lines of text on its glass."), kicker=_("Read to camera", ctx="kicker"),
+        art_alt=_("A black film clapperboard."), kicker=_("Read to camera", ctx="kicker"),
         hero=_("Look at the lens. Your script follows your voice."),
         bullets=[_("Voice follow scrolling, on your device"),
                  _("Record with the front camera, saved to Photos"),
@@ -568,6 +581,10 @@ def define_copy():
     }
 
 # ------------------------------------------------------------------ family page
+HOME_PHONE_SIZES = "(max-width: 700px) 40vw, 17rem"
+CARD_PHONE = {"tts": "tts-voices", "stt": "stt-speakers", "prompter": "prompter-record"}
+CARD_OBJ = {"tts": "voice", "stt": "bubbles", "prompter": "camera"}
+
 def build_index():
     desc = _("Sayloud is three focused apps for iPhone and iPad: Text to Speech reads anything aloud, Speech to Text turns your voice and recordings into text, Teleprompter follows your voice while you film.")
     cards = ""
@@ -576,7 +593,7 @@ def build_index():
         hidden = lambda label: _(VH, label=label, name=esc(d["name"]))
         cards += f'''
         <li class="app-card glass {d['tint']}">
-          <div class="stage">{obj_img(a, "(max-width: 1000px) 26rem, 17rem")}</div>
+          <div class="card-shot" aria-hidden="true">{phone(CARD_PHONE[a], "(max-width: 1000px) 60vw, 13rem")}{obj3d(CARD_OBJ[a], "(max-width: 1000px) 30vw, 7rem")}</div>
           <div class="card-title">
             <img src="/img/{d['icon']}-160.webp" alt="" width="44" height="44" loading="lazy">
             <div><p class="kicker">{d['kicker']}</p><h3><a href="/{d['slug']}/">{d['name']}</a></h3></div>
@@ -588,7 +605,10 @@ def build_index():
           </div>
           <p class="card-legal"><a href="/{d['slug']}/support/">{hidden(_("Support"))}</a><a href="/{d['slug']}/privacy/">{hidden(_("Privacy Policy"))}</a><a href="/{d['slug']}/terms/">{hidden(_("Terms of Use"))}</a></p>
         </li>'''
-    trio = "".join(f'<li><a class="stage {APPS[a]["tint"]}" href="/{APPS[a]["slug"]}/">{obj_img(a, "(max-width: 600px) 30vw, 18rem", lazy=False)}<span>{APPS[a]["short"]}</span></a></li>' for a in ORDER)
+    trio = "".join(f'<li class="hs hs-{a} {APPS[a]["tint"]}"><a href="/{APPS[a]["slug"]}/">'
+                   f'{phone(HERO_PHONE[a], HOME_PHONE_SIZES, eager=a == "stt", lazy=False)}'
+                   f'{obj3d(HERO_OBJ[a], "(max-width: 700px) 22vw, 9rem", "o-" + a, lazy=False)}'
+                   f'<span class="hs-label">{APPS[a]["short"]}</span></a></li>' for a in ORDER)
     ld_main = {"@context": "https://schema.org", "@graph": [
         ORG,
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": url_for(i18n.cur, "/"), "name": "Sayloud", "inLanguage": L()["code"], "publisher": {"@id": "https://vistoapps.com/#org"}},
@@ -602,7 +622,7 @@ def build_index():
       <h1 id="hero-title">{_(HERO_H1)}</h1>
       <p class="lede">{_("Sayloud is a family of three focused apps. One reads to you, one writes down what you say, and one keeps your script with your voice while you film. No account, and the speech work happens on your device.")}</p>
       <div class="cta-row"><a class="btn-ghost" href="#apps">{_("Choose your app")}</a></div>
-      <ul class="hero-trio">{trio}</ul>
+      <ul class="hero-stage">{trio}</ul>
     </div>
   </section>
 
@@ -691,34 +711,54 @@ def build_index():
 '''
     write("index.html", head(_("Sayloud: Text to Speech, Speech to Text and Teleprompter apps"), desc, "/",
                              og_title=_("Sayloud: three apps to listen, speak and read to camera"),
+                             preload=("/img/phone-stt-live-320.webp", "/img/phone-stt-live-320.webp 320w, /img/phone-stt-live-640.webp 640w", HOME_PHONE_SIZES),
                              ld=(ld_main, faq_ld(FAMILY_FAQ))) + header() + body + footer())
 
 # ------------------------------------------------------------------ app pages
-HERO_SIZES = "(max-width: 600px) 88vw, 30rem"
+HERO_SIZES = "(max-width: 860px) 62vw, 20rem"
+# feature rows with a real screen: (index in PAGES[a]["features"], phone, 3D object). The rest stay in the grid.
+SHOW = {
+    "tts": [(0, "tts-library", "books"), (1, "tts-voices", "voice"), (2, "tts-speed", "speed"), (3, "tts-names", "bubbles"), (4, "tts-lock", "lock")],
+    "stt": [(1, "stt-file", "voice"), (2, "stt-speakers", "bubbles"), (3, "stt-export", "script"), (5, "stt-dictionary", "books"), (12, "stt-languages", "globe")],
+    "prompter": [(2, "prompter-record", "camera"), (4, "prompter-mirror", "tripod"), (6, "prompter-editor", "script")],
+}
+
+def showcase(a, feats):
+    rows = ""
+    for n, (i, ph, ob) in enumerate(SHOW[a]):
+        k, t, x = feats[i]
+        rows += (f'<li class="show-row{" is-flip" if n % 2 else ""}"><div class="show-copy">{glyph(k)}<h3>{t}</h3><p>{x}</p></div>'
+                 f'<div class="show-visual" aria-hidden="true">{phone(ph, "(max-width: 860px) 58vw, 18rem")}'
+                 f'{obj3d(ob, "(max-width: 860px) 28vw, 9rem")}</div></li>')
+    used = {i for i, _p, _o in SHOW[a]}
+    rest = "".join(f'<li class="card glass">{glyph(k)}<h3>{t}</h3><p>{x}</p></li>' for j, (k, t, x) in enumerate(feats) if j not in used)
+    return f'<ul class="show-rows">{rows}</ul><ul class="grid grid-3">{rest}</ul>'
+
 
 def build_app(a):
     d, p = APPS[a], PAGES[a]
     path = f"/{d['slug']}/"
-    feats = "".join(f'<li class="card glass">{glyph(k)}<h3>{t}</h3><p>{x}</p></li>' for k, t, x in p["features"])
     k = d["icon"]
     faqs = p["faq"] + [p["faq_free"], TRIAL_FAQ]
     body = f'''
 <main id="main">
   <section class="app-hero" aria-labelledby="hero-title">
-    <div class="container">
-      <p class="eyebrow"><img src="/img/{k}-160.webp" alt="" width="32" height="32">{d['name']}</p>
-      <h1 id="hero-title">{d['hero']}</h1>
-      <p class="lede">{p['lede']}</p>
-      <div class="cta-row">{store_btn(a)}<a class="text-link" href="#features">{_("See what it does")}</a></div>
-      <p class="trust-line">{_("Free to download. iPhone and iPad, iOS 18 or later. No account.")}</p>
-      <div class="stage">{obj_img(a, HERO_SIZES, alt=d['art_alt'], eager=True)}</div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><img src="/img/{k}-160.webp" alt="" width="32" height="32">{d['name']}</p>
+        <h1 id="hero-title">{d['hero']}</h1>
+        <p class="lede">{p['lede']}</p>
+        <div class="cta-row">{store_btn(a)}<a class="text-link" href="#features">{_("See what it does")}</a></div>
+        <p class="trust-line">{_("Free to download. iPhone and iPad, iOS 18 or later. No account.")}</p>
+      </div>
+      <div class="hero-visual">{phone(HERO_PHONE[a], HERO_SIZES, eager=True)}{obj3d(HERO_OBJ[a], "(max-width: 860px) 26vw, 10rem", "o-hero", alt=d['art_alt'], lazy=False)}</div>
     </div>
   </section>
 
   <section class="block" id="features" aria-labelledby="features-title">
     <div class="container">
-      <div class="block-head"><h2 id="features-title">{_("Everything it does")}</h2></div>
-      <ul class="grid grid-3">{feats}</ul>
+      <div class="block-head center"><h2 id="features-title">{_("Everything it does")}</h2></div>
+      {showcase(a, p["features"])}
     </div>
   </section>
 
@@ -777,8 +817,8 @@ def build_app(a):
     ld = app_ld(a, p["desc"], [t for _k, t, _x in p["features"]])
     write(f"{d['slug']}/index.html", head(p["title"], p["desc"], path, og_title=f"{d['name']}. {d['hero']}",
           og_image=f"/img/og-{k}.jpg", og_alt=_("{art} Next to it: {name}. {hero}", art=d['art_alt'], name=d['name'], hero=d['hero']),
-          ld=(ld, faq_ld(faqs)), preload=(f"/img/obj-{k}-600.webp", f"/img/obj-{k}-600.webp 600w, /img/obj-{k}-1200.webp 1200w", HERO_SIZES),
-          app_id=d["id"], a=a) + header("overview", a) + body + footer(a))
+          ld=(ld, faq_ld(faqs)), preload=(f"/img/phone-{HERO_PHONE[a]}-320.webp", f"/img/phone-{HERO_PHONE[a]}-320.webp 320w, /img/phone-{HERO_PHONE[a]}-640.webp 640w", HERO_SIZES),
+          app_id=d["id"] if d["live"] else None, a=a) + header("overview", a) + body + footer(a))
 
 # ------------------------------------------------------------------ support
 def support_purchases(a):
@@ -991,7 +1031,7 @@ def build_org(k):
       <h1 id="hero-title">{o['h1']}</h1>
       <p class="lede">{o['lede']}</p>
       <div class="cta-row"><a class="btn-ghost" href="#buy">{_("How to buy")}</a><a class="btn-ghost" href="#it">{_("Setup for IT")}</a></div>
-      <ul class="hero-trio">{"".join(f'<li><a class="stage {APPS[a]["tint"]}" href="/{APPS[a]["slug"]}/">{obj_img(a, "(max-width: 600px) 30vw, 18rem")}<span>{APPS[a]["short"]}</span></a></li>' for a in ORDER)}</ul>
+      <ul class="hero-stage is-small">{"".join(f'<li class="hs hs-{a} {APPS[a]["tint"]}"><a href="/{APPS[a]["slug"]}/">{phone(HERO_PHONE[a], HOME_PHONE_SIZES)}{obj3d(HERO_OBJ[a], "(max-width: 700px) 22vw, 9rem", "o-" + a)}<span class="hs-label">{APPS[a]["short"]}</span></a></li>' for a in ORDER)}</ul>
     </div>
   </section>
 
@@ -1184,7 +1224,7 @@ LLMS_HEAD = """# Sayloud
 > Three apps for iPhone and iPad by Visto Apps (https://vistoapps.com): Sayloud: Text to Speech, Sayloud: Speech to Text and Sayloud: Teleprompter. Each is a separate App Store app, free to download, with no account.
 
 ## Sayloud: Text to Speech
-Reads PDFs, EPUBs, TXT and RTF files, web pages by link, scanned printed pages and pasted text aloud, highlighting each word. 28 natural English voices (American and British accents) run on the device and work offline; other languages use the device's built-in voices. Speed from 0.5x to 4x, sleep timer, custom pronunciations, Lock Screen controls and a Live Activity, Home and Lock Screen widgets, Siri and Shortcuts, a library with folders, and reading themes including OpenDyslexic. Free with ads and two natural voices; a plan removes ads and adds all natural voices, audio download with subtitles and unlimited scan pages. App Store: https://apps.apple.com/app/id6832241608
+Reads PDFs, EPUBs, TXT and RTF files, web pages by link, scanned printed pages and pasted text aloud, highlighting each word. 28 natural English voices (American and British accents) run on the device and work offline; other languages use the device's built-in voices. Speed from 0.5x to 4x, sleep timer, custom pronunciations, Lock Screen controls and a Live Activity, Home and Lock Screen widgets, Siri and Shortcuts, a library with folders, and reading themes including OpenDyslexic. Free with ads and two natural voices; a plan removes ads and adds all natural voices, audio download with subtitles and unlimited scan pages. Coming soon to the App Store.
 
 ## Sayloud: Speech to Text
 Live transcription and audio or video file transcription on the device (Apple speech recognition, plus an on-device speech model downloaded once for files), with automatic language detection for files. Speaker identification on the device (with a plan), a custom dictionary, find and replace, folders and a calendar, title, summary, key points and clean up with Apple Intelligence where available. Export as plain text, SRT or WebVTT, and the audio as M4A or WAV; recordings keep their audio on the device unless set to delete it after transcription. Apple Watch app, widgets, a Control Center control and a share extension. Free with ads, 10 minutes of transcription a month and files up to 10 minutes; a plan removes ads and limits, with files up to 3 hours and speaker identification. App Store: https://apps.apple.com/app/id6840684756

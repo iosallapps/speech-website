@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} uygulaması canlı konuşmayı ve ses ya da video dosyalarını cihazda metne dönüştürür, konuşmacıları tanır; düz metin, SRT ya da WebVTT olarak dışa aktarma, ses dışa aktarma, bir döküm düzenleyicisi ve bir Apple Watch uygulaması sunar.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "{name} uygulaması ücretsiz indirilir; reklamlar, aylık bir yazıya dökme hakkı ve daha kısa dosyalar içerir. Planı reklamları kaldırır; sınırsız yazıya dökme, daha uzun dosyalar ve konuşmacı tanıma ekler; otomatik yenilenen bir abonelik (haftalık, aylık ve bazı tekliflerde yıllık) ya da tek seferlik bir ömür boyu satın alım (bazı tekliflerde indirimli de satılır) olarak sunulur. Plan yalnızca bu uygulama için geçerlidir. Senin için geçerli sınırlar uygulamada gösterilir. Konuşmacı tanıma yalnızca planla kullanılabilir.",
  "Download audio with subtitles": "Sesi altyazılarla indir",
- "Unlimited scan pages": "Sınırsız sayfa tarama"
+ "Unlimited scan pages": "Sınırsız sayfa tarama",
+ "Coming soon": "Çok yakında",
+ "Coming soon to the App Store": "Çok yakında App Store'da",
+ "A pair of glossy blue headphones.": "Parlak mavi bir kulaklık.",
+ "A glossy blue studio microphone.": "Parlak mavi bir stüdyo mikrofonu.",
+ "A black film clapperboard.": "Siyah bir film klaketi."
 }

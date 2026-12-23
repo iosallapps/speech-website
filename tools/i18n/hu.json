@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "A {name} a készüléken szöveggé alakítja az élő beszédet és a hang- vagy videofájlokat, felismeri a beszélőket, és egyszerű szövegként, SRT vagy WebVTT formátumban exportál. Emellett hangexportot, átiratszerkesztőt és Apple Watch-appot is kínál.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "A {name} ingyenesen letölthető, hirdetésekkel, havi átírási kerettel és rövidebb fájlokkal. Az app csomagja eltávolítja a hirdetéseket, és korlátlan átírást, hosszabb fájlokat és beszélőfelismerést ad, automatikusan megújuló előfizetésként (heti, havi és egyes ajánlatokban éves) vagy egyszeri, élethosszig szóló vásárlásként (amelyet egyes ajánlatokban kedvezménnyel is árulunk). A csomag csak erre az appra vonatkozik. A rád vonatkozó korlátok az appban láthatók. A beszélőfelismerés csak a csomaggal érhető el.",
  "Download audio with subtitles": "Hang letöltése felirattal",
- "Unlimited scan pages": "Korlátlan oldalszkennelés"
+ "Unlimited scan pages": "Korlátlan oldalszkennelés",
+ "Coming soon": "Hamarosan",
+ "Coming soon to the App Store": "Hamarosan az App Store-ban",
+ "A pair of glossy blue headphones.": "Fényes kék fejhallgató.",
+ "A glossy blue studio microphone.": "Fényes kék stúdiómikrofon.",
+ "A black film clapperboard.": "Fekete filmes csapó."
 }

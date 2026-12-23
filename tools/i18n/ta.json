@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} நேரலைப் பேச்சையும் ஆடியோ அல்லது வீடியோ கோப்புகளையும் சாதனத்திலேயே உரையாக மாற்றும், பேச்சாளர்களை அடையாளம் காணும், அதில் வெற்று உரை, SRT அல்லது WebVTT ஏற்றுமதி, ஆடியோ ஏற்றுமதி, டிரான்ஸ்கிரிப்ட் எடிட்டர், Apple Watch செயலி ஆகியவை உள்ளன.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "{name} செயலியை இலவசமாகப் பதிவிறக்கலாம், விளம்பரங்கள், மாதாந்திர எழுத்தாக்க ஒதுக்கீடு, குறுகிய கோப்புகளுடன். அதன் திட்டம் விளம்பரங்களை நீக்கி, வரம்பற்ற எழுத்தாக்கம், நீண்ட கோப்புகள், பேச்சாளர் அடையாளம் காணுதல் ஆகியவற்றைச் சேர்க்கும், தானாகப் புதுப்பிக்கப்படும் சந்தாவாக (வாராந்திரம், மாதாந்திரம், சில சலுகைகளில் வருடாந்திரம்) அல்லது ஒருமுறை வாழ்நாள் கொள்முதலாக (சில சலுகைகளில் தள்ளுபடியிலும் விற்கப்படும்). திட்டம் இந்தச் செயலிக்கு மட்டுமே பொருந்தும். உங்களுக்குப் பொருந்தும் வரம்புகள் செயலியில் காட்டப்படும். பேச்சாளர் அடையாளம் காணுதல் திட்டத்துடன் மட்டுமே கிடைக்கும்.",
  "Download audio with subtitles": "வசனங்களுடன் ஆடியோவைப் பதிவிறக்குங்கள்",
- "Unlimited scan pages": "வரம்பின்றி பக்கங்களை ஸ்கேன் செய்யுங்கள்"
+ "Unlimited scan pages": "வரம்பின்றி பக்கங்களை ஸ்கேன் செய்யுங்கள்",
+ "Coming soon": "விரைவில் வருகிறது",
+ "Coming soon to the App Store": "விரைவில் App Store-இல்",
+ "A pair of glossy blue headphones.": "பளபளப்பான நீல ஹெட்ஃபோன்கள்.",
+ "A glossy blue studio microphone.": "பளபளப்பான நீல ஸ்டுடியோ மைக்ரோஃபோன்.",
+ "A black film clapperboard.": "கருப்பு திரைப்பட கிளாப்பர்போர்டு."
 }

@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "L’app {name} transforme la parole en direct et les fichiers audio ou vidéo en texte sur l’appareil, identifie les intervenants, et propose l’export en texte brut, SRT ou WebVTT, l’export audio, un éditeur de transcription et une app Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "L’app {name} se télécharge gratuitement, avec des publicités, un quota mensuel de transcription et des fichiers plus courts. Sa formule supprime les publicités et ajoute la transcription illimitée, des fichiers plus longs et l’identification des intervenants, sous forme d’abonnement à renouvellement automatique (hebdomadaire, mensuel et, dans certaines offres, annuel) ou d’achat à vie en un seul paiement (également proposé à prix réduit dans certaines offres). La formule ne s’applique qu’à cette app. Les limites qui vous concernent sont indiquées dans l’app. L’identification des intervenants n’est disponible qu’avec la formule.",
  "Download audio with subtitles": "Téléchargez l'audio avec sous-titres",
- "Unlimited scan pages": "Numérisation de pages illimitée"
+ "Unlimited scan pages": "Numérisation de pages illimitée",
+ "Coming soon": "Bientôt disponible",
+ "Coming soon to the App Store": "Bientôt sur l'App Store",
+ "A pair of glossy blue headphones.": "Un casque audio bleu et brillant.",
+ "A glossy blue studio microphone.": "Un micro de studio bleu et brillant.",
+ "A black film clapperboard.": "Un clap de cinéma noir."
 }
