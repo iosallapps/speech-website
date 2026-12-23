@@ -115,7 +115,7 @@ header.site .container { display: flex; align-items: center; gap: .75rem; min-he
   transition: transform .2s var(--ease), opacity .2s;
 }
 .btn-store:hover { opacity: .88; }
-.btn-store.is-soon { text-wrap: balance; background: transparent; color: var(--text-2); border: 1px dashed var(--line-2); font-size: .98rem; cursor: default; }
+.btn-store.is-soon { text-wrap: balance; background: transparent; color: var(--text); border: 1px dashed var(--line-2); font-size: .98rem; cursor: default; }
 .btn-store.is-soon:hover { opacity: 1; }
 .btn-header.is-soon { background: transparent; color: var(--text-3); border: 1px solid var(--line-2); }
 .btn-store svg { width: 1.4rem; height: 1.4rem; flex: none; }
