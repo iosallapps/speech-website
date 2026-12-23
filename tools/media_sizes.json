@@ -1,0 +1,122 @@
+{
+ "obj-books": [
+  240,
+  210
+ ],
+ "obj-bubbles": [
+  240,
+  213
+ ],
+ "obj-camera": [
+  240,
+  195
+ ],
+ "obj-checklist": [
+  240,
+  297
+ ],
+ "obj-clapper": [
+  240,
+  229
+ ],
+ "obj-globe": [
+  240,
+  230
+ ],
+ "obj-headphones": [
+  240,
+  254
+ ],
+ "obj-lock": [
+  240,
+  257
+ ],
+ "obj-mic": [
+  240,
+  249
+ ],
+ "obj-script": [
+  240,
+  219
+ ],
+ "obj-shield": [
+  240,
+  273
+ ],
+ "obj-speed": [
+  240,
+  254
+ ],
+ "obj-tripod": [
+  240,
+  327
+ ],
+ "obj-voice": [
+  240,
+  254
+ ],
+ "phone-prompter-editor": [
+  320,
+  663
+ ],
+ "phone-prompter-follow": [
+  320,
+  663
+ ],
+ "phone-prompter-mirror": [
+  320,
+  663
+ ],
+ "phone-prompter-record": [
+  320,
+  663
+ ],
+ "phone-stt-dictionary": [
+  320,
+  663
+ ],
+ "phone-stt-export": [
+  320,
+  663
+ ],
+ "phone-stt-file": [
+  320,
+  663
+ ],
+ "phone-stt-languages": [
+  320,
+  663
+ ],
+ "phone-stt-live": [
+  320,
+  663
+ ],
+ "phone-stt-speakers": [
+  320,
+  663
+ ],
+ "phone-tts-library": [
+  320,
+  663
+ ],
+ "phone-tts-lock": [
+  320,
+  663
+ ],
+ "phone-tts-names": [
+  320,
+  663
+ ],
+ "phone-tts-reader": [
+  320,
+  663
+ ],
+ "phone-tts-speed": [
+  320,
+  663
+ ],
+ "phone-tts-voices": [
+  320,
+  663
+ ]
+}

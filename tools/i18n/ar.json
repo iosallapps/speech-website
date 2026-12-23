@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "يحوّل تطبيق {name} الكلام المباشر والملفات الصوتية وملفات الفيديو إلى نص على الجهاز، ويميّز المتحدثين، ويوفر التصدير نصًا عاديًا أو SRT أو WebVTT، وتصدير الصوت، ومحرّرًا للنصوص المفرّغة، وتطبيقًا لـ Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "تنزيل تطبيق {name} مجاني، مع إعلانات، ورصيد شهري من التفريغ، وملفات أقصر. تزيل خطته الإعلانات وتضيف تفريغًا غير محدود، وملفات أطول، وتمييز المتحدثين، في صورة اشتراك يتجدد تلقائيًا (أسبوعي، وشهري، وسنوي في بعض العروض) أو شراء مدى الحياة لمرة واحدة (يُباع أيضًا بخصم في بعض العروض). تنطبق الخطة على هذا التطبيق فقط. تظهر في التطبيق الحدود التي تنطبق عليك. تمييز المتحدثين متاح مع الخطة فقط.",
  "Download audio with subtitles": "تنزيل الصوت مع الترجمة",
- "Unlimited scan pages": "مسح صفحات بلا حدود"
+ "Unlimited scan pages": "مسح صفحات بلا حدود",
+ "Coming soon": "قريبًا",
+ "Coming soon to the App Store": "قريبًا على App Store",
+ "A pair of glossy blue headphones.": "سماعات رأس زرقاء لامعة.",
+ "A glossy blue studio microphone.": "ميكروفون استوديو أزرق لامع.",
+ "A black film clapperboard.": "لوح تصوير سينمائي أسود."
 }

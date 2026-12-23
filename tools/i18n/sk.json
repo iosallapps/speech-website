@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "Aplikácia {name} premieňa živú reč a zvukové či video súbory na text v zariadení, rozpoznáva rečníkov a ponúka export ako čistý text, SRT alebo WebVTT, export zvuku, editor prepisov a aplikáciu pre Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "Aplikácia {name} je na stiahnutie zadarmo, s reklamami, mesačným limitom prepisu a kratšími súbormi. Jej plán odstráni reklamy a pridá neobmedzený prepis, dlhšie súbory a rozpoznávanie rečníkov, ako automaticky obnovované predplatné (týždenné, mesačné a v niektorých ponukách ročné), alebo ako jednorazový doživotný nákup (v niektorých ponukách predávaný aj so zľavou). Plán platí len pre túto aplikáciu. Limity, ktoré sa na vás vzťahujú, sa zobrazujú v aplikácii. Rozpoznávanie rečníkov je dostupné len s plánom.",
  "Download audio with subtitles": "Sťahovanie zvuku s titulkami",
- "Unlimited scan pages": "Neobmedzené skenovanie strán"
+ "Unlimited scan pages": "Neobmedzené skenovanie strán",
+ "Coming soon": "Už čoskoro",
+ "Coming soon to the App Store": "Už čoskoro v App Store",
+ "A pair of glossy blue headphones.": "Lesklé modré slúchadlá.",
+ "A glossy blue studio microphone.": "Lesklý modrý štúdiový mikrofón.",
+ "A black film clapperboard.": "Čierna filmová klapka."
 }

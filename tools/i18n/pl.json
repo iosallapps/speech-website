@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "Aplikacja {name} zamienia mowę na żywo oraz pliki audio i wideo na tekst na urządzeniu, rozpoznaje rozmówców i oferuje eksport jako zwykły tekst, SRT lub WebVTT, eksport audio, edytor transkryptów i aplikację na Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "Aplikację {name} można pobrać za darmo; zawiera reklamy, miesięczny limit transkrypcji i krótsze pliki. Jej plan usuwa reklamy oraz dodaje nieograniczoną transkrypcję, dłuższe pliki i rozpoznawanie rozmówców, jako automatycznie odnawiana subskrypcja (tygodniowa, miesięczna, a w niektórych ofertach roczna) albo jako jednorazowy zakup dożywotni (w niektórych ofertach sprzedawany także ze zniżką). Plan obowiązuje wyłącznie w tej aplikacji. Limity, które Cię dotyczą, są widoczne w aplikacji. Rozpoznawanie rozmówców jest dostępne wyłącznie z planem.",
  "Download audio with subtitles": "Pobieranie dźwięku z napisami",
- "Unlimited scan pages": "Skanowanie stron bez limitu"
+ "Unlimited scan pages": "Skanowanie stron bez limitu",
+ "Coming soon": "Wkrótce",
+ "Coming soon to the App Store": "Wkrótce w App Store",
+ "A pair of glossy blue headphones.": "Błyszczące niebieskie słuchawki.",
+ "A glossy blue studio microphone.": "Błyszczący niebieski mikrofon studyjny.",
+ "A black film clapperboard.": "Czarny filmowy klaps."
 }

@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} pretvara govor uživo i audio ili videodatoteke u tekst na uređaju, prepoznaje govornike i nudi izvoz kao običan tekst, SRT ili WebVTT, izvoz zvuka, uređivač prijepisa i aplikaciju za Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "Aplikaciju {name} možete besplatno preuzeti, uz oglase, mjesečnu kvotu transkripcije i kraće datoteke. Njezin paket uklanja oglase i dodaje neograničenu transkripciju, dulje datoteke i prepoznavanje govornika, kao pretplata koja se automatski obnavlja (tjedna, mjesečna, a u nekim ponudama i godišnja) ili kao jednokratna doživotna kupnja (u nekim ponudama i po sniženoj cijeni). Paket vrijedi samo za ovu aplikaciju. Ograničenja koja vrijede za vas prikazana su u aplikaciji. Prepoznavanje govornika dostupno je samo uz paket.",
  "Download audio with subtitles": "Preuzimanje zvuka s titlovima",
- "Unlimited scan pages": "Neograničeno skeniranje stranica"
+ "Unlimited scan pages": "Neograničeno skeniranje stranica",
+ "Coming soon": "Uskoro",
+ "Coming soon to the App Store": "Uskoro u App Storeu",
+ "A pair of glossy blue headphones.": "Sjajne plave slušalice.",
+ "A glossy blue studio microphone.": "Sjajni plavi studijski mikrofon.",
+ "A black film clapperboard.": "Crna filmska klapa."
 }

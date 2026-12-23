@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "แอป {name} เปลี่ยนเสียงพูดสดและไฟล์เสียงหรือวิดีโอเป็นข้อความบนอุปกรณ์ ระบุผู้พูด และมีการส่งออกเป็นข้อความธรรมดา, SRT หรือ WebVTT การส่งออกเสียง ตัวแก้ไขข้อความถอดเสียง และแอป Apple Watch",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "แอป {name} ดาวน์โหลดได้ฟรี โดยมีโฆษณา โควตาการถอดเสียงรายเดือน และไฟล์ที่สั้นกว่า แผนของแอปจะนำโฆษณาออก และเพิ่มการถอดเสียงไม่จำกัด ไฟล์ที่ยาวขึ้น และการระบุผู้พูด ในรูปแบบการสมัครรับที่ต่ออายุอัตโนมัติ (รายสัปดาห์ รายเดือน และรายปีในบางข้อเสนอ) หรือการซื้อแบบตลอดชีพเพียงครั้งเดียว (ซึ่งมีส่วนลดในบางข้อเสนอด้วย) แผนนี้ใช้ได้กับแอปนี้เท่านั้น ขีดจำกัดที่ใช้กับคุณจะแสดงในแอป การระบุผู้พูดใช้ได้เฉพาะเมื่อมีแผน",
  "Download audio with subtitles": "ดาวน์โหลดเสียงพร้อมคำบรรยาย",
- "Unlimited scan pages": "สแกนหน้าได้ไม่จำกัด"
+ "Unlimited scan pages": "สแกนหน้าได้ไม่จำกัด",
+ "Coming soon": "เร็วๆ นี้",
+ "Coming soon to the App Store": "เร็วๆ นี้ใน App Store",
+ "A pair of glossy blue headphones.": "หูฟังสีน้ำเงินเงางาม",
+ "A glossy blue studio microphone.": "ไมโครโฟนสตูดิโอสีน้ำเงินเงางาม",
+ "A black film clapperboard.": "สเลทถ่ายภาพยนตร์สีดำ"
 }

@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "L'app {name} converteix en text, al dispositiu, la parla en directe i els fitxers d'àudio o de vídeo, identifica els parlants i permet exportar com a text sense format, SRT o WebVTT, exportar l'àudio, i inclou un editor de transcripcions i una app per a l'Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "L'app {name} es descarrega de franc, amb anuncis, una quota mensual de transcripció i fitxers més curts. El seu pla elimina els anuncis i hi afegeix transcripció il·limitada, fitxers més llargs i identificació de parlants, com a subscripció de renovació automàtica (setmanal, mensual i, en algunes ofertes, anual) o com a compra de per vida d'un sol pagament (també a preu rebaixat en algunes ofertes). El pla només s'aplica a aquesta app. Els límits que t'afecten es mostren a l'app. La identificació de parlants només està disponible amb el pla.",
  "Download audio with subtitles": "Baixa l'àudio amb subtítols",
- "Unlimited scan pages": "Pàgines escanejades il·limitades"
+ "Unlimited scan pages": "Pàgines escanejades il·limitades",
+ "Coming soon": "Aviat",
+ "Coming soon to the App Store": "Aviat a l'App Store",
+ "A pair of glossy blue headphones.": "Uns auriculars blaus i brillants.",
+ "A glossy blue studio microphone.": "Un micròfon d'estudi blau i brillant.",
+ "A black film clapperboard.": "Una claqueta de cinema negra."
 }

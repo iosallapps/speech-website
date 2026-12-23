@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} 앱은 실시간 음성과 오디오 또는 동영상 파일을 기기에서 텍스트로 바꾸고, 화자를 식별해요. 일반 텍스트, SRT, WebVTT 내보내기, 오디오 내보내기, 받아쓰기 편집기, Apple Watch 앱도 있어요.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "{name} 앱은 무료로 다운로드할 수 있으며, 광고, 월간 받아쓰기 허용량, 짧은 파일이 포함돼요. 앱의 플랜은 광고를 없애고 무제한 받아쓰기, 더 긴 파일, 화자 식별을 더하며, 자동 갱신 구독(주간, 월간, 일부 혜택에서는 연간) 또는 한 번 결제하는 평생 이용 구입(일부 혜택에서는 할인가로도 판매)으로 제공돼요. 플랜은 이 앱에만 적용돼요. 사용자에게 적용되는 제한은 앱에 표시돼요. 화자 식별은 플랜에서만 이용할 수 있어요.",
  "Download audio with subtitles": "자막과 함께 오디오 다운로드",
- "Unlimited scan pages": "스캔 페이지 무제한"
+ "Unlimited scan pages": "스캔 페이지 무제한",
+ "Coming soon": "출시 예정",
+ "Coming soon to the App Store": "App Store 출시 예정",
+ "A pair of glossy blue headphones.": "광택 있는 파란색 헤드폰.",
+ "A glossy blue studio microphone.": "광택 있는 파란색 스튜디오 마이크.",
+ "A black film clapperboard.": "검은색 영화 슬레이트."
 }

@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} gör om tal och ljud- eller videofiler till text på enheten, identifierar talare och kan exportera som ren text, SRT eller WebVTT. Den har också ljudexport, en redigerare för transkriptioner och en app för Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "{name} är gratis att ladda ned, med reklam, en månatlig kvot för transkribering och kortare filer. Appens plan tar bort reklamen och ger obegränsad transkribering, längre filer och talaridentifiering, som ett automatiskt förnyat abonnemang (per vecka, månad och, i vissa erbjudanden, år) eller som ett engångsköp för livstid (som i vissa erbjudanden också säljs till rabatterat pris). Planen gäller bara den här appen. Gränserna som gäller för dig visas i appen. Talaridentifiering finns bara med planen.",
  "Download audio with subtitles": "Ladda ned ljud med undertexter",
- "Unlimited scan pages": "Skanna obegränsat antal sidor"
+ "Unlimited scan pages": "Skanna obegränsat antal sidor",
+ "Coming soon": "Kommer snart",
+ "Coming soon to the App Store": "Kommer snart till App Store",
+ "A pair of glossy blue headphones.": "Ett par blanka blå hörlurar.",
+ "A glossy blue studio microphone.": "En blank blå studiomikrofon.",
+ "A black film clapperboard.": "En svart filmklappa."
 }

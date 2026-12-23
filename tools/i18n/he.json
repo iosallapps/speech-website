@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} הופכת דיבור בזמן אמת וקובצי אודיו או וידאו לטקסט במכשיר, מזהה דוברים, ומציעה ייצוא כטקסט פשוט, SRT או WebVTT, ייצוא אודיו, עורך תמלילים ואפליקציה ל-Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "ההורדה של {name} בחינם, עם פרסומות, מכסה חודשית של תמלול וקבצים קצרים יותר. התוכנית שלה מסירה את הפרסומות ומוסיפה תמלול ללא הגבלה, קבצים ארוכים יותר וזיהוי דוברים, כמינוי מתחדש אוטומטית (שבועי, חודשי, ושנתי בחלק מההצעות) או כרכישה חד-פעמית לכל החיים (שנמכרת גם בהנחה בחלק מההצעות). התוכנית חלה רק על אפליקציה זו. המגבלות שחלות עליכם מוצגות באפליקציה. זיהוי דוברים זמין רק עם התוכנית.",
  "Download audio with subtitles": "הורדת שמע עם כתוביות",
- "Unlimited scan pages": "סריקת דפים ללא הגבלה"
+ "Unlimited scan pages": "סריקת דפים ללא הגבלה",
+ "Coming soon": "בקרוב",
+ "Coming soon to the App Store": "בקרוב ב-App Store",
+ "A pair of glossy blue headphones.": "אוזניות כחולות מבריקות.",
+ "A glossy blue studio microphone.": "מיקרופון אולפן כחול ומבריק.",
+ "A black film clapperboard.": "קלאפר קולנוע שחור."
 }

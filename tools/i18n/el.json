@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "Η εφαρμογή {name} μετατρέπει ζωντανή ομιλία και αρχεία ήχου ή βίντεο σε κείμενο στη συσκευή, αναγνωρίζει ομιλητές και διαθέτει εξαγωγή σε απλό κείμενο, SRT ή WebVTT, εξαγωγή ήχου, επεξεργαστή μεταγραφών και εφαρμογή για Apple Watch.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "Η λήψη της εφαρμογής {name} είναι δωρεάν, με διαφημίσεις, μηνιαίο όριο μεταγραφής και μικρότερα αρχεία. Το πακέτο της αφαιρεί τις διαφημίσεις και προσθέτει απεριόριστη μεταγραφή, μεγαλύτερα αρχεία και αναγνώριση ομιλητών, ως συνδρομή με αυτόματη ανανέωση (εβδομαδιαία, μηνιαία, και ετήσια σε ορισμένες προσφορές) ή ως εφάπαξ αγορά εφ' όρου ζωής (που σε ορισμένες προσφορές πωλείται και με έκπτωση). Το πακέτο ισχύει μόνο για αυτή την εφαρμογή. Τα όρια που ισχύουν για εσάς εμφανίζονται μέσα στην εφαρμογή. Η αναγνώριση ομιλητών διατίθεται μόνο με το πακέτο.",
  "Download audio with subtitles": "Λήψη ήχου με υπότιτλους",
- "Unlimited scan pages": "Απεριόριστες σελίδες σάρωσης"
+ "Unlimited scan pages": "Απεριόριστες σελίδες σάρωσης",
+ "Coming soon": "Έρχεται σύντομα",
+ "Coming soon to the App Store": "Σύντομα στο App Store",
+ "A pair of glossy blue headphones.": "Γυαλιστερά μπλε ακουστικά.",
+ "A glossy blue studio microphone.": "Ένα γυαλιστερό μπλε μικρόφωνο στούντιο.",
+ "A black film clapperboard.": "Μια μαύρη κινηματογραφική κλακέτα."
 }

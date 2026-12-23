@@ -663,5 +663,10 @@
  "{name} turns live speech and audio or video files into text on the device, identifies speakers, and has export as plain text, SRT or WebVTT, audio export, a transcript editor and an Apple Watch app.": "{name} muuttaa reaaliaikaisen puheen ja ääni- tai videotiedostot tekstiksi laitteella, tunnistaa puhujat ja vie pelkkänä tekstinä, SRT- tai WebVTT-muodossa. Siinä on myös äänen vienti, litterointieditori ja Apple Watch -appi.",
  "{name} is free to download, with ads, a monthly transcription allowance and shorter files. Its plan removes ads and adds unlimited transcription, longer files and speaker identification, as an auto-renewing subscription (weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some offers). The plan applies only to this app. The limits that apply to you are shown in the app. Speaker identification is available only with the plan.": "{name} on ilmainen ladata, ja siinä on mainoksia, kuukausittainen litterointikiintiö ja lyhyemmät tiedostot. Apin paketti poistaa mainokset ja tuo käyttöön rajattoman litteroinnin, pidemmät tiedostot ja puhujien tunnistuksen automaattisesti uusiutuvana tilauksena (viikoittain, kuukausittain ja joissakin tarjouksissa vuosittain) tai elinikäisenä kertaostoksena (jota myydään joissakin tarjouksissa myös alennuksella). Paketti koskee vain tätä appia. Sinua koskevat rajat näkyvät apissa. Puhujien tunnistus on käytettävissä vain paketilla.",
  "Download audio with subtitles": "Lataa ääni tekstityksellä",
- "Unlimited scan pages": "Skannaa rajattomasti sivuja"
+ "Unlimited scan pages": "Skannaa rajattomasti sivuja",
+ "Coming soon": "Tulossa pian",
+ "Coming soon to the App Store": "Tulossa pian App Storeen",
+ "A pair of glossy blue headphones.": "Kiiltävät siniset kuulokkeet.",
+ "A glossy blue studio microphone.": "Kiiltävä sininen studiomikrofoni.",
+ "A black film clapperboard.": "Musta elokuvaklaffi."
 }

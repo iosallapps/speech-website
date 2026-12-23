@@ -60,6 +60,7 @@
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="Sayloud">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -77,7 +78,8 @@
 <meta name="twitter:title" content="Sayloud: tres apps para escuchar, hablar y leer a cámara">
 <meta name="twitter:description" content="Sayloud son tres apps especializadas para iPhone y iPad: Texto a voz te lee cualquier cosa en voz alta, Voz a texto convierte tu voz y tus grabaciones en texto, y Teleprompter sigue tu voz mientras grabas.">
 <meta name="twitter:image" content="https://sayloudapp.com/img/og-sayloud.jpg">
-<link rel="stylesheet" href="/styles.css?v=20261215a">
+<link rel="preload" as="image" href="/img/phone-stt-live-320.webp" imagesrcset="/img/phone-stt-live-320.webp 320w, /img/phone-stt-live-640.webp 640w" imagesizes="(max-width: 700px) 40vw, 17rem" fetchpriority="high">
+<link rel="stylesheet" href="/styles.css?v=20261223a">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -204,7 +206,7 @@
       <h1 id="hero-title">Escucha. Habla. <span class="soft">Lee a cámara.</span></h1>
       <p class="lede">Sayloud es una familia de tres apps especializadas. Una te lee, otra escribe lo que dices y otra mantiene tu guion al ritmo de tu voz mientras grabas. Sin cuenta, y el procesamiento de la voz se hace en tu dispositivo.</p>
       <div class="cta-row"><a class="btn-ghost" href="#apps">Elige tu app</a></div>
-      <ul class="hero-trio"><li><a class="stage app-tts" href="/es/text-to-speech/"><img src="/img/obj-tts-600.webp" srcset="/img/obj-tts-600.webp 600w, /img/obj-tts-1200.webp 1200w" sizes="(max-width: 600px) 30vw, 18rem" alt="" width="600" height="600" decoding="async"><span>Texto a voz</span></a></li><li><a class="stage app-stt" href="/es/speech-to-text/"><img src="/img/obj-stt-600.webp" srcset="/img/obj-stt-600.webp 600w, /img/obj-stt-1200.webp 1200w" sizes="(max-width: 600px) 30vw, 18rem" alt="" width="600" height="600" decoding="async"><span>Voz a texto</span></a></li><li><a class="stage app-prompter" href="/es/teleprompter/"><img src="/img/obj-prompter-600.webp" srcset="/img/obj-prompter-600.webp 600w, /img/obj-prompter-1200.webp 1200w" sizes="(max-width: 600px) 30vw, 18rem" alt="" width="600" height="600" decoding="async"><span>Teleprompter</span></a></li></ul>
+      <ul class="hero-stage"><li class="hs hs-tts app-tts"><a href="/es/text-to-speech/"><img class="phone " src="/img/phone-tts-reader-320.webp" srcset="/img/phone-tts-reader-320.webp 320w, /img/phone-tts-reader-640.webp 640w" sizes="(max-width: 700px) 40vw, 17rem" alt="" width="320" height="663" decoding="async"><img class="obj o-tts" src="/img/obj-headphones-240.webp" srcset="/img/obj-headphones-240.webp 240w, /img/obj-headphones-480.webp 480w" sizes="(max-width: 700px) 22vw, 9rem" alt="" width="240" height="254" decoding="async"><span class="hs-label">Texto a voz</span></a></li><li class="hs hs-stt app-stt"><a href="/es/speech-to-text/"><img class="phone " src="/img/phone-stt-live-320.webp" srcset="/img/phone-stt-live-320.webp 320w, /img/phone-stt-live-640.webp 640w" sizes="(max-width: 700px) 40vw, 17rem" alt="" width="320" height="663" decoding="async" fetchpriority="high"><img class="obj o-stt" src="/img/obj-mic-240.webp" srcset="/img/obj-mic-240.webp 240w, /img/obj-mic-480.webp 480w" sizes="(max-width: 700px) 22vw, 9rem" alt="" width="240" height="249" decoding="async"><span class="hs-label">Voz a texto</span></a></li><li class="hs hs-prompter app-prompter"><a href="/es/teleprompter/"><img class="phone " src="/img/phone-prompter-follow-320.webp" srcset="/img/phone-prompter-follow-320.webp 320w, /img/phone-prompter-follow-640.webp 640w" sizes="(max-width: 700px) 40vw, 17rem" alt="" width="320" height="663" decoding="async"><img class="obj o-prompter" src="/img/obj-clapper-240.webp" srcset="/img/obj-clapper-240.webp 240w, /img/obj-clapper-480.webp 480w" sizes="(max-width: 700px) 22vw, 9rem" alt="" width="240" height="229" decoding="async"><span class="hs-label">Teleprompter</span></a></li></ul>
     </div>
   </section>
 
@@ -216,7 +218,7 @@
       </div>
       <ul class="apps">
         <li class="app-card glass app-tts">
-          <div class="stage"><img src="/img/obj-tts-600.webp" srcset="/img/obj-tts-600.webp 600w, /img/obj-tts-1200.webp 1200w" sizes="(max-width: 1000px) 26rem, 17rem" alt="" width="600" height="600" decoding="async" loading="lazy"></div>
+          <div class="card-shot" aria-hidden="true"><img class="phone " src="/img/phone-tts-voices-320.webp" srcset="/img/phone-tts-voices-320.webp 320w, /img/phone-tts-voices-640.webp 640w" sizes="(max-width: 1000px) 60vw, 13rem" alt="" width="320" height="663" decoding="async" loading="lazy"><img class="obj " src="/img/obj-voice-240.webp" srcset="/img/obj-voice-240.webp 240w, /img/obj-voice-480.webp 480w" sizes="(max-width: 1000px) 30vw, 7rem" alt="" width="240" height="254" decoding="async" loading="lazy"></div>
           <div class="card-title">
             <picture><source srcset="/img/tts-dark-160.webp" media="(prefers-color-scheme: dark)"><img src="/img/tts-160.webp" alt="" width="44" height="44" loading="lazy"></picture>
             <div><p class="kicker">Lectura en voz alta</p><h3><a href="/es/text-to-speech/">Sayloud: Texto a voz</a></h3></div>
@@ -224,12 +226,12 @@
           <p class="hero-line">Escucha todo lo que prefieras no leer.</p>
           <ul class="checks"><li>PDF, EPUB, páginas web y páginas fotografiadas</li><li>Voces naturales que funcionan sin conexión, velocidad de hasta 4x, temporizador</li><li>Controles en la pantalla de bloqueo y una biblioteca con carpetas</li></ul>
           <div class="cta-row">
-            <a class="btn-store" href="https://apps.apple.com/app/id6832241608" rel="noopener" aria-label="Descarga Sayloud: Texto a voz en el App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8-1.29-1.82-2.32-4.63-2.32-7.28 0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg><span><small>Descárgalo en el</small>App Store</span></a>
+            <span class="btn-store is-soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8-1.29-1.82-2.32-4.63-2.32-7.28 0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg><span>Próximamente en el App Store</span></span>
           </div>
           <p class="card-legal"><a href="/es/text-to-speech/support/">Asistencia<span class="visually-hidden"> de Sayloud: Texto a voz</span></a><a href="/es/text-to-speech/privacy/">Política de privacidad<span class="visually-hidden"> de Sayloud: Texto a voz</span></a><a href="/es/text-to-speech/terms/">Condiciones de uso<span class="visually-hidden"> de Sayloud: Texto a voz</span></a></p>
         </li>
         <li class="app-card glass app-stt">
-          <div class="stage"><img src="/img/obj-stt-600.webp" srcset="/img/obj-stt-600.webp 600w, /img/obj-stt-1200.webp 1200w" sizes="(max-width: 1000px) 26rem, 17rem" alt="" width="600" height="600" decoding="async" loading="lazy"></div>
+          <div class="card-shot" aria-hidden="true"><img class="phone " src="/img/phone-stt-speakers-320.webp" srcset="/img/phone-stt-speakers-320.webp 320w, /img/phone-stt-speakers-640.webp 640w" sizes="(max-width: 1000px) 60vw, 13rem" alt="" width="320" height="663" decoding="async" loading="lazy"><img class="obj " src="/img/obj-bubbles-240.webp" srcset="/img/obj-bubbles-240.webp 240w, /img/obj-bubbles-480.webp 480w" sizes="(max-width: 1000px) 30vw, 7rem" alt="" width="240" height="213" decoding="async" loading="lazy"></div>
           <div class="card-title">
             <picture><source srcset="/img/stt-dark-160.webp" media="(prefers-color-scheme: dark)"><img src="/img/stt-160.webp" alt="" width="44" height="44" loading="lazy"></picture>
             <div><p class="kicker">Transcripción</p><h3><a href="/es/speech-to-text/">Sayloud: Voz a texto</a></h3></div>
@@ -237,12 +239,12 @@
           <p class="hero-line">Dilo. Ya tienes el texto.</p>
           <ul class="checks"><li>Dictado en directo, transcrito en tu dispositivo</li><li>Archivos de audio y vídeo a texto, con exportación SRT y WebVTT</li><li>Edita, copia y comparte, y pule el texto con Apple Intelligence donde esté disponible</li></ul>
           <div class="cta-row">
-            <a class="btn-store" href="https://apps.apple.com/app/id6840684756" rel="noopener" aria-label="Descarga Sayloud: Voz a texto en el App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8-1.29-1.82-2.32-4.63-2.32-7.28 0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg><span><small>Descárgalo en el</small>App Store</span></a>
+            <a class="btn-store" href="https://apps.apple.com/app/id6840684756" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8-1.29-1.82-2.32-4.63-2.32-7.28 0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg><span><small>Descárgalo en el</small>App Store<span class="visually-hidden"> de Sayloud: Voz a texto</span></span></a>
           </div>
           <p class="card-legal"><a href="/es/speech-to-text/support/">Asistencia<span class="visually-hidden"> de Sayloud: Voz a texto</span></a><a href="/es/speech-to-text/privacy/">Política de privacidad<span class="visually-hidden"> de Sayloud: Voz a texto</span></a><a href="/es/speech-to-text/terms/">Condiciones de uso<span class="visually-hidden"> de Sayloud: Voz a texto</span></a></p>
         </li>
         <li class="app-card glass app-prompter">
-          <div class="stage"><img src="/img/obj-prompter-600.webp" srcset="/img/obj-prompter-600.webp 600w, /img/obj-prompter-1200.webp 1200w" sizes="(max-width: 1000px) 26rem, 17rem" alt="" width="600" height="600" decoding="async" loading="lazy"></div>
+          <div class="card-shot" aria-hidden="true"><img class="phone " src="/img/phone-prompter-record-320.webp" srcset="/img/phone-prompter-record-320.webp 320w, /img/phone-prompter-record-640.webp 640w" sizes="(max-width: 1000px) 60vw, 13rem" alt="" width="320" height="663" decoding="async" loading="lazy"><img class="obj " src="/img/obj-camera-240.webp" srcset="/img/obj-camera-240.webp 240w, /img/obj-camera-480.webp 480w" sizes="(max-width: 1000px) 30vw, 7rem" alt="" width="240" height="195" decoding="async" loading="lazy"></div>
           <div class="card-title">
             <picture><source srcset="/img/prompter-dark-160.webp" media="(prefers-color-scheme: dark)"><img src="/img/prompter-160.webp" alt="" width="44" height="44" loading="lazy"></picture>
             <div><p class="kicker">Lectura a cámara</p><h3><a href="/es/teleprompter/">Sayloud: Teleprompter</a></h3></div>
@@ -250,7 +252,7 @@
           <p class="hero-line">Mira al objetivo. Tu guion sigue tu voz.</p>
           <ul class="checks"><li>Desplazamiento con seguimiento por voz, en tu dispositivo</li><li>Grabación con la cámara frontal, guardada en Fotos</li><li>Cuenta atrás, modo espejo, línea de lectura y una biblioteca de guiones</li></ul>
           <div class="cta-row">
-            <a class="btn-store" href="https://apps.apple.com/app/id6840685000" rel="noopener" aria-label="Descarga Sayloud: Teleprompter en el App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8-1.29-1.82-2.32-4.63-2.32-7.28 0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg><span><small>Descárgalo en el</small>App Store</span></a>
+            <a class="btn-store" href="https://apps.apple.com/app/id6840685000" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.5 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8-1.29-1.82-2.32-4.63-2.32-7.28 0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg><span><small>Descárgalo en el</small>App Store<span class="visually-hidden"> de Sayloud: Teleprompter</span></span></a>
           </div>
           <p class="card-legal"><a href="/es/teleprompter/support/">Asistencia<span class="visually-hidden"> de Sayloud: Teleprompter</span></a><a href="/es/teleprompter/privacy/">Política de privacidad<span class="visually-hidden"> de Sayloud: Teleprompter</span></a><a href="/es/teleprompter/terms/">Condiciones de uso<span class="visually-hidden"> de Sayloud: Teleprompter</span></a></p>
         </li>
@@ -337,7 +339,7 @@
         <p>Tres apps para iPhone y iPad: texto a voz, voz a texto y un teleprompter.</p>
       </div>
       <div class="footer-section">
-        <h4>Texto a voz</h4>
+        <h3 class="footer-h">Texto a voz</h3>
         <ul>
           <li><a href="/es/text-to-speech/">Resumen<span class="visually-hidden"> de Sayloud: Texto a voz</span></a></li>
           <li><a href="/es/text-to-speech/support/">Asistencia<span class="visually-hidden"> de Sayloud: Texto a voz</span></a></li>
@@ -346,7 +348,7 @@
         </ul>
       </div>
       <div class="footer-section">
-        <h4>Voz a texto</h4>
+        <h3 class="footer-h">Voz a texto</h3>
         <ul>
           <li><a href="/es/speech-to-text/">Resumen<span class="visually-hidden"> de Sayloud: Voz a texto</span></a></li>
           <li><a href="/es/speech-to-text/support/">Asistencia<span class="visually-hidden"> de Sayloud: Voz a texto</span></a></li>
@@ -355,7 +357,7 @@
         </ul>
       </div>
       <div class="footer-section">
-        <h4>Teleprompter</h4>
+        <h3 class="footer-h">Teleprompter</h3>
         <ul>
           <li><a href="/es/teleprompter/">Resumen<span class="visually-hidden"> de Sayloud: Teleprompter</span></a></li>
           <li><a href="/es/teleprompter/support/">Asistencia<span class="visually-hidden"> de Sayloud: Teleprompter</span></a></li>
@@ -364,7 +366,7 @@
         </ul>
       </div>
       <div class="footer-section">
-        <h4>Sayloud</h4>
+        <h3 class="footer-h">Sayloud</h3>
         <ul>
           <li><a href="/es/guides/">Guías</a></li>
           <li><a href="/es/business/">Para empresas</a></li>
@@ -381,6 +383,6 @@
     </div>
   </div>
 </footer>
-<script src="/script.js?v=20261215a" defer></script>
+<script src="/script.js?v=20261223a" defer></script>
 </body>
 </html>
