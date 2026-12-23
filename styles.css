@@ -145,10 +145,7 @@ header.site .container { display: flex; align-items: center; gap: .75rem; min-he
 .eyebrow { display: inline-flex; align-items: center; gap: .55rem; margin-bottom: 1.1rem; font-size: 1rem; font-weight: 600; letter-spacing: -.005em; color: var(--text-3); }
 .eyebrow img { width: 2rem; height: 2rem; border-radius: 22.5%; box-shadow: 0 0 0 1px var(--line); }
 .hero h1 { font-size: clamp(2.7rem, 8vw, 5.75rem); line-height: 1; letter-spacing: -.035em; font-weight: 800; max-width: 15ch; margin: 0 auto; }
-.hero h1 .soft { display: block; color: var(--ink); }
-@supports (-webkit-background-clip: text) or (background-clip: text) {
-  .hero h1 .soft { background: linear-gradient(100deg, var(--ink) 20%, var(--accent) 80%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-}
+.hero h1 .soft { display: block; color: var(--accent); }
 .hero .lede { max-width: 36rem; margin: 1.4rem auto 0; font-size: clamp(1.1rem, 1.7vw, 1.3rem); color: var(--text-2); }
 .hero .cta-row { justify-content: center; margin-top: 2rem; }
 .hero-icons { display: flex; justify-content: center; gap: clamp(.9rem, 3vw, 2rem); margin: 3rem auto 0; }
