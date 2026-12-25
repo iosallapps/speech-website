@@ -4,8 +4,11 @@ English is the source: every visible string goes through _(text, ctx=None, **val
 records it, so `python3 tools/build_pages.py` also writes tools/i18n/en.json (key -> English). Every other language reads
 tools/i18n/<code>.json (key -> translation). A key is the English text, or "ctx|English text" when the same English needs
 different words in different places. A missing key fails the build: no page ships half in English.
-Placeholders are {name}-style and filled only from the values passed to _, so translators can move them freely."""
+Placeholders are {name}-style and filled only from the values passed to _, so translators can move them freely.
+Strings used only inside `with only(codes):` (pages built in some languages) are listed in tools/i18n/langs.json, so the
+other languages' catalogs need not have them."""
 import json, re
+from contextlib import contextmanager
 from pathlib import Path
 
 DIR = Path(__file__).resolve().parent / "i18n"
@@ -73,6 +76,20 @@ cur = "en"
 _cat = {}
 _seen = {}      # key -> English, in first-use order (English run only)
 _missing = []
+_scope = None   # the languages of the page being built, inside only()
+_scoped = {}    # key -> languages, for keys seen only inside only() (English run)
+_unscoped = set()
+
+
+@contextmanager
+def only(codes):
+    """Strings of a page that exists only in these languages."""
+    global _scope
+    _scope = list(codes)
+    try:
+        yield
+    finally:
+        _scope = None
 
 
 def set_lang(code):
@@ -91,6 +108,10 @@ def _(text, ctx=None, **values):
     key = f"{ctx}|{text}" if ctx else text
     if cur == "en":
         _seen.setdefault(key, text)
+        if _scope:
+            _scoped.setdefault(key, _scope)
+        else:
+            _unscoped.add(key)
         out = text
     else:
         out = _cat.get(key)
@@ -103,6 +124,8 @@ def _(text, ctx=None, **values):
 def write_catalog():
     (DIR).mkdir(exist_ok=True)
     (DIR / "en.json").write_text(json.dumps(_seen, ensure_ascii=False, indent=1) + "\n")
+    scoped = {k: v for k, v in _scoped.items() if k not in _unscoped}
+    (DIR / "langs.json").write_text(json.dumps(scoped, ensure_ascii=False, indent=1) + "\n")
 
 
 def missing():

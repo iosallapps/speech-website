@@ -2,7 +2,7 @@
 """Checks the built site, reading only the HTML files and sitemap.xml: python3 tools/check_site.py
 
 For every page in every language: lang and dir, a title and description unique within the language, a self canonical,
-a complete and reciprocal hreflang cluster, no English sentence from the English twin page left in a translation, no em
+a reciprocal hreflang cluster of every language the page exists in, no English sentence from the English twin page left in a translation, no em
 dash or dash between phrases, no Pro/Premium/Unlock, valid JSON-LD in the page's language, and every internal link and
 asset pointing at a file that exists. Then sitemap.xml: valid XML that lists every page with its alternates.
 Prints a summary per language and every failure; exits 1 on any failure."""
@@ -140,11 +140,22 @@ def main():
             twin = url_path(rel)[len(prefix):]
             left = [s for s in segments(visible_text(pages[rel])) & en_text.get(twin, set()) if not BRAND_OK.match(s)]
             if left: fail(rel, f"English left: {left[:3]}")
-    # hreflang reciprocity and completeness
-    n_codes = len(by_lang)
+    # hreflang reciprocity and completeness: every language the page exists in, plus x-default
+    prefix_of = {c: "/" + f for f, c in lang_of_folder.items()}
+    def twin(rel, code): return url_path(rel)[len(prefix_of.get(code, "")):]
+    langs_of = defaultdict(set)
+    for code, rels in by_lang.items():
+        for rel in rels:
+            if rel in clusters: langs_of[twin(rel, code)].add(code)
+    want_n = {}
+    for code, rels in by_lang.items():
+        for rel in rels:
+            if rel in clusters:  # only guides may exist in fewer languages (guides.py STT_WAVE1)
+                t = twin(rel, code)
+                want_n[SITE + url_path(rel)] = (len(langs_of[t]) if t.startswith("/guides/") and t != "/guides/" else len(by_lang)) + 1
     for rel, alts in clusters.items():
-        if len(alts) != n_codes + 1 or "x-default" not in alts:
-            fail(rel, f"hreflang cluster has {len(alts)} entries, want {n_codes + 1}")
+        if len(alts) != want_n[SITE + url_path(rel)] or "x-default" not in alts:
+            fail(rel, f"hreflang cluster has {len(alts)} entries, want {want_n[SITE + url_path(rel)]}")
         for lang, href in alts.items():
             other = Path(href[len(SITE) + 1:] + ("index.html" if href.endswith("/") else ""))
             if other not in clusters:
@@ -161,7 +172,7 @@ def main():
         want = {SITE + url_path(r) for r in clusters}
         if set(locs) != want:
             fail("sitemap.xml", f"{len(want - set(locs))} pages missing, {len(set(locs) - want)} extra")
-        bad_alts = [l for l, n in locs.items() if n != n_codes + 1]
+        bad_alts = [l for l, n in locs.items() if n != want_n.get(l)]
         if bad_alts: fail("sitemap.xml", f"{len(bad_alts)} urls without a full alternate set")
         print(f"sitemap.xml: valid XML, {len(locs)} urls")
     except ET.ParseError as e:

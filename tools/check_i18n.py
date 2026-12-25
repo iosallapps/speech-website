@@ -11,6 +11,7 @@ from pathlib import Path
 
 DIR = Path(__file__).resolve().parent / "i18n"
 EN = json.loads((DIR / "en.json").read_text())
+SCOPED = json.loads((DIR / "langs.json").read_text())  # key -> the only languages whose pages use it
 NON_LATIN = {"ar", "bn", "el", "gu", "he", "hi", "ja", "kn", "ko", "ml", "mr", "or", "pa", "ru", "ta", "te", "th", "uk", "ur",
              "zh-Hans", "zh-Hant"}
 KEEP = set("""Sayloud Visto Apps Apple iPhone iPad iOS Watch App Store AdMob Google Firebase Crashlytics RevenueCat Hugging Face
@@ -20,7 +21,7 @@ Autoritatea Națională Supraveghere Prelucrării Datelor Caracter Personal Irel
 Analytics User Messaging Platform Transparency Framework Consent Privacy Data EU-U.S. Boolean disableAds disableAnalytics
 TTS STT Cue Full HD 4K Live Activity Shortcuts Spoken Content Control Center Lock Screen Home Screen Account
 sayloudapp.com vistoapps.com reportaproblem.apple.com dataprotection.ro edpb.europa.eu anpc.ro iosallapps icloud.com
-Teleprompter Prompter Standard Licensed Application End License Agreement Media Services Terms OS ID Mail Files Photos""".split())
+FLAC watchOS Teleprompter Prompter Standard Licensed Application End License Agreement Media Services Terms OS ID Mail Files Photos""".split())
 PH = re.compile(r"\{[a-z_]+\}")
 TAG = re.compile(r"<(/?)([a-z0-9]+)((?:\s+[a-z-]+=\"[^\"]*\")*)\s*/?>")
 NUM = re.compile(r"\d+(?:[.,]\d+)*")
@@ -54,6 +55,8 @@ def assemble(code, parts):
 def check(code, cat):
     errors, warns = [], []
     for key, en in EN.items():
+        if key in SCOPED and code not in SCOPED[key]:
+            continue
         t = cat.get(key)
         if not t:
             errors.append(f"missing: {key[:80]}")
@@ -98,7 +101,7 @@ def main():
         i = args.index("--parts"); parts = args[i + 1]; del args[i:i + 2]
     do_write = "--write" in args
     args = [a for a in args if a != "--write"]
-    codes = args or sorted(p.stem for p in DIR.glob("*.json") if p.stem not in ("en", "names"))
+    codes = args or sorted(p.stem for p in DIR.glob("*.json") if p.stem not in ("en", "names", "langs"))
     bad = 0
     for code in codes:
         cat = assemble(code, parts)
@@ -109,7 +112,7 @@ def main():
         if errors:
             bad += 1
         elif do_write:
-            out = {k: cat[k] for k in EN}
+            out = {k: cat[k] for k in EN if k in cat}
             (DIR / f"{code}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
             print(f"  wrote tools/i18n/{code}.json")
     sys.exit(1 if bad else 0)

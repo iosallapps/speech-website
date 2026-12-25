@@ -48,12 +48,16 @@ APPLE = ('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path 
 GLOBE = ('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" '
          'aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>')
 
-def store_btn(a):
+PROVIDER_TOKEN = "127986706"  # the account's App Store provider id; App Analytics counts ct= only with pt=
+
+def store_btn(a, ct=None):
+    """ct: the App Store campaign token, to count downloads from one page in App Analytics."""
     if not APPS[a]["live"]:
         return f'<span class="btn-store is-soon">{APPLE}<span>{_("Coming soon to the App Store")}</span></span>'
     # the accessible name starts with the visible text (WCAG 2.5.3), the app name follows for screen readers
     label = _(VH, label=_("<small>Download on the</small>App Store"), name=esc(APPS[a]["name"]))
-    return f'<a class="btn-store" href="{store_url(a)}" rel="noopener">{APPLE}<span>{label}</span></a>'
+    href = store_url(a) + (f"?pt={PROVIDER_TOKEN}&amp;ct={ct}" if ct else "")
+    return f'<a class="btn-store" href="{href}" rel="noopener">{APPLE}<span>{label}</span></a>'
 
 # stroke icons for feature cards
 I = {
@@ -135,15 +139,17 @@ def obj_img(a, sizes, alt="", eager=False, width=600, lazy=True):
 def url_for(code, path):
     return SITE + folder(code) + path
 
-PAGES_BUILT = []   # unprefixed paths of every indexable page, in build order (English run)
+PAGES_BUILT = []   # (unprefixed path, its languages) of every indexable page, in build order (English run)
 PAGE_PATH = "/"
+PAGE_LANGS = CODES  # the languages the current page exists in
 
 def head(title, desc, path, og_title=None, og_image="/img/og-sayloud.jpg", og_alt=None, ld=(), preload=None, app_id=None, a=None,
-         index=True):
-    global PAGE_PATH
+         index=True, langs=CODES):
+    global PAGE_PATH, PAGE_LANGS
     PAGE_PATH = path if index else "/"   # the 404 page exists only in English; its language links go to each home page
+    PAGE_LANGS = langs if index else CODES
     if index and i18n.cur == "en":
-        PAGES_BUILT.append(path)
+        PAGES_BUILT.append((path, langs))
     og_alt = og_alt or _("The three Sayloud objects: a black speaker with blue light, a microphone with a mint ring and a teleprompter with amber text lines.")
     url = url_for(i18n.cur, path)
     og_title = og_title or title
@@ -162,7 +168,7 @@ def head(title, desc, path, og_title=None, og_image="/img/og-sayloud.jpg", og_al
              '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">\n')
     site_name, web_title = (APPS[a]["name"], APPS[a]["home"]) if a else ("Sayloud", "Sayloud")
     if index:
-        alts = "".join(f'<link rel="alternate" hreflang="{c}" href="{url_for(c, path)}">\n' for c in CODES)
+        alts = "".join(f'<link rel="alternate" hreflang="{c}" href="{url_for(c, path)}">\n' for c in langs)
         alts += f'<link rel="alternate" hreflang="x-default" href="{url_for("en", path)}">\n'
         robots = "index, follow, max-image-preview:large"
     else:
@@ -247,7 +253,7 @@ def lang_menu():
     """Plain links to the same page in every language. No cookies, no storage, no redirect."""
     me = L()
     lis = "".join(f'<li><a href="@@{folder(c)}{PAGE_PATH}" hreflang="{c}" lang="{c}"{CUR if c == me["code"] else ""}>'
-                  f'{INFO[c]["autonym"]}</a></li>' for c in CODES)
+                  f'{INFO[c]["autonym"]}</a></li>' for c in PAGE_LANGS)
     return (f'<details class="lang-menu"><summary aria-label="{esc(_("Language: {language}", language=me["autonym"]))}">'
             f'{GLOBE}<span>{me["autonym"]}</span></summary><ul>{lis}</ul></details>')
 
@@ -1185,7 +1191,7 @@ def build_guide(g):
     <div class="inner glass">
       <img class="app-icon cta-icon" src="/img/{d['icon']}-160.webp" alt="" width="72" height="72" loading="lazy">
       <h2 id="closing-title">{d['hero']}</h2>
-      <div class="cta-row">{store_btn(a)}<a class="btn-ghost" href="/{d['slug']}/">{_("About {short}", short=d['short'])}</a></div>
+      <div class="cta-row">{store_btn(a, ct=f"web-{g['slug']}-{i18n.cur}" if g.get("ct") else None)}<a class="btn-ghost" href="/{d['slug']}/">{_("About {short}", short=d['short'])}</a></div>
     </div>
   </section>
   <section class="guide-section"><h2>{_("More guides")}</h2><ul class="plain-links">{more}</ul></section>
@@ -1198,24 +1204,25 @@ def build_guide(g):
                       for i, (name, text) in enumerate(g["steps"])]}
     article = {"@context": "https://schema.org", "@graph": [ORG,
                {"@type": "Article", "@id": f"{u}#article", "headline": g["h1"], "description": g["desc"], "inLanguage": L()["code"],
-                "datePublished": "2026-12-01", "dateModified": LASTMOD, "mainEntityOfPage": u, "image": f"{SITE}/img/og-{d['icon']}.jpg",
+                "datePublished": g.get("published", "2026-12-01"), "dateModified": max(g.get("published", ""), LASTMOD), "mainEntityOfPage": u, "image": f"{SITE}/img/og-{d['icon']}.jpg",
                 "author": {"@id": "https://vistoapps.com/#org"}, "publisher": {"@id": "https://vistoapps.com/#org"},
                 "about": {"@type": "MobileApplication", "name": d["name"], "url": url_for(i18n.cur, f"/{d['slug']}/"),
                           "operatingSystem": "iOS 18.0 or later", "applicationCategory": "UtilitiesApplication"}},
                crumbs([("Sayloud", "/"), (_("Guides"), "/guides/"), (g["h1"], path)])]}
     write(f"guides/{g['slug']}/index.html",
           head(f"{g['title']} | Sayloud", g["desc"], path, og_image=f"/img/og-{d['icon']}.jpg",
-               og_alt=_("{art} Next to it: {name}.", art=d['art_alt'], name=d['name']), ld=(howto, article), a=a)
+               og_alt=_("{art} Next to it: {name}.", art=d['art_alt'], name=d['name']), ld=(howto, article), a=a,
+               langs=g.get("langs", CODES))
           + header("guides") + body + footer())
 
 # ------------------------------------------------------------------ sitemap + llms.txt
 def write_sitemap():
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for path in PAGES_BUILT:
-        alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{c}" href="{url_for(c, path)}"/>' for c in CODES)
+    for path, langs in PAGES_BUILT:
+        alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{c}" href="{url_for(c, path)}"/>' for c in langs)
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url_for("en", path)}"/>'
-        for c in CODES:
+        for c in langs:
             out.append(f"  <url>\n    <loc>{url_for(c, path)}</loc>\n    <lastmod>{LASTMOD}</lastmod>{alts}\n  </url>")
     out.append("</urlset>\n")
     (ROOT / "sitemap.xml").write_text("\n".join(out))
@@ -1263,10 +1270,12 @@ Organizations buy seats of the three apps through Apple Business Manager or Appl
 def write_llms():
     i18n.set_lang("en")
     define_copy()
-    gs = "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}/): {g['desc']}\n" for g in guide_copy())
+    gs = "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}/): {g['desc']}"
+                 + (f" (only in {', '.join(INFO[c]['autonym'] for c in g['langs'])})" if "langs" in g else "") + "\n"
+                 for g in guide_copy())
     langs = ", ".join(f"{INFO[c]['autonym']} ({SITE}{folder(c)}/)" for c in CODES if c != "en")
     text = (LLMS_HEAD + f"\n## Guides\n- [All guides]({SITE}/guides/)\n" + gs +
-            f"\n## Languages\nEvery page is also available in 46 other languages, under a language folder with the same paths "
+            f"\n## Languages\nEvery page, except the guides marked with their languages, is also available in 46 other languages, under a language folder with the same paths "
             f"(for example {SITE}/de/speech-to-text/). Home pages: {langs}.\n")
     (ROOT / "llms.txt").write_text(text)
 
