@@ -154,11 +154,12 @@ def head(title, desc, path, og_title=None, og_image="/img/og-sayloud.jpg", og_al
     else:
         pre = f'<link rel="preload" href="{preload}" as="image" fetchpriority="high">\n' if preload else ""
     itunes = f'<meta name="apple-itunes-app" content="app-id={app_id}">\n' if app_id else ""
-    # every page uses the Visto Apps studio icon (owner, 2026-12-23); /favicon.ico is the same image for browsers that ask for it
-    icons = ('<link rel="icon" href="/favicon.ico" sizes="48x48">\n'
-             '<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">\n'
-             '<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">\n'
-             '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">\n')
+    # every page uses the Visto Apps studio icon (owner, 2026-12-23); /favicon.ico is the same image for browsers that ask for it.
+    # ?v=2 makes browsers drop the old cached square icon; bump it whenever the icon files change
+    icons = ('<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">\n'
+             '<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">\n'
+             '<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">\n'
+             '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">\n')
     site_name, web_title = (APPS[a]["name"], APPS[a]["home"]) if a else ("Sayloud", "Sayloud")
     if index:
         alts = "".join(f'<link rel="alternate" hreflang="{c}" href="{url_for(c, path)}">\n' for c in CODES)
