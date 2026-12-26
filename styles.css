@@ -278,12 +278,12 @@ header.site .container { display: flex; align-items: center; gap: .75rem; min-he
 /* ---------- FAQ ---------- */
 .faq-wrap .faq-list { max-width: 50rem; }
 .faq-list { display: grid; gap: .6rem; margin-top: 1.75rem; }
-.faq-item { border-radius: 1.1rem; overflow: hidden; }
-.faq-item summary { position: relative; list-style: none; cursor: pointer; padding-block: 1.1rem; padding-inline: 1.3rem 3.2rem; font-weight: 600; font-size: 1.02rem; }
+.faq-item { border-radius: 1.1rem; overflow: hidden; padding: .4rem 1.3rem 0; }
+.faq-item summary { position: relative; list-style: none; cursor: pointer; padding-block: .7rem 1.1rem; padding-inline: 0 1.9rem; font-weight: 600; font-size: 1.02rem; }
 .faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary::after { content: "+"; position: absolute; inset-inline-end: 1.3rem; top: 50%; transform: translateY(-50%); font-size: 1.5rem; font-weight: 300; color: var(--text-3); transition: transform .2s; }
+.faq-item summary::after { content: "+"; position: absolute; inset-inline-end: 0; top: calc(50% - .2rem); transform: translateY(-50%); font-size: 1.5rem; font-weight: 300; color: var(--text-3); transition: transform .2s; }
 .faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
-.faq-item p { padding: 0 1.3rem 1.2rem; color: var(--text-2); }
+.faq-item p { padding: 0 0 1.2rem; color: var(--text-2); }
 .faq-item p + p { margin-top: -.5rem; }
 
 /* ---------- help block on an app page ---------- */
@@ -308,7 +308,7 @@ header.site .container { display: flex; align-items: center; gap: .75rem; min-he
 .legal-page .last-updated { color: var(--text-3); font-size: .92rem; margin-bottom: 1.75rem; }
 .legal-page .lede { font-size: 1.2rem; color: var(--text-2); margin-bottom: 1.75rem; }
 .legal-page h2 { font-size: clamp(1.5rem, 2.8vw, 1.95rem); line-height: 1.15; margin: 2.75rem 0 .9rem; }
-.legal-page h3 { font-size: 1.12rem; margin: 1.6rem 0 .6rem; }
+.legal-page h3 { font-size: 1.33rem; margin: 1.6rem 0 .6rem; }
 .legal-page p, .legal-page ul, .legal-page ol { color: var(--text-2); line-height: 1.65; margin: 0 0 1rem; }
 .legal-page ul, .legal-page ol { padding-inline-start: 1.4rem; }
 .legal-page li { margin-bottom: .5rem; }
@@ -326,7 +326,7 @@ header.site .container { display: flex; align-items: center; gap: .75rem; min-he
 .app-scope { display: grid; gap: .6rem; margin: 0 0 1rem; padding: 0; list-style: none; }
 .app-scope li { display: flex; align-items: center; gap: .75rem; margin: 0; }
 .app-scope img { width: 2rem; border-radius: 22.5%; flex: none; }
-.table-wrap { overflow-x: auto; margin: 1rem 0 1.25rem; border-radius: 1.1rem; border: 1px solid var(--line); background: var(--card); }
+.table-wrap { overflow-x: auto; margin: 1rem 0 1.25rem; padding: .35rem .5rem; border-radius: 1.1rem; border: 1px solid var(--line); background: var(--card); }
 .legal-table { width: 100%; border-collapse: collapse; font-size: .88rem; line-height: 1.5; }
 .legal-table th, .legal-table td { text-align: start; vertical-align: top; padding: .75rem .9rem; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .legal-table thead th { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); font-weight: 650; white-space: nowrap; }
@@ -374,6 +374,7 @@ footer.site { margin-top: 1rem; border-top: 1px solid var(--line); background: v
 .footer-section a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 .footer-section .btn-store { margin-top: 1.1rem; font-size: .9rem; padding: .55rem 1rem .55rem .85rem; color: var(--btn-text); }
 .footer-section .btn-store:hover { text-decoration: none; color: var(--btn-text); }
+.footer-section .btn-store.is-soon, .legal-page .btn-store.is-soon, .legal-page .btn-store.is-soon:hover { color: var(--text); }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.25rem; padding: 1.1rem 0 1.75rem; border-top: 1px solid var(--line); font-size: .8rem; color: var(--text-3); }
 .footer-bottom a { color: var(--text-2); }
 
@@ -481,7 +482,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .legal-page .guide-list a { text-decoration: none; color: var(--text); }
 .legal-page .crumbs { margin-bottom: 1rem; font-size: .92rem; }
 .legal-page .page-kicker a { text-decoration: none; color: var(--ink); }
-.legal-page .list-card .h3 { font-size: 1.12rem; margin: 0 0 .75rem; }
+.legal-page .list-card .h3 { font-size: 1.33rem; margin: 0 0 .75rem; }
 .guide-steps { display: grid; gap: .9rem; margin: 1rem 0 0; padding: 0; list-style: none; counter-reset: step; }
 .legal-page .guide-steps { padding-inline-start: 0; }
 .guide-steps li { position: relative; counter-increment: step; margin: 0; padding-inline-start: 3.1rem; scroll-margin-top: 5.5rem; }
@@ -517,6 +518,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 :lang(ar) h1, :lang(ar) h2, :lang(ur) h1, :lang(ur) h2, :lang(th) h1, :lang(th) h2, :lang(hi) h1, :lang(hi) h2, :lang(mr) h1, :lang(mr) h2,
 :lang(bn) h1, :lang(bn) h2, :lang(gu) h1, :lang(gu) h2, :lang(pa) h1, :lang(pa) h2, :lang(or) h1, :lang(or) h2, :lang(ta) h1, :lang(ta) h2,
 :lang(te) h1, :lang(te) h2, :lang(kn) h1, :lang(kn) h2, :lang(ml) h1, :lang(ml) h2 { line-height: 1.35 !important; }
+:lang(ar) :is(.btn-store, .btn-ghost, .btn-header), :lang(ur) :is(.btn-store, .btn-ghost, .btn-header), :lang(th) :is(.btn-store, .btn-ghost, .btn-header), :lang(hi) :is(.btn-store, .btn-ghost, .btn-header), :lang(mr) :is(.btn-store, .btn-ghost, .btn-header), :lang(bn) :is(.btn-store, .btn-ghost, .btn-header), :lang(gu) :is(.btn-store, .btn-ghost, .btn-header), :lang(pa) :is(.btn-store, .btn-ghost, .btn-header), :lang(or) :is(.btn-store, .btn-ghost, .btn-header), :lang(ta) :is(.btn-store, .btn-ghost, .btn-header), :lang(te) :is(.btn-store, .btn-ghost, .btn-header), :lang(kn) :is(.btn-store, .btn-ghost, .btn-header), :lang(ml) :is(.btn-store, .btn-ghost, .btn-header) { line-height: 1.4; }
 :lang(ur) body { line-height: 1.9; }
 :lang(ur) h1, :lang(ur) h2 { line-height: 1.6 !important; }
 :lang(ja) h1, :lang(ja) h2, :lang(ko) h1, :lang(ko) h2, :lang(zh) h1, :lang(zh) h2 { line-height: 1.25 !important; }

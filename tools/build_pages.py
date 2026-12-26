@@ -17,7 +17,7 @@ from i18n_core import _, LANGS, CODES, INFO, folder
 import content as legal
 
 SITE = "https://sayloudapp.com"
-V = "20261223a"
+V = "20261226a"
 EMAIL = "iosallapps@icloud.com"
 LASTMOD = "2026-12-06"
 NAMES = json.loads((ROOT / "tools" / "i18n" / "names.json").read_text())
