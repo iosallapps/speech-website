@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sayloudapp.com/sitemap.xml
+
+#DaumWebMasterTool:278afbac0e93283c7496ed2d885f3dfdb612317ccf89d2d20532e6a279d50fd9:dh67FadfobRs5bb1vxGG+A==
