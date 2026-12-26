@@ -183,6 +183,7 @@ def head(title, desc, path, og_title=None, og_image="/img/og-sayloud.jpg", og_al
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="author" content="Visto Apps">
+<meta name="naver-site-verification" content="416b544142a3aa47404ec56b5e6ef8c2ce93133c">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">
 {alts}<meta name="color-scheme" content="light dark">

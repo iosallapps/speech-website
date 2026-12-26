@@ -24,7 +24,7 @@ def page_files():
     out = []
     for p in ROOT.rglob("*.html"):
         rel = p.relative_to(ROOT)
-        if rel.parts[0] in SKIP_DIRS or rel.name.startswith("google"):
+        if rel.parts[0] in SKIP_DIRS or rel.name.startswith(("google", "naver")):
             continue
         out.append(rel)
     return sorted(out)
