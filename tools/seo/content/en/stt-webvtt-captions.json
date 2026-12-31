@@ -56,7 +56,7 @@
     "Long sentences are split into captions of at most two lines, at word boundaries.",
     "A caption never runs into the next one, so players never show two at once.",
     "Chinese and Japanese text is measured by the width it takes on screen, not by the number of characters.",
-    "With speakers identified, captions where a new person starts begin with their name."
+    "With speakers identified, the captions carry each speaker's name."
    ]
   }
  ],

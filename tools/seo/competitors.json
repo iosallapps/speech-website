@@ -1,5 +1,5 @@
 {
- "_about": "Public facts about other apps, used by the alternatives, vs and roundup pages. Checked on checked_on from the US App Store lookup (lookup_url: price to download, average rating and rating count) and from the developer's own App Store listing text (listing_url, the description). facts holds only what that listing states, each with a short quote as evidence; anything not found there is left out of the site. Names are the short brand names: the full store titles of some apps contain words the site does not use. Prices of in-app subscriptions are not recorded: the lookup does not return them.",
+ "_about": "Public facts about other apps, used by the alternatives, vs and roundup pages. Checked on checked_on from the US App Store lookup, https://itunes.apple.com/lookup?id=<store_id>&country=us (price to download, average rating and rating count), and from the developer's own App Store listing text, https://apps.apple.com/us/app/id<store_id> (the description). facts holds only what that listing states, each with a short quote as evidence; anything not found there is left out of the site. Names are the short brand names: the full store titles of some apps contain words the site does not use. Prices of in-app subscriptions are not recorded: the lookup does not return them.",
  "checked_on": "2026-12-31",
  "apps": {
   "otter": {

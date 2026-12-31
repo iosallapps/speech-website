@@ -184,7 +184,7 @@ def build_page(bp, p):
     if p["kind"] == "hub" and child_ids(pid) and not any(b["type"] == "children" for b in c["blocks"]):
         blocks += children_html(bp, pid)
     faq = f'<section class="guide-section"><h2>{U("faq_h")}</h2>{bp.faq_html(c["faq"])}</section>' if c.get("faq") else ""
-    sources = sources_html(p) if p["competitors"] else ""
+    sources = sources_html(p) if p["competitors"] else (f'<p class="cta-note">{U("disclaimer")}</p>' if p["id"].endswith("alternatives") else "")
     related = [f"<li>{page_link(r)}</li>" for r in p["related"] if here(r)] + guide_items(bp, p["guides"])
     rel = f'<section class="guide-section"><h2>{U("related_h")}</h2><ul class="plain-links">{"".join(related)}</ul></section>' if related else ""
     if d:
@@ -193,7 +193,7 @@ def build_page(bp, p):
       <img class="app-icon cta-icon" src="/img/{d['icon']}-160.webp" alt="" width="72" height="72" loading="lazy">
       <h2 id="closing-title">{d['hero']}</h2>
       <p class="cta-note">{U("free_to_try")}</p>
-      <div class="cta-row">{bp.store_btn(a, ct=f"web-{pid}-{code}")}<a class="btn-ghost" href="/{d['slug']}/">{U("about", short=d['short'])}</a></div>
+      <div class="cta-row">{bp.store_btn(a, ct=f"web-{p.get('ct', pid)}-{code}")}<a class="btn-ghost" href="/{d['slug']}/">{U("about", short=d['short'])}</a></div>
     </div>
   </section>'''
     else:
@@ -234,7 +234,7 @@ def build_page(bp, p):
                                 "url": listing_url(x)} for x in p["competitors"]]
         graph.append(art)
         if p["kind"] == "roundup":
-            names = [(d["name"], bp.url_for(code, f"/{d['slug']}/"))] + [(COMP["apps"][x]["name"], listing_url(x)) for x in p["competitors"]]
+            names = [(COMP["apps"][x]["name"], listing_url(x)) for x in p["competitors"]] + [(d["name"], bp.url_for(code, f"/{d['slug']}/"))]
             graph.append({"@type": "ItemList", "name": c["h1"], "itemListElement": [
                 {"@type": "ListItem", "position": i + 1, "name": n, "url": l} for i, (n, l) in enumerate(names)]})
     graph.append(bp.crumbs([("Sayloud", "/")] + crumbs_items + [(c["h1"], path)]))

@@ -22,7 +22,7 @@
     [
      "Languages",
      "The ones your device recognises on the device; the list depends on the device and iOS version",
-     "100 languages, the same on every device"
+     "100 languages; Cantonese needs a device that runs the large model"
     ],
     [
      "Download",

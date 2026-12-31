@@ -64,6 +64,8 @@ def main():
         low = MIN_HUB if p["kind"] == "hub" else MIN
         if not low <= n <= MAX: fails.append(f"en/{p['id']}: {n} words, want {low} to {MAX}")
         sh[p["id"]] = shingles(body_words(c))
+        live = [r for r in p["related"] if r in R.ACTIVE] + p["guides"]
+        if len(live) < 3: fails.append(f"en/{p['id']}: {len(live)} live related pages, want 3 or more")
     ids = list(sh)
     for i, a in enumerate(ids):
         for b in ids[i + 1:]:

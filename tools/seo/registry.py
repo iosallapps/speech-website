@@ -57,11 +57,11 @@ page("stt-podcast-transcription", "stt", S + "podcast-transcription/", related=[
 page("stt-dictation", "stt", S + "dictation/", related=["stt-voice-memo-to-text", "stt-offline-transcription", "stt-for-journalists", "stt-languages"], guides=["dictation-apple-watch"])
 page("stt-for-students", "stt", S + "for-students/", related=["stt-lecture-transcription", "stt-voice-memo-to-text", "stt-offline-transcription", "tts-dyslexia-text-to-speech"])
 page("stt-for-journalists", "stt", S + "for-journalists/", related=["stt-interview-transcription", "stt-speaker-identification", "stt-offline-transcription", "stt-transcript-with-timestamps"])
-page("stt-offline-transcription", "stt", S + "offline-transcription/", related=["stt-languages", "stt-for-journalists", "stt-meeting-transcription", "stt-alt-aiko"])
+page("stt-offline-transcription", "stt", S + "offline-transcription/", related=["stt-languages", "stt-meeting-transcription", "stt-alt-loronote", "stt-alt-whisper-notes", "stt-for-journalists"])
 page("stt-speaker-identification", "stt", S + "speaker-identification/", related=["stt-interview-transcription", "stt-meeting-transcription", "stt-podcast-transcription", "stt-transcript-with-timestamps"])
 
 # ---------------------------------------------------------------- Speech to Text: languages
-page("stt-languages", "stt", S + "languages/", kind="hub", related=["stt-offline-transcription", "stt-audio-to-text", "stt-dictation"])
+page("stt-languages", "stt", S + "languages/", kind="hub", related=["stt-offline-transcription", "stt-audio-to-text", "stt-srt-subtitle-generator", "stt-dictation"])
 # (id suffix, BCP-47 shown on the page, Whisper code) for every language page; the hub lists all 100 Whisper languages
 LANGUAGE_PAGES = [
     ("english", "en"), ("spanish", "es"), ("french", "fr"), ("german", "de"), ("italian", "it"), ("portuguese", "pt"),
@@ -91,20 +91,20 @@ for slug, comp, rel in [
 # ---------------------------------------------------------------- Text to Speech
 page("tts-pdf-to-speech", "tts", T + "pdf-to-speech/", related=["tts-pdf-to-audio-file", "tts-scan-text-to-speech", "tts-epub-read-aloud", "tts-dyslexia-text-to-speech"], guides=["read-pdf-aloud-iphone"])
 page("tts-pdf-to-audio-file", "tts", T + "pdf-to-audio-file/", related=["tts-pdf-to-speech", "tts-voiceover-with-subtitles", "tts-offline-text-to-speech", "tts-epub-read-aloud"])
-page("tts-epub-read-aloud", "tts", T + "epub-read-aloud/", related=["tts-pdf-to-speech", "tts-web-article-to-audio", "tts-offline-text-to-speech", "tts-voices"])
+page("tts-epub-read-aloud", "tts", T + "epub-read-aloud/", related=["tts-pdf-to-speech", "tts-voices", "tts-scan-text-to-speech", "tts-web-article-to-audio"])
 page("tts-web-article-to-audio", "tts", T + "web-article-to-audio/", related=["tts-epub-read-aloud", "tts-pdf-to-speech", "tts-offline-text-to-speech", "tts-dyslexia-text-to-speech"])
 page("tts-scan-text-to-speech", "tts", T + "scan-text-to-speech/", related=["tts-pdf-to-speech", "tts-dyslexia-text-to-speech", "tts-epub-read-aloud", "tts-voices"])
 page("tts-voiceover-with-subtitles", "tts", T + "voiceover-with-subtitles/", related=["tts-pdf-to-audio-file", "stt-srt-subtitle-generator", "cue-for-youtube", "tts-voices"])
 page("tts-dyslexia-text-to-speech", "tts", T + "dyslexia-text-to-speech/", related=["tts-scan-text-to-speech", "tts-pdf-to-speech", "tts-web-article-to-audio", "stt-for-students"])
 page("tts-offline-text-to-speech", "tts", T + "offline-text-to-speech/", related=["tts-voices", "tts-pdf-to-speech", "tts-epub-read-aloud", "stt-offline-transcription"])
-page("tts-voices", "tts", T + "voices/", kind="hub", related=["tts-offline-text-to-speech", "tts-pdf-to-speech", "tts-voiceover-with-subtitles"])
+page("tts-voices", "tts", T + "voices/", kind="hub", related=["tts-pdf-to-speech", "tts-voiceover-with-subtitles", "tts-epub-read-aloud", "tts-offline-text-to-speech"])
 for slug, code in [("american-english", "en-US"), ("british-english", "en-GB"), ("spanish", "es-ES"), ("french", "fr-FR"),
                    ("brazilian-portuguese", "pt-BR")]:
     page(f"tts-voice-{slug}", "tts", T + f"voices/{slug}/", parent="tts-voices", lang_code=code,
          related=["tts-voices", "tts-offline-text-to-speech", "tts-pdf-to-speech", "tts-voiceover-with-subtitles"])
-page("tts-alternatives", "tts", T + "alternatives/", kind="hub", related=["blog-best-text-to-speech-apps-iphone", "tts-offline-text-to-speech", "tts-voices"])
+page("tts-alternatives", "tts", T + "alternatives/", kind="hub", related=["blog-best-text-to-speech-apps-iphone", "tts-voices", "tts-pdf-to-speech", "tts-offline-text-to-speech"])
 for slug, rel in [
-    ("speechify", ["tts-alt-naturalreader", "tts-pdf-to-speech", "tts-offline-text-to-speech"]),
+    ("speechify", ["tts-pdf-to-speech", "tts-voices", "tts-scan-text-to-speech", "tts-alt-naturalreader"]),
     ("naturalreader", ["tts-alt-speechify", "tts-pdf-to-audio-file", "tts-scan-text-to-speech"]),
     ("elevenreader", ["tts-alt-speechify", "tts-voices", "tts-epub-read-aloud"]),
     ("voice-dream", ["tts-alt-naturalreader", "tts-dyslexia-text-to-speech", "tts-epub-read-aloud"]),
@@ -119,24 +119,24 @@ page("cue-for-presentations", "prompter", C + "for-presentations/", related=["cu
 page("cue-for-speeches", "prompter", C + "for-speeches/", related=["cue-for-presentations", "cue-mirror-teleprompter-glass", "cue-ipad-teleprompter", "cue-voice-follow"])
 page("cue-for-video-interviews", "prompter", C + "for-video-interviews/", related=["cue-for-youtube", "cue-script-tips", "cue-voice-follow", "cue-for-presentations"])
 page("cue-script-tips", "prompter", C + "teleprompter-script-tips/", related=["cue-for-youtube", "cue-voice-follow", "cue-for-speeches", "stt-dictation"])
-page("cue-voice-follow", "prompter", C + "voice-follow/", related=["cue-for-youtube", "cue-alt-promptsmart", "cue-script-tips", "cue-for-speeches"])
+page("cue-voice-follow", "prompter", C + "voice-follow/", related=["cue-for-youtube", "cue-alt-promptsmart", "blog-best-teleprompter-apps-iphone", "cue-script-tips"])
 page("cue-mirror-teleprompter-glass", "prompter", C + "mirror-teleprompter-glass/", related=["cue-ipad-teleprompter", "cue-for-speeches", "cue-voice-follow", "cue-for-youtube"])
 page("cue-ipad-teleprompter", "prompter", C + "ipad-teleprompter/", related=["cue-mirror-teleprompter-glass", "cue-for-presentations", "cue-for-speeches", "cue-voice-follow"])
 page("cue-alternatives", "prompter", C + "alternatives/", kind="hub", related=["blog-best-teleprompter-apps-iphone", "cue-voice-follow", "cue-for-youtube"])
 for slug, rel in [("bigvu", ["cue-alt-promptsmart", "cue-for-tiktok-reels", "cue-for-youtube"]),
-                  ("promptsmart", ["cue-alt-bigvu", "cue-voice-follow", "cue-mirror-teleprompter-glass"])]:
+                  ("promptsmart", ["cue-voice-follow", "cue-for-youtube", "cue-alt-bigvu", "cue-mirror-teleprompter-glass"])]:
     page(f"cue-alt-{slug}", "prompter", C + f"alternatives/{slug}/", kind="vs", parent="cue-alternatives", competitors=[slug],
          related=rel + ["blog-best-teleprompter-apps-iphone"])
 
 # ---------------------------------------------------------------- roundups
 page("blog", None, "/blog/", kind="hub", related=["stt-alternatives", "tts-alternatives", "cue-alternatives"])
-page("blog-best-speech-to-text-apps-iphone", "stt", "/blog/best-speech-to-text-apps-iphone/", kind="roundup", parent="blog",
+page("blog-best-speech-to-text-apps-iphone", "stt", "/blog/best-speech-to-text-apps-iphone/", kind="roundup", parent="blog", ct="best-stt",
      competitors=["otter", "notta", "just-press-record", "loronote", "aiko", "whisper-notes"],
      related=["stt-alternatives", "stt-offline-transcription", "stt-speaker-identification", "blog-best-text-to-speech-apps-iphone"])
-page("blog-best-text-to-speech-apps-iphone", "tts", "/blog/best-text-to-speech-apps-iphone/", kind="roundup", parent="blog",
+page("blog-best-text-to-speech-apps-iphone", "tts", "/blog/best-text-to-speech-apps-iphone/", kind="roundup", parent="blog", ct="best-tts",
      competitors=["speechify", "naturalreader", "elevenreader", "voice-dream"],
      related=["tts-alternatives", "tts-offline-text-to-speech", "tts-pdf-to-speech", "blog-best-teleprompter-apps-iphone"])
-page("blog-best-teleprompter-apps-iphone", "prompter", "/blog/best-teleprompter-apps-iphone/", kind="roundup", parent="blog",
+page("blog-best-teleprompter-apps-iphone", "prompter", "/blog/best-teleprompter-apps-iphone/", kind="roundup", parent="blog", ct="best-cue",
      competitors=["bigvu", "promptsmart"],
      related=["cue-alternatives", "cue-voice-follow", "cue-for-youtube", "blog-best-speech-to-text-apps-iphone"])
 
@@ -146,6 +146,9 @@ PATHS = {p["path"] for p in PAGES}
 assert len(BY_ID) == len(PLANNED), "duplicate page id"
 assert len({p["path"] for p in PLANNED}) == len(PLANNED), "duplicate path"
 assert WAVE1 <= set(BY_ID), f"unknown wave 1 ids: {WAVE1 - set(BY_ID)}"
+CT_MAX = 40   # App Store campaign tokens (ct=) longer than this are not counted; "web-<ct>-pt-BR" must fit
+for _p in PLANNED:
+    assert len(f"web-{_p.get('ct', _p['id'])}-pt-BR") <= CT_MAX, f"{_p['id']}: campaign token too long, set ct="
 for _p in PLANNED:
     for _r in _p["related"] + ([_p["parent"]] if _p["parent"] else []):
         assert _r in BY_ID, f"{_p['id']}: unknown page {_r}"

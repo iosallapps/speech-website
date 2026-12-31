@@ -39,7 +39,7 @@
     ],
     [
      "PDF",
-     "No times",
+     "Title, date and length, no times per line",
      "Sharing a clean document"
     ]
    ]
@@ -63,7 +63,7 @@
    "h": "Tips",
    "items": [
     "If you trim a video after transcribing it, the times shift. Transcribe the final cut.",
-    "Identify speakers before you export, so each speaker change shows their name.",
+    "Identify speakers before you export, so the captions carry their names.",
     "Use find and replace to fix a recurring misheard word everywhere at once.",
     "Keep the audio with the transcript if you will need to check quotes later."
    ]

@@ -32,7 +32,7 @@
    "h": "How Sayloud times the captions",
    "p": [
     "Each caption keeps the time it was spoken in the recording, written with hours, minutes, seconds and milliseconds, the way the SRT format expects. A long sentence is split at word boundaries into captions of at most two subtitle lines, and each caption ends before the next one starts, so players never stack two of them on screen.",
-    "When you have identified the speakers in a transcript, each caption where a new person starts talking begins with their name. That helps for interviews and podcasts, and you can remove the names in a text editor if you do not want them."
+    "When you have identified the speakers in a transcript, the captions carry their names, so each stretch of speech starts with who said it. That helps for interviews and podcasts, and you can remove the names in a text editor if you do not want them."
    ]
   },
   {

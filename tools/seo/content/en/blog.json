@@ -23,5 +23,14 @@
    "type": "children"
   }
  ],
- "faq": []
+ "faq": [
+  [
+   "Do you include your own apps?",
+   "Yes. Each roundup includes the Sayloud app for that job, described from the app itself, next to the apps we compete with."
+  ],
+  [
+   "How often are the roundups updated?",
+   "Each page shows the date its facts were checked. We update them when apps change in ways that matter for the comparison."
+  ]
+ ]
 }
