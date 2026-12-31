@@ -276,6 +276,23 @@ def app_section(bp, a):
 '''
 
 
+def guide_section(bp, slug, app):
+    """Links from a how-to guide to its topic and comparison pages, in the languages that have them (empty elsewhere)."""
+    if ui() is None:
+        return ""
+    ids = [p["id"] for p in R.PAGES if slug in p["guides"]] + R.GUIDE_TOPICS.get(slug, []) + R.COMPARE.get(app, [])
+    ids = [x for i, x in enumerate(ids) if x not in ids[:i] and here(x)]
+    if not ids:
+        return ""
+    lis = "".join(f"<li>{page_link(x)}</li>" for x in ids)
+    return f'<section class="guide-section"><h2>{U("related_h")}</h2><ul class="plain-links">{lis}</ul></section>'
+
+
+def blog_link():
+    """The footer's Blog link, in the languages that have the blog."""
+    return f'<li><a href="{R.BY_ID["blog"]["path"]}">{U("blog")}</a></li>' if ui() is not None and here("blog") else ""
+
+
 def llms_section(bp):
     """English topic pages for llms.txt, grouped by app."""
     i18n.set_lang("en")

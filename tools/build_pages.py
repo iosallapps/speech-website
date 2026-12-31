@@ -293,6 +293,7 @@ def footer(a=None):
           <li><a href="/">{_("All Sayloud apps")}</a></li>
           {others}
           <li><a href="/guides/">{_("Guides")}</a></li>
+          {seo_pages.blog_link()}
           <li><a href="/business/">{_("For Business")}</a></li>
           <li><a href="/education/">{_("For Education")}</a></li>
         </ul>
@@ -317,6 +318,7 @@ def footer(a=None):
         <h3 class="footer-h">Sayloud</h3>
         <ul>
           <li><a href="/guides/">{_("Guides")}</a></li>
+          {seo_pages.blog_link()}
           <li><a href="/business/">{_("For Business")}</a></li>
           <li><a href="/education/">{_("For Education")}</a></li>
           <li><a href="/support.html">{_("Support")}</a></li>
@@ -430,7 +432,7 @@ def define_copy():
         lede=_("Paste text, open a PDF or an EPUB, share a web link or photograph a printed page. Sayloud reads it aloud and highlights each word, with natural voices that run on your device."),
         features=[
           ("doc", _("Bring anything to read"), _("Paste text, open a PDF, EPUB, TXT or RTF file, import a web page by its link, or scan a printed page with the camera.")),
-          ("wave", _("Natural voices, offline"), _("28 natural English voices with American and British accents run on your iPhone, so reading works without a connection. Other languages read with your device's built-in voices.")),
+          ("wave", _("Natural voices, offline"), _("35 natural voices in American and British English, Spanish, French and Brazilian Portuguese run on your iPhone, so reading works without a connection. Other languages read with your device's built-in voices.")),
           ("speed", _("Your pace"), _("Set the speed from half speed up to 4x and follow the highlighted word, or look away and find your place again.")),
           ("moon", _("Sleep timer and pronunciations"), _("Drift off with a sleep timer. Teach Sayloud how to say a name or a term, and it reads it your way.")),
           ("lock", _("Lock Screen and widgets"), _("Keep listening with the screen locked, with Lock Screen controls and a Live Activity. Start again from a Home or Lock Screen widget, or with Siri and Shortcuts.")),
@@ -438,17 +440,17 @@ def define_copy():
           ("type", _("Easy on the eyes"), _("Choose a reading theme and a font, including OpenDyslexic.")),
           ("phone", _("iPhone and iPad", ctx="feature"), _("Works on both, with iOS 18 or later. No account and no sign up.")),
         ],
-        free=[_("Every built-in voice"), _("Two natural voices")],
-        full=[_("No ads"), _("All 28 natural voices, even offline"), _("Download audio with subtitles"), _("Unlimited scan pages")],
+        free=[_("Every built-in voice"), _("Four natural voices"), _("Two audio downloads with subtitles")],
+        full=[_("No ads"), _("All 35 natural voices, even offline"), _("Unlimited audio downloads and voiceovers"), _("Unlimited scan pages")],
         faq=[
           (_("Which files can it read?"), _("PDF, EPUB, TXT and RTF files, web pages by their link, photographed or scanned printed pages and any text you paste.")),
           (_("Do the voices need an internet connection?"), _("No. The natural voices and the built-in voices run on your iPhone or iPad, so reading works offline. Importing a web page needs a connection.")),
-          (_("Which languages can it read?"), _("The natural voices read English, with American and British accents. Text in other languages is read with the built-in voices installed on your device.")),
-          (_("How many voices are free?"), _("Two natural voices and every built-in voice are free. A Sayloud plan adds all 28 natural voices.")),
+          (_("Which languages can it read?"), _("The natural voices read English with American and British accents, Spanish, French and Brazilian Portuguese. Text in other languages is read with the built-in voices installed on your device.")),
+          (_("How many voices are free?"), _("Four natural voices are free, two in English, one in Spanish and one in Brazilian Portuguese, along with every built-in voice. A Sayloud plan includes all 35 natural voices.")),
           (_("Can I listen with the screen locked?"), _("Yes. Playback keeps going with the screen locked, with controls on the Lock Screen and in a Live Activity, including play, pause and 15 second skips.")),
           (_("How fast can it read?"), _("Anywhere from half speed up to 4x.")),
         ],
-        faq_free=(_("Is it free?"), _("Yes, with ads. A weekly, monthly or yearly subscription, or a one-time lifetime purchase, removes the ads and adds every natural voice, audio download with subtitles and unlimited scan pages."))),
+        faq_free=(_("Is it free?"), _("Yes, with ads. A weekly, monthly or yearly subscription, or a one-time lifetime purchase, removes the ads and adds every natural voice, unlimited audio downloads and voiceovers with subtitles, and unlimited scan pages."))),
      "stt": dict(
         title=_("{name} for iPhone. Transcribe audio and video", name=n["stt"]),
         desc=_("{name} turns live speech, audio files and videos into text on your iPhone or iPad, tells speakers apart and exports SRT and WebVTT. Your audio stays on the device.", name=n["stt"]),
@@ -457,7 +459,7 @@ def define_copy():
           ("mic", _("Dictate live"), _("Watch the words appear as you speak. Pause and resume when you like, and choose the language you speak or leave it on Automatic.")),
           ("film", _("Recordings and videos"), _("Pick an audio file or a video (MOV, MP4, M4V) and Sayloud writes it out with a progress bar, even for long files. It can detect the language of a file by itself.")),
           ("users", _("Know who said what"), _("Identify speakers on the device, let Sayloud count them or pick from two to six, and give each one a name. Included with a Sayloud plan.")),
-          ("export", _("Export text and audio"), _("Share plain text, export subtitles as SRT or WebVTT with the timing of every line, or export the recording as M4A or WAV.")),
+          ("export", _("Export text and audio"), _("Share plain text or a PDF, export subtitles as SRT or WebVTT with the timing of every line, or export the recording as M4A or WAV.")),
           ("edit", _("Edit, find and replace"), _("Fix a word in the editor, find and replace across the transcript, copy or share it, and search your transcripts.")),
           ("type", _("Your own dictionary"), _("Add names, jargon and acronyms so Sayloud expects them and spells them your way.")),
           ("list", _("Tidy up with Apple Intelligence"), _("Where Apple Intelligence is available, add a title, a summary or key points, or clean up punctuation and paragraphs, on the device.")),
@@ -474,7 +476,7 @@ def define_copy():
         faq=[
           (_("Does my audio leave my phone?"), _("No. Live and file transcription and speaker identification run on your device. A recording made on Apple Watch goes from the Watch to your iPhone over Apple's own connection between your devices, never to our servers.")),
           (_("Which files can I transcribe?"), _("Audio files and videos such as MOV, MP4 and M4V, picked in the app or shared into it from another app. Sayloud takes the sound from the video and writes it out.")),
-          (_("Which export formats are there?"), _("Plain text, SRT and WebVTT for the transcript, with the timing of every line in SRT and WebVTT. The recording itself exports as M4A or WAV.")),
+          (_("Which export formats are there?"), _("Plain text, PDF, SRT and WebVTT for the transcript, with the timing of every line in SRT and WebVTT. The recording itself exports as M4A or WAV.")),
           (_("Can it tell speakers apart?"), _("Yes, with a Sayloud plan. Speaker identification runs on the device: let it count the speakers or choose from two to six, then name them.")),
           (_("Does it need a connection?"), _("Live transcription runs on your device. The first time a file needs the on-device speech model, and the first time you identify speakers, the app downloads that model once; after that, everything runs on the device.")),
           (_("Is the audio kept?"), _("Yes, on your device, beside its transcript, so you can play it back and export it. Turn on the setting to delete the audio after transcription if you only want the text.")),
@@ -517,7 +519,7 @@ def define_copy():
     ]
     SUPPORT_APP = {
         "tts": [
-            (_("A voice does not read my language."), _("The natural voices read English. For other languages Sayloud uses the built-in voices on your device; you can add more in the iOS Settings app under Accessibility, Spoken Content, Voices.")),
+            (_("A voice does not read my language."), _("The natural voices read English, Spanish, French and Brazilian Portuguese. For other languages Sayloud uses the built-in voices on your device; you can add more in the iOS Settings app under Accessibility, Spoken Content, Voices.")),
             (_("A web page did not import."), _("Importing a page needs an internet connection, and some sites block apps or show only part of the article. Copy the text and paste it instead.")),
             (_("A name is read the wrong way."), _("Add a pronunciation in Settings so Sayloud says it the way you want.")),
         ],
@@ -535,10 +537,10 @@ def define_copy():
     # Per-app support facts. Each line comes from the app pages above or the legal sources, which were checked against the code.
     SUPPORT_DATA = {
         "tts": dict(
-            plan=_("The free version has ads, every built-in voice and two natural voices. A Sayloud plan removes the ads and adds all 28 natural voices, which work offline, audio download with subtitles and unlimited scan pages."),
+            plan=_("The free version has ads, every built-in voice, four natural voices and two audio downloads with subtitles. A Sayloud plan removes the ads and adds all 35 natural voices, which work offline, unlimited audio downloads and voiceovers with subtitles, and unlimited scan pages."),
             delete=_("Delete any document from the Library in the app. Deleting the app removes everything it stored on your device."),
             reqs=[_("An iPhone or iPad with iOS 18 or later."),
-                  _("The natural voices read English, with American and British accents. Other languages use the voices installed on your device; add more in the iOS Settings app under Accessibility, Spoken Content, Voices."),
+                  _("The natural voices read English with American and British accents, Spanish, French and Brazilian Portuguese. Other languages use the voices installed on your device; add more in the iOS Settings app under Accessibility, Spoken Content, Voices."),
                   _("Reading works offline. Importing a web page needs a connection."),
                   _("The camera, only if you want to scan printed pages.")]),
         "stt": dict(
@@ -1198,6 +1200,7 @@ def build_guide(g):
       <div class="cta-row">{store_btn(a, ct=f"web-{g['slug']}-{i18n.cur}" if g.get("ct") else None)}<a class="btn-ghost" href="/{d['slug']}/">{_("About {short}", short=d['short'])}</a></div>
     </div>
   </section>
+  {seo_pages.guide_section(BP, g['slug'], a)}
   <section class="guide-section"><h2>{_("More guides")}</h2><ul class="plain-links">{more}</ul></section>
 </main>
 '''
@@ -1236,10 +1239,10 @@ LLMS_HEAD = """# Sayloud
 > Three apps for iPhone and iPad by Visto Apps (https://vistoapps.com): Sayloud: Text to Speech, Sayloud: Speech to Text and Sayloud: Teleprompter. Each is a separate App Store app, free to download, with no account.
 
 ## Sayloud: Text to Speech
-Reads PDFs, EPUBs, TXT and RTF files, web pages by link, scanned printed pages and pasted text aloud, highlighting each word. 28 natural English voices (American and British accents) run on the device and work offline; other languages use the device's built-in voices. Speed from 0.5x to 4x, sleep timer, custom pronunciations, Lock Screen controls and a Live Activity, Home and Lock Screen widgets, Siri and Shortcuts, a library with folders, and reading themes including OpenDyslexic. Free with ads and two natural voices; a plan removes ads and adds all natural voices, audio download with subtitles and unlimited scan pages. Coming soon to the App Store.
+Reads PDFs, EPUBs, TXT and RTF files, web pages by link, scanned printed pages and pasted text aloud, highlighting each word. 35 natural voices (American and British English, Spanish from Spain, French and Brazilian Portuguese) run on the device and work offline; other languages use the device's built-in voices. Speed from 0.5x to 4x, sleep timer, custom pronunciations, Lock Screen controls and a Live Activity, Home and Lock Screen widgets, Siri and Shortcuts, a library with folders, and reading themes including OpenDyslexic. Free with ads, four natural voices (two English, one Spanish, one Brazilian Portuguese), two audio downloads with subtitles and the first 3 pages of each scan; a plan removes ads and adds all natural voices, unlimited audio downloads and voiceovers with subtitles and unlimited scan pages. Coming soon to the App Store.
 
 ## Sayloud: Speech to Text
-Live transcription and audio or video file transcription on the device (Apple speech recognition, plus an on-device speech model downloaded once for files), with automatic language detection for files. Speaker identification on the device (with a plan), a custom dictionary, find and replace, folders and a calendar, title, summary, key points and clean up with Apple Intelligence where available. Export as plain text, SRT or WebVTT, and the audio as M4A or WAV; recordings keep their audio on the device unless set to delete it after transcription. Apple Watch app, widgets, a Control Center control and a share extension. Free with ads, 10 minutes of transcription a month and files up to 10 minutes; a plan removes ads and limits, with files up to 3 hours and speaker identification. App Store: https://apps.apple.com/app/id6840684756
+Live transcription and audio or video file transcription on the device (Apple speech recognition, plus an on-device speech model downloaded once for files), with automatic language detection for files. Speaker identification on the device (with a plan), a custom dictionary, find and replace, folders and a calendar, title, summary, key points and clean up with Apple Intelligence where available. Export as plain text, text in paragraphs, PDF, SRT or WebVTT, and the audio as M4A or WAV; recordings keep their audio on the device unless set to delete it after transcription. Apple Watch app, widgets, a Control Center control and a share extension. Free with ads, 10 minutes of transcription a month and files up to 10 minutes; a plan removes ads and limits, with files up to 3 hours and speaker identification. App Store: https://apps.apple.com/app/id6840684756
 
 ## Sayloud: Teleprompter
 A teleprompter whose script follows your voice (on-device speech recognition) or scrolls at a set pace, with recording from the front camera saved to Photos, a countdown, mirroring for prompter glass, a reading line, text size, a scripts library and keyboard control. Free with ads and two sessions a month, voice follow and Full HD recording included; a plan removes ads and the session limit and records in 4K on supported devices. App Store: https://apps.apple.com/app/id6840685000

@@ -59,7 +59,7 @@ def guides():
                 (_("Keep listening"), _("Lock the screen and playback goes on, with controls on the Lock Screen. To fall asleep to it, set the sleep timer for 5, 15, 30 or 60 minutes, or for the end of the chapter.")),
             ],
             sections=[
-                (_("A PDF in another language"), [_("The natural voices read English, with American and British accents. Text in other languages is read with the built-in voices on your device. You can add more in the iOS Settings app under Accessibility, Spoken Content, Voices.")]),
+                (_("A PDF in another language"), [_("The natural voices read English with American and British accents, Spanish, French and Brazilian Portuguese. Text in other languages is read with the built-in voices on your device. You can add more in the iOS Settings app under Accessibility, Spoken Content, Voices.")]),
                 (_("When a PDF has no text"), [_("Some PDFs are only pictures of pages, and the app tells you the file may contain only images. Scan the printed pages with the camera instead, or paste the text. The free version reads the first 3 pages of each scan.")]),
                 (_("Which files work"), [_("PDF, EPUB, TXT and RTF files up to 50 MB. DRM-protected books cannot be read. You can also paste text, import a web page by its link or photograph a printed page.")]),
                 (_("Does it work offline?"), [_("Yes. The voices run on your device, so a PDF you have imported can be read without a connection.")]),

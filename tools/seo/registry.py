@@ -140,6 +140,23 @@ page("blog-best-teleprompter-apps-iphone", "prompter", "/blog/best-teleprompter-
      competitors=["bigvu", "promptsmart"],
      related=["cue-alternatives", "cue-voice-follow", "cue-for-youtube", "blog-best-speech-to-text-apps-iphone"])
 
+# Topic pages a how-to guide links to (guide slug -> page ids), on top of the pages that list the guide in `guides`;
+# then the app's comparison pages (COMPARE). Pages not built in a language are dropped there.
+GUIDE_TOPICS = {
+    "transcribe-voice-memo-iphone": ["stt-voice-memo-to-text", "stt-m4a-to-text", "stt-audio-to-text"],
+    "read-pdf-aloud-iphone": ["tts-pdf-to-speech", "tts-voices", "tts-epub-read-aloud", "tts-scan-text-to-speech"],
+    "iphone-teleprompter": ["cue-for-youtube", "cue-voice-follow"],
+    "srt-subtitles-from-video-iphone": ["stt-srt-subtitle-generator", "stt-webvtt-captions", "stt-video-to-text", "stt-transcript-with-timestamps"],
+    "audio-to-text-iphone": ["stt-audio-to-text", "stt-m4a-to-text", "stt-mp3-to-text", "stt-wav-to-text"],
+    "transcribe-meeting-iphone": ["stt-meeting-transcription", "stt-speaker-identification", "stt-offline-transcription"],
+    "record-lecture-to-text": ["stt-offline-transcription", "stt-transcript-with-timestamps", "stt-languages"],
+    "transcribe-interview-iphone": ["stt-interview-transcription", "stt-speaker-identification", "stt-transcript-with-timestamps"],
+    "dictation-apple-watch": ["stt-voice-memo-to-text", "stt-offline-transcription", "stt-languages"],
+}
+COMPARE = {"stt": ["stt-alternatives", "blog-best-speech-to-text-apps-iphone"],
+           "tts": ["tts-alternatives", "blog-best-text-to-speech-apps-iphone"],
+           "prompter": ["cue-alternatives", "blog-best-teleprompter-apps-iphone"]}
+
 BY_ID = {p["id"]: p for p in PLANNED}   # later-wave pages too: links to them are dropped until they are built
 ACTIVE = {p["id"] for p in PAGES}
 PATHS = {p["path"] for p in PAGES}

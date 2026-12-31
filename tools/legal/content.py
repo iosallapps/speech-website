@@ -10,7 +10,7 @@ MAIL = f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
 
 
 def updated():
-    return _("December 13, 2026", ctx="date")
+    return _("December 31, 2026", ctx="date")
 
 
 def toc(items):
@@ -66,6 +66,10 @@ def shared_rows():
         ("Firebase Crashlytics", "https://firebase.google.com/support/privacy", GOOGLE,
          _("Crash reports: stack trace, device model, OS and app version, a random installation ID."),
          _("Finding and fixing crashes."), _("Legitimate interest, art. 6(1)(f) GDPR"), _("90 days. Outside the EEA.")),
+        ("Firebase Remote Config", "https://firebase.google.com/support/privacy", GOOGLE,
+         _("A random Firebase installation ID, app version, OS version, language, country and time zone settings, and the IP address of the request."),
+         _("Loading app settings we can change without an update, such as the layout of the plan screen. No content you create is sent."),
+         _("Legitimate interest, art. 6(1)(f) GDPR"), _("Set by Google (see its policy). Outside the EEA.")),
         ("RevenueCat", "https://www.revenuecat.com/privacy", _("RevenueCat, Inc. (USA)"),
          _("A random customer ID, purchase receipts and subscription status from the store, app version and country."),
          _("Checking which purchases you own, including on restore."), contract(),
@@ -97,7 +101,7 @@ def app_privacy(key):
             glance_extra=_("Reading aloud runs on your device. The app does not send the text it reads to us or to any speech service."),
             local="<p>" + _("Documents you import (PDF, EPUB, RTF, text), web pages you import, scanned pages, pasted text, folders, custom "
                             "pronunciations and settings are stored only in the app's storage on your device. We have no server "
-                            "that receives them and we cannot see them. Reading aloud runs on the device: the natural English voices use the "
+                            "that receives them and we cannot see them. Reading aloud runs on the device: the natural voices, in English, Spanish, French and Brazilian Portuguese, use the "
                             "Kokoro-82M speech model, which ships inside the app, and other languages use Apple's built-in voices. Text "
                             "recognition when you scan a page runs on the device. The widget and the Live Activity show what you were listening "
                             "to, read from storage shared between the app and the widget on your device. You can delete any document in the "
@@ -288,10 +292,10 @@ def app_terms(key):
     if key == "tts":
         return dict(
             does=_("{name} reads PDFs, EPUBs, text and RTF files, web pages, scanned pages and pasted text aloud with the current word "
-                   "highlighted, using natural English voices and the built-in voices on the device. It also has a library with "
+                   "highlighted, using natural voices in English, Spanish, French and Brazilian Portuguese and the built-in voices on the device. It also has a library with "
                    "folders, custom pronunciations, a sleep timer and widgets."),
-            plan=_("{name} is free to download, with ads, the built-in voices, and two natural voices. "
-                   "Its plan removes ads and adds every natural voice, audio download with subtitles and unlimited scan pages, as an auto-renewing subscription "
+            plan=_("{name} is free to download, with ads, the built-in voices, four natural voices and two audio downloads with subtitles. "
+                   "Its plan removes ads and adds every natural voice, unlimited audio downloads with subtitles and unlimited scan pages, as an auto-renewing subscription "
                    "(weekly, monthly, and yearly in some offers) or as a one-time lifetime purchase (also sold at a discount in some "
                    "offers). The plan applies only to this app. The limits that apply to you are shown in the app."),
             accuracy=_("Text recognition from scans and pronunciations are made automatically and can contain mistakes."),
