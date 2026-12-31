@@ -1,0 +1,27 @@
+{
+ "title": "Sayloud blog: honest app roundups for iPhone",
+ "desc": "Roundups of speech to text, text to speech and teleprompter apps for iPhone, written by the makers of Sayloud with each app's facts and sources.",
+ "h1": "Blog",
+ "lede": "Roundups of the apps people compare most often for listening, transcribing and reading to camera on iPhone. We make Sayloud, so we say so, include the apps we compete with, and link the source for every fact about them.",
+ "card": "Honest roundups of iPhone apps, with sources.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "How these roundups are written",
+   "p": [
+    "Each roundup lists apps that are popular on the US App Store for the job, says what each one is built for according to its own listing, and is dated, because apps change. We do not invent ratings or reviews, and we do not rank our own apps above others by default: the right app depends on what you need."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Where the facts come from",
+   "p": [
+    "Every statement about another app comes from its own App Store listing or website on the date shown on the page, and each roundup links those sources. Prices are the US price to download; subscriptions inside the apps are not compared, because they change often and differ by country. If you find something out of date, write to us and we will correct it."
+   ]
+  },
+  {
+   "type": "children"
+  }
+ ],
+ "faq": []
+}

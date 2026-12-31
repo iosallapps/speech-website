@@ -1,0 +1,84 @@
+{
+ "title": "Teleprompter for YouTube videos on iPhone",
+ "desc": "Record YouTube videos with your script beside the lens. Sayloud Cue scrolls with your voice, records with the front camera in Full HD or 4K and saves takes to Photos.",
+ "h1": "Teleprompter for YouTube on iPhone",
+ "lede": "Talking head videos work when you look at the viewer and still say what you planned. Sayloud Cue puts your script right under the front camera and moves it as you speak, so you can record a YouTube video on your iPhone or iPad without memorising it.",
+ "card": "Script beside the lens, text that follows your voice, takes saved to Photos.",
+ "blocks": [
+  {
+   "type": "steps",
+   "h": "Record a YouTube video with Cue",
+   "items": [
+    [
+     "Add the script",
+     "Type or paste it into a new script. Keep paragraphs short; each one is a breath."
+    ],
+    [
+     "Set up the shot",
+     "Prop the iPhone at eye level. Hold it upright for Shorts, or turn it sideways for a regular landscape video."
+    ],
+    [
+     "Choose how the text moves",
+     "Turn on voice follow to have the script move when you talk and wait when you pause, or set a steady pace between 80 and 220 words per minute."
+    ],
+    [
+     "Record",
+     "Start recording. A countdown gives you a breath, then the take is filmed with the front camera while the text sits over the camera preview."
+    ],
+    [
+     "Keep the take",
+     "When you stop, the video is saved to your Photos library, ready for your editor."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Looking at the lens",
+   "p": [
+    "The hardest part of reading to camera is the eyes. Keep the text close to the front camera, make the text large enough to read without squinting, and keep lines short. The reading line marks where to look, so your eyes come back to the same place after every glance away. You can make the text band more or less see-through to keep an eye on your framing."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Quality settings",
+   "p": [
+    "Takes are recorded in Full HD. With a Sayloud plan, Cue records in 4K on iPhones and iPads whose front camera supports it. Footage is 30 frames per second, the usual rate for talking head videos. Before a long take, Cue checks that there is enough free storage and warns you if space runs low while you record."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Scripts that sound natural on camera",
+   "items": [
+    "Write as you talk. Read the script aloud once before filming and cut what trips you up.",
+    "Put the hook in the first two sentences and say it to the lens, not to the text.",
+    "Mark pauses with a paragraph break rather than punctuation alone.",
+    "Record in sections. Short takes are easier to deliver and to edit."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "After filming",
+   "p": [
+    "Edit the takes in your usual app. For captions, our Speech to Text app can transcribe the finished video and export an SRT file. Your scripts stay in Cue's library for the next video, and nothing you record is uploaded: voice follow listens on the device and the takes go only to your Photos."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Can I record vertical videos for Shorts?",
+   "Yes. Hold the iPhone upright and the take is vertical; turn it sideways for landscape."
+  ],
+  [
+   "Does voice follow need the internet?",
+   "No. It uses speech recognition on the device."
+  ],
+  [
+   "Does Cue record in 4K?",
+   "With a Sayloud plan, on devices whose front camera supports 4K. Everyone can record in Full HD."
+  ],
+  [
+   "Is Sayloud Cue free?",
+   "It is free to try, with an optional subscription."
+  ]
+ ]
+}

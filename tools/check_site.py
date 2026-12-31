@@ -10,6 +10,8 @@ import json, re, sys, html
 from pathlib import Path
 from collections import defaultdict
 import xml.etree.ElementTree as ET
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from seo.registry import PATHS as SEO_PATHS
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://sayloudapp.com"
@@ -150,9 +152,10 @@ def main():
     want_n = {}
     for code, rels in by_lang.items():
         for rel in rels:
-            if rel in clusters:  # only guides may exist in fewer languages (guides.py STT_WAVE1)
+            if rel in clusters:  # only guides (guides.py STT_WAVE1) and topic pages (seo/registry.py) may exist in fewer languages
                 t = twin(rel, code)
-                want_n[SITE + url_path(rel)] = (len(langs_of[t]) if t.startswith("/guides/") and t != "/guides/" else len(by_lang)) + 1
+                fewer = (t.startswith("/guides/") and t != "/guides/") or t in SEO_PATHS
+                want_n[SITE + url_path(rel)] = (len(langs_of[t]) if fewer else len(by_lang)) + 1
     for rel, alts in clusters.items():
         if len(alts) != want_n[SITE + url_path(rel)] or "x-default" not in alts:
             fail(rel, f"hreflang cluster has {len(alts)} entries, want {want_n[SITE + url_path(rel)]}")

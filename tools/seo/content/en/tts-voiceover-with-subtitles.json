@@ -1,0 +1,80 @@
+{
+ "title": "Make a voiceover with subtitles on iPhone: M4A and SRT",
+ "desc": "Write a script and Sayloud TTS turns it into a natural voiceover on your iPhone, exported as an M4A file with a matching SRT subtitle file for your videos.",
+ "h1": "Voiceover with subtitles on iPhone",
+ "lede": "Not everyone wants to record their own voice for every video. With <strong>Make a voiceover</strong>, Sayloud TTS reads your script with a natural voice and exports the narration as an M4A audio file, together with an SRT file timed to the voice, ready to drop into a video editor.",
+ "card": "Turn a script into a narration file plus timed subtitles.",
+ "blocks": [
+  {
+   "type": "steps",
+   "h": "Make a voiceover",
+   "items": [
+    [
+     "Open Make a voiceover",
+     "On the Listen tab, tap <strong>Make a voiceover</strong>."
+    ],
+    [
+     "Write or paste the script",
+     "Type the narration or paste it. Sayloud shows how long it will take to read at the speed you choose. The script is kept in your library."
+    ],
+    [
+     "Preview",
+     "Pick a voice and a speed and listen to the result before exporting."
+    ],
+    [
+     "Export",
+     "Export the audio as M4A and add the SRT subtitles. Save them to Files or send them to your editor."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Subtitles made for short videos",
+   "p": [
+    "The SRT that comes with an export is set the way captions on short videos usually are: at most two short lines, a cue of one to six seconds, a new cue at a breath between sentences. Lines break after punctuation where possible, so captions read naturally. Because the times come from the voice itself, the subtitles stay in sync with the narration."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Good uses",
+   "p": [
+    "Explainer videos and tutorials, product demos, slides turned into video, social clips where you prefer not to be heard, and drafts where you want to hear a script before recording it yourself. If you do record it yourself in the end, the same script can go to Sayloud Cue, our teleprompter app, so you can read it to camera."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Writing for a voice",
+   "items": [
+    "Write the way people speak: short sentences, one idea each.",
+    "Spell out what should be said differently from how it is written, or add a pronunciation for it.",
+    "Numbers, dates and prices are read as words by the natural voices.",
+    "Leave a blank line between paragraphs to give the voice a longer pause."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Plan",
+   "p": [
+    "Downloading audio and voiceovers are limited in the free version and part of a Sayloud plan. Previewing a voiceover in the app is always possible."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which format is the voiceover?",
+   "M4A audio, with an optional SRT subtitle file."
+  ],
+  [
+   "Can I use the voiceover in my videos?",
+   "Yes. That is what Make a voiceover is for: narration for your own videos."
+  ],
+  [
+   "Which languages can a voiceover use?",
+   "The natural voices speak English with American or British accents, Spanish, French and Brazilian Portuguese."
+  ],
+  [
+   "Is it free to try?",
+   "Yes. Sayloud TTS is free to try, with an optional subscription."
+  ]
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "title": "Offline transcription on iPhone: speech to text without internet",
+ "desc": "Transcribe offline on iPhone and iPad with Sayloud STT. Live dictation and file transcription run on the device, with no upload, once the speech model is downloaded.",
+ "h1": "Offline transcription on iPhone",
+ "lede": "Sayloud STT does its speech recognition on your iPhone or iPad. Once the model for your language is on the device, you can transcribe in airplane mode, in a lecture hall without Wi-Fi or on a plane, and no audio is ever sent to a server to be recognised.",
+ "card": "Speech recognition on the device: airplane mode works, nothing is uploaded.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "What runs on the device",
+   "p": [
+    "Live transcription uses Apple's on-device speech recognition. Files use the same recogniser, or an on-device Whisper model for languages your iPhone does not recognise and when <strong>Detect the language</strong> is on. Speaker identification and the Apple Intelligence tools run on the device too.",
+    "Sayloud does not fall back to a server. If a language is only available through Apple's online recognition, the app treats it as unavailable rather than sending your audio away."
+   ]
+  },
+  {
+   "type": "table",
+   "h": "What needs a connection, once",
+   "head": [
+    "Model",
+    "When it downloads",
+    "Size"
+   ],
+   "rows": [
+    [
+     "Apple speech model for a language",
+     "The first time you use that language, on iOS 26 and later",
+     "Managed by iOS"
+    ],
+    [
+     "Whisper model for files",
+     "The first time a file needs it",
+     "From about 150 MB to about 650 MB, depending on the device"
+    ],
+    [
+     "Speaker identification model",
+     "The first time you identify speakers",
+     "About 22 MB"
+    ]
+   ],
+   "note": "The app shows the size before a download starts. After that, everything works without a connection."
+  },
+  {
+   "type": "steps",
+   "h": "Get ready for offline use",
+   "items": [
+    [
+     "Open Sayloud with a connection",
+     "Record a few seconds in each language you will use, so the system has its model."
+    ],
+    [
+     "Prepare the file model",
+     "Transcribe a short file, or start the model download from the transcription settings, before you travel."
+    ],
+    [
+     "Turn on airplane mode",
+     "Record or import as usual. The progress and the result are the same."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Why on-device matters",
+   "p": [
+    "Interviews with sources, patient conversations, legal notes and internal meetings are recordings many people should not upload. On-device recognition keeps the audio and the text on the hardware you hold. It also means no waiting for an upload of a long file and no failed transcriptions on a bad connection."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Honest limits",
+   "items": [
+    "On-device models are smaller than the biggest cloud models. For hard audio, a careful recording matters more than ever.",
+    "The largest Whisper model needs a device with enough memory; other devices get a smaller model.",
+    "Which languages work live depends on your device and iOS version. The language screen in the app shows what is ready.",
+    "Ads, purchases, usage statistics and crash reports in the free version use the network as the privacy policy explains; your audio and text do not."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Does Sayloud STT work in airplane mode?",
+   "Yes, once the speech model for your language is on the device."
+  ],
+  [
+   "Is my audio sent to a server?",
+   "No. Recognition runs on your iPhone or iPad."
+  ],
+  [
+   "How big is the download?",
+   "The Whisper model is about 150 MB to 650 MB depending on the device, and the speaker model about 22 MB. Apple's own language models are managed by iOS."
+  ],
+  [
+   "Is it free?",
+   "Sayloud STT is free to try, with an optional subscription."
+  ]
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Sayloud Cue vs PromptSmart: voice following teleprompters compared",
+ "desc": "Sayloud Cue and PromptSmart compared for iPhone: voice following, recording, mirroring, script import and how each is paid for, from each app's own listing.",
+ "h1": "Sayloud Cue vs PromptSmart",
+ "lede": "PromptSmart made voice following teleprompters well known with its VoiceTrack technology. Sayloud Cue does the same job with on-device speech recognition and records your take with the front camera. The differences are in scripts, extras and price.",
+ "card": "Two teleprompters that follow your voice, side by side.",
+ "blocks": [
+  {
+   "type": "glance"
+  },
+  {
+   "type": "table",
+   "h": "Feature by feature",
+   "head": [
+    "",
+    "Sayloud Cue",
+    "PromptSmart"
+   ],
+   "rows": [
+    [
+     "Text follows your voice",
+     "Voice follow, on the device",
+     "VoiceTrack speech recognition"
+    ],
+    [
+     "Off script",
+     "Looks ahead and waits for you",
+     "Holds your place until you return"
+    ],
+    [
+     "Records video",
+     "Front camera, Full HD, 4K with a plan on supported devices",
+     "Selfie Mode records HD video beside the text"
+    ],
+    [
+     "Mirrored text for glass",
+     "Horizontal and vertical mirroring",
+     "Inverted text for teleprompter glass"
+    ],
+    [
+     "Getting scripts in",
+     "Type or paste; a library of scripts",
+     "DOCX, PDF, RTF, TXT, Google Docs; cloud drives"
+    ],
+    [
+     "Keyboard control",
+     "Arrow keys and space bar",
+     "Not stated in its listing"
+    ],
+    [
+     "Remote control",
+     "No",
+     "With the optional Extended subscription"
+    ],
+    [
+     "How you pay",
+     "Free to try, optional subscription or lifetime purchase",
+     "Paid app, optional Extended subscription"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When PromptSmart is the better choice",
+   "p": [
+    "If your scripts live in Word files or cloud drives and you want to import them directly, or you need a remote control for a crew, PromptSmart's listing covers file import, cloud sync and a remote with its Extended subscription. It also has a free Lite app."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When Sayloud Cue fits better",
+   "p": [
+    "If you mostly write or paste scripts and record yourself, Cue gives you voice follow and recording without paying up front. Takes go to your Photos library, text size and line spacing adjust for distance, and a reading line, countdown and mirroring are built in. Recognition runs on the device."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Using a glass rig",
+   "p": [
+    "Both apps can mirror text for a beam splitter glass. In Cue, turn on mirroring and set a larger text size, since you read from further away. For rigs where the phone lies flat, vertical mirroring flips the text the other way."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Trying Cue with a PromptSmart script",
+   "p": [
+    "Open your script in its current app, copy the text and paste it into a new script in Cue. Read it once with voice follow at your normal pace, then once with a deliberate pause in the middle, and compare how each app picks you up again."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Do both apps follow my voice?",
+   "Yes. PromptSmart calls it VoiceTrack; in Sayloud Cue it is voice follow."
+  ],
+  [
+   "Can Sayloud Cue import Word files?",
+   "No. Type or paste your script into Cue's library."
+  ],
+  [
+   "Is Sayloud Cue free?",
+   "It is free to try, with an optional subscription or a lifetime purchase."
+  ],
+  [
+   "Does Cue record in 4K?",
+   "With a plan, on devices whose front camera supports it."
+  ]
+ ]
+}

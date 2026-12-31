@@ -1,0 +1,81 @@
+{
+ "title": "WebVTT captions from audio and video on iPhone",
+ "desc": "Create WebVTT (.vtt) caption files on your iPhone with Sayloud STT. Transcribe on the device and export captions for web players, course platforms and HTML5 video.",
+ "h1": "WebVTT captions on iPhone",
+ "lede": "WebVTT is the caption format of the web: HTML5 video, most online course platforms and many hosted players read .vtt files. Sayloud STT transcribes your recording on your iPhone or iPad and exports a WebVTT file with every caption timed.",
+ "card": "Export .vtt captions for web players and course platforms.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "What a WebVTT file looks like",
+   "p": [
+    "A .vtt file starts with the line WEBVTT, followed by captions. Each caption has a start and end time, such as 00:00:04.200 --> 00:00:06.900, and the words to show. It is plain text, so you can open it in any editor to make a last change.",
+    "The difference from SRT is small but matters to software: WebVTT uses a dot before the milliseconds, has a header, and does not need numbered cues. Sayloud writes the format correctly, so you do not have to convert anything."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Export WebVTT from Sayloud",
+   "items": [
+    [
+     "Transcribe the recording",
+     "Record live or pick an audio or video file on the Transcribe tab. The transcription runs on your device."
+    ],
+    [
+     "Clean up the text",
+     "Correct any words in the editor. Course captions are read closely, so check terms and names."
+    ],
+    [
+     "Export",
+     "Tap <strong>More</strong>, then <strong>Export</strong>, then <strong>Subtitles (WebVTT)</strong>, and save the .vtt file."
+    ],
+    [
+     "Upload it",
+     "Add the file as the caption or subtitle track of your video on the platform, or reference it from a track element on your own site."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Where WebVTT is the right choice",
+   "p": [
+    "Use WebVTT for video on your own website, for online courses and learning platforms, and for players that ask for .vtt files. For desktop video editors and most social uploads, SRT is the safer choice. Sayloud exports both from the same transcript in a few taps."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Captions and accessibility",
+   "p": [
+    "Captions make a video usable for people who are deaf or hard of hearing, and for anyone watching without sound. A transcript next to the video also helps people who prefer reading. Sayloud gives you both: the timed captions and the full text, which you can share as paragraphs or a PDF."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Details Sayloud takes care of",
+   "items": [
+    "Long sentences are split into captions of at most two lines, at word boundaries.",
+    "A caption never runs into the next one, so players never show two at once.",
+    "Chinese and Japanese text is measured by the width it takes on screen, not by the number of characters.",
+    "With speakers identified, captions where a new person starts begin with their name."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Is WebVTT the same as VTT?",
+   "Yes. WebVTT files use the .vtt extension."
+  ],
+  [
+   "Can I get SRT from the same transcript?",
+   "Yes. Export SRT and WebVTT whenever you need them."
+  ],
+  [
+   "Is the audio uploaded to make captions?",
+   "No. Sayloud transcribes on your iPhone or iPad."
+  ],
+  [
+   "What does it cost?",
+   "Sayloud STT is free to try, with an optional subscription."
+  ]
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "title": "Sayloud STT vs Otter: on-device transcription or a cloud meeting assistant",
+ "desc": "Sayloud STT and Otter compared for iPhone: where speech is recognised, live transcription, meetings, speaker labels, languages and exports, from each app's own listing.",
+ "h1": "Sayloud STT vs Otter",
+ "lede": "Otter is built as a meeting assistant that also lives on the web, with notes for Zoom, Google Meet and Microsoft Teams and tools for teams. Sayloud STT is an iPhone and iPad app that transcribes on the device and keeps everything there. They overlap less than their categories suggest.",
+ "card": "A cloud meeting assistant against an on-device transcriber.",
+ "blocks": [
+  {
+   "type": "glance"
+  },
+  {
+   "type": "table",
+   "h": "Feature by feature",
+   "head": [
+    "",
+    "Sayloud STT",
+    "Otter"
+   ],
+   "rows": [
+    [
+     "Where speech is recognised",
+     "On your iPhone or iPad",
+     "Not stated in its listing; Otter is also available on the web"
+    ],
+    [
+     "Live transcription",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Audio and video files",
+     "Yes, including videos from Photos",
+     "Yes"
+    ],
+    [
+     "Online meetings",
+     "No meeting bot; records with the microphone",
+     "Notes for Zoom, Google Meet, Microsoft Teams and more"
+    ],
+    [
+     "Speakers",
+     "Identified on the device, two to six or Automatic, with a plan",
+     "Speaker tagging, and Otter learns to identify speakers"
+    ],
+    [
+     "Summaries",
+     "Title, summary, key points, action items with Apple Intelligence where available",
+     "Summaries, outlines, keywords and an AI chat"
+    ],
+    [
+     "Team features",
+     "None: share files and text",
+     "Shared notes, comments and assigned action items"
+    ],
+    [
+     "Languages",
+     "Live in your device's on-device languages; files in 100 languages",
+     "English, Spanish, French and Japanese"
+    ],
+    [
+     "Exports",
+     "Text, paragraphs, PDF, SRT, WebVTT, audio as M4A or WAV",
+     "Export is listed; formats not stated in its listing"
+    ],
+    [
+     "Account",
+     "None",
+     "Not stated in its listing"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When Otter is the better choice",
+   "p": [
+    "If most of your meetings happen online and you want a transcript to appear for everyone without anyone holding a phone, Otter's meeting integrations and shared notes are built for that. Teams that comment on notes and assign tasks get a workspace Sayloud does not try to be."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When Sayloud STT fits better",
+   "p": [
+    "If the conversation happens in a room, on the street or in a lecture hall, and the audio should not leave your device, Sayloud STT is the simpler tool. There is no account, recognition runs on the iPhone, it works in airplane mode once its models are there, and it exports subtitles as well as text. It also covers more languages for files: any of the 100 languages of its on-device Whisper model."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Trying Sayloud with your Otter habits",
+   "items": [
+    [
+     "Bring a recording",
+     "Export a recording you know well from your current app as an audio file, then share it to <strong>Sayloud STT</strong> or pick it with <strong>Transcribe a file</strong>."
+    ],
+    [
+     "Compare the text",
+     "Read both transcripts side by side. Look at names, numbers and punctuation, not only the overall impression."
+    ],
+    [
+     "Try the exports you need",
+     "Export text in paragraphs, SRT or WebVTT, and open them where you normally work."
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Is Sayloud STT a replacement for Otter?",
+   "For recordings and in-person conversations, often yes. For online meetings with shared team notes, Otter offers features Sayloud does not have."
+  ],
+  [
+   "Does Sayloud need an account like many cloud services?",
+   "No. Sayloud STT has no account or sign up."
+  ],
+  [
+   "Can Sayloud join a Zoom call?",
+   "No. It records with the iPhone's microphone or transcribes a file you import."
+  ],
+  [
+   "Is Sayloud STT free to try?",
+   "Yes, with an optional subscription."
+  ]
+ ]
+}

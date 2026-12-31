@@ -1,0 +1,75 @@
+{
+ "title": "Voice memo to text: transcribe Voice Memos on iPhone",
+ "desc": "Turn Voice Memos recordings into text with Sayloud STT. Share a memo to the app and get an editable transcript on your iPhone, with the audio kept beside it.",
+ "h1": "Voice memo to text on iPhone",
+ "lede": "Voice Memos is the quickest way to record on an iPhone, and the hardest place to find something you said a month ago. Sharing a memo to Sayloud STT turns it into text you can search, edit and copy, written on your device.",
+ "card": "Share a memo from Voice Memos and search it as text afterwards.",
+ "blocks": [
+  {
+   "type": "steps",
+   "h": "From Voice Memos to Sayloud",
+   "items": [
+    [
+     "Share the memo",
+     "In Voice Memos, tap the recording, tap the More button and choose <strong>Share</strong>."
+    ],
+    [
+     "Choose Sayloud STT",
+     "Tap <strong>Sayloud STT</strong> in the share sheet. The memo is copied and you see <strong>Ready in Sayloud</strong>. Tap <strong>Done</strong>."
+    ],
+    [
+     "Open the app",
+     "Open Sayloud STT and the memo starts transcribing on the <strong>Transcribe file</strong> screen."
+    ],
+    [
+     "Use the text",
+     "When the progress bar is done, the transcript opens in the editor, with the memo's audio beside it."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Why move memos into Sayloud",
+   "p": [
+    "A memo is useful when you can find it. In Sayloud, every transcript lands in your list with its date, and once you have a few of them, <strong>Search transcripts</strong> finds a word in the titles and in the text. Folders keep a project's memos together, and the calendar view shows what you recorded on a given day.",
+    "You can also tidy a memo up. Where Apple Intelligence is available, Sayloud can add a title, a summary or key points, or clean up punctuation and paragraphs, all on the device."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Recording straight into Sayloud instead",
+   "p": [
+    "If you mostly record to get the words, skip Voice Memos and record in Sayloud. Tap <strong>Start transcription</strong> and the text appears while you talk. The audio is saved with the transcript, so you still have the recording. A live session can run for up to two hours.",
+    "You can start a recording from a Home Screen or Lock Screen widget, from Control Center, or from your Apple Watch, where a recording made on the wrist is sent to your iPhone and transcribed there."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Tips for memos",
+   "items": [
+    "Say the topic at the start of a memo. It makes the transcript easy to name and to find later.",
+    "Speak a little slower than in conversation. Dictation handles full sentences better than fragments.",
+    "Pick the memo's language before you transcribe it if it is not your device's language.",
+    "For a long brainstorm, let a summary or key points pull out the ideas afterwards."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Does the memo leave my iPhone?",
+   "No. It is copied into Sayloud on the same device and transcribed there."
+  ],
+  [
+   "Is the original memo changed?",
+   "No. Voice Memos keeps its recording. Sayloud works on its own copy."
+  ],
+  [
+   "Can I transcribe several memos?",
+   "Yes, one after another. Each one becomes its own transcript."
+  ],
+  [
+   "Is Sayloud STT free?",
+   "It is free to try, with an optional subscription."
+  ]
+ ]
+}

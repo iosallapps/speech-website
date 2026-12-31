@@ -1,0 +1,91 @@
+{
+ "title": "Best text to speech apps for iPhone (2027)",
+ "desc": "Five text to speech apps for iPhone compared: Speechify, NaturalReader, ElevenReader, Voice Dream and Sayloud TTS. Voices, offline use, files and exports, with sources.",
+ "h1": "The best text to speech apps for iPhone in 2027",
+ "lede": "Read aloud apps have changed a lot: natural voices that once needed a server now run on a phone, and some apps have become audiobook stores. Here are five apps worth knowing, including ours, and who each one suits.",
+ "card": "Five read aloud apps and who each one suits.",
+ "blocks": [
+  {
+   "type": "glance"
+  },
+  {
+   "type": "p",
+   "h": "Speechify: synced reading across devices",
+   "p": [
+    "Speechify's listing describes reading docs, articles, PDFs and email aloud with word highlighting, reading a photo of a page, and a library that syncs between desktop and mobile. Choose it if you read on several devices and want one library."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "NaturalReader: the widest file support",
+   "p": [
+    "NaturalReader lists PDF, Word, PowerPoint, RTF, TXT, DRM-free EPUB, images and cloud files, a camera scanner, MP3 download, speeds from 0.5x to 5x, dyslexia friendly fonts and voice cloning, with an account for syncing. Choose it for office documents and MP3 files."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "ElevenReader: voices and audiobooks",
+   "p": [
+    "ElevenReader offers over 1,000 voices in more than 30 languages according to its listing, a catalogue of audiobooks, speeds from 0.25x to 4x, offline listening after download, a sleep timer and a pronunciation dictionary. Choose it if you also want books to buy and voices to design."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Voice Dream: accessibility veteran",
+   "p": [
+    "Voice Dream lists PDF, Word, PowerPoint, RTF, Google Docs, EPUB, DAISY and Bookshare books, free built-in iOS voices in 27 languages, more voices in 30 languages, offline voices with the screen locked, an on-device scanner and support for VoiceOver and Braille. Choose it for accessibility needs and many formats."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Sayloud TTS: natural voices on the device, coming soon",
+   "p": [
+    "Our app reads PDF, EPUB, TXT and RTF files, web pages, pasted text and scanned pages with 35 natural voices generated on the device, in American and British English, Spanish, French and Brazilian Portuguese, plus every built-in iOS voice. It works offline, needs no account, has the OpenDyslexic font, and exports audio as M4A with SRT subtitles or turns a script into a voiceover. Sayloud TTS is coming soon to the App Store."
+   ]
+  },
+  {
+   "type": "table",
+   "h": "Quick pick",
+   "head": [
+    "If you need",
+    "Look at"
+   ],
+   "rows": [
+    [
+     "The same library on phone and computer",
+     "Speechify, NaturalReader, ElevenReader"
+    ],
+    [
+     "Word and PowerPoint files",
+     "NaturalReader, Voice Dream"
+    ],
+    [
+     "Natural voices without a connection",
+     "Sayloud TTS"
+    ],
+    [
+     "Audiobooks to buy",
+     "ElevenReader"
+    ],
+    [
+     "An audio file with subtitles for a video",
+     "Sayloud TTS"
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which text to speech app works offline?",
+   "Voice Dream lists offline voices, ElevenReader offline listening after download, and Sayloud TTS generates its natural voices on the device."
+  ],
+  [
+   "Which app is best for dyslexia?",
+   "Look for word highlighting and reading fonts: NaturalReader, Voice Dream and Sayloud TTS list dyslexia friendly fonts or modes."
+  ],
+  [
+   "Is this list sponsored?",
+   "No. We make Sayloud and are not affiliated with the other apps."
+  ]
+ ]
+}

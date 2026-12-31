@@ -1,0 +1,81 @@
+{
+ "title": "MP3 to text on iPhone: transcribe an MP3 file offline",
+ "desc": "Turn an MP3 into text on your iPhone with Sayloud STT. Podcasts, downloaded talks and old recordings are transcribed on the device and exported as text, PDF or subtitles.",
+ "h1": "MP3 to text on iPhone",
+ "lede": "MP3 is still the format of podcasts, downloaded talks and countless old recordings. Sayloud STT reads an MP3 on your iPhone or iPad and writes it out as text you can search and edit, without sending the file anywhere.",
+ "card": "Transcribe podcasts, talks and old MP3 recordings on your iPhone.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "Where MP3 files come from",
+   "p": [
+    "Podcast episodes you download, lectures shared by a teacher, interviews recorded years ago on a dedicated recorder, audio pulled from a website: most of it is MP3. You usually get the file through Safari downloads, AirDrop, a cloud drive or an email attachment, and it lands in the Files app.",
+    "Sayloud reads MP3 directly, so you do not need a converter app first. Pick the file and the transcription starts."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Transcribe an MP3",
+   "items": [
+    [
+     "Save the file to Files",
+     "If the MP3 is in an email or a chat, save it to the Files app first, or share it straight to <strong>Sayloud STT</strong> from that app."
+    ],
+    [
+     "Open it in Sayloud",
+     "On the Transcribe tab, tap <strong>Transcribe a file</strong>, then <strong>Transcribe an audio or video file</strong>, and pick the recording in the Files app."
+    ],
+    [
+     "Pick the language of the episode",
+     "If the recording is not in your device's language, choose it in the transcription settings under <strong>Language</strong>, or turn on <strong>Detect the language</strong>."
+    ],
+    [
+     "Edit and export",
+     "When the progress bar finishes, the text opens in the editor. Correct names, then share plain text, a PDF or subtitles."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Podcasts with more than one voice",
+   "p": [
+    "Interviews and panel shows have several speakers. With a Sayloud plan, <strong>Identify speakers</strong> works out who said what on the device. Leave the count on <strong>Automatic</strong> or set it from two to six, then type each person's name. Exported paragraphs start with the speaker's name."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Why Sayloud does not export MP3",
+   "p": [
+    "Sayloud can share the audio of a transcript as M4A or WAV, but not as MP3, because iOS has no built in MP3 encoder. M4A is smaller than MP3 at the same quality and plays on every Apple device, so for most uses it is the better choice anyway."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "For the best text from an MP3",
+   "items": [
+    "Low bit rate files, such as old phone recordings at 32 kbps, transcribe less accurately. Use the best copy you have.",
+    "Intro music and jingles are not speech, and loud music under a voice makes words harder to recognise.",
+    "Add the show's recurring names to the <strong>Custom dictionary</strong> before you transcribe a whole season.",
+    "Long episodes take a while. Keep the app open and the iPhone charging."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Can Sayloud transcribe a podcast episode?",
+   "Yes, if you have the episode as an audio file. Download it, save it to Files or share it to Sayloud STT, and it is transcribed on the device."
+  ],
+  [
+   "Does the MP3 leave my iPhone?",
+   "No. The file is transcribed on your iPhone or iPad and stays there."
+  ],
+  [
+   "Will the transcript have timestamps?",
+   "Yes. Each segment keeps its time, and SRT and WebVTT exports carry the start and end of every line."
+  ],
+  [
+   "Is Sayloud STT free?",
+   "It is free to try, with an optional subscription."
+  ]
+ ]
+}

@@ -20,6 +20,7 @@ SITE = "https://sayloudapp.com"
 V = "20261226a"
 EMAIL = "iosallapps@icloud.com"
 LASTMOD = "2026-12-06"
+LASTMOD_OF = {}   # path -> lastmod for pages with their own date (topic pages, seo_pages.py)
 NAMES = json.loads((ROOT / "tools" / "i18n" / "names.json").read_text())
 
 APP_BASE = {
@@ -347,7 +348,7 @@ def dark_icons(text):
     return ICON_IMG.sub(lambda m: (f'<picture><source srcset="/img/{m[2]}-dark-{m[3]}.webp" media="(prefers-color-scheme: dark)">'
                                    f'<img {m[1]}src="/img/{m[2]}-{m[3]}.webp"{m[4]}></picture>'), text)
 
-PAGE_ROOTS = ("text-to-speech/", "speech-to-text/", "teleprompter/", "business/", "education/", "guides/",
+PAGE_ROOTS = ("text-to-speech/", "speech-to-text/", "teleprompter/", "business/", "education/", "guides/", "blog/",
               "support.html", "privacy.html", "terms.html")
 
 def localize_links(text):
@@ -797,7 +798,7 @@ def build_app(a):
       {guide_links(a)}
     </div>
   </section>
-
+{seo_pages.app_section(BP, a)}
   <section class="block" id="help" aria-labelledby="help-title">
     <div class="container">
       <div class="help-card glass">
@@ -1143,6 +1144,8 @@ def build_org(k):
 
 # ------------------------------------------------------------------ guides
 from guides import guides as guide_copy
+import seo_pages
+BP = sys.modules[__name__]   # seo_pages renders with this module's head, header, footer and write
 
 def guide_links(app=None):
     items = [g for g in guide_copy() if app is None or g["app"] == app]
@@ -1224,7 +1227,7 @@ def write_sitemap():
         alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{c}" href="{url_for(c, path)}"/>' for c in langs)
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url_for("en", path)}"/>'
         for c in langs:
-            out.append(f"  <url>\n    <loc>{url_for(c, path)}</loc>\n    <lastmod>{LASTMOD}</lastmod>{alts}\n  </url>")
+            out.append(f"  <url>\n    <loc>{url_for(c, path)}</loc>\n    <lastmod>{LASTMOD_OF.get(path, LASTMOD)}</lastmod>{alts}\n  </url>")
     out.append("</urlset>\n")
     (ROOT / "sitemap.xml").write_text("\n".join(out))
 
@@ -1276,8 +1279,8 @@ def write_llms():
                  for g in guide_copy())
     langs = ", ".join(f"{INFO[c]['autonym']} ({SITE}{folder(c)}/)" for c in CODES if c != "en")
     text = (LLMS_HEAD + f"\n## Guides\n- [All guides]({SITE}/guides/)\n" + gs +
-            f"\n## Languages\nEvery page, except the guides marked with their languages, is also available in 46 other languages, under a language folder with the same paths "
-            f"(for example {SITE}/de/speech-to-text/). Home pages: {langs}.\n")
+            f"\n## Languages\nEvery page, except the guides marked with their languages and the topic pages listed above, is also available in 46 other languages, under a language folder with the same paths "
+            f"(for example {SITE}/de/speech-to-text/). Home pages: {langs}.\n" + seo_pages.llms_section(BP))
     (ROOT / "llms.txt").write_text(text)
 
 # ------------------------------------------------------------------ main
@@ -1296,6 +1299,7 @@ def build_all():
     build_chooser("terms")
     build_guides_index()
     for g in guide_copy(): build_guide(g)
+    seo_pages.build_all(BP)
     if i18n.cur == "en":
         build_404()
 

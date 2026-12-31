@@ -1,0 +1,81 @@
+{
+ "title": "WAV to text on iPhone: transcribe WAV and AIFF recordings",
+ "desc": "Transcribe WAV and AIFF files from field recorders and audio editors on your iPhone or iPad with Sayloud STT. On-device recognition, timed segments, SRT and text export.",
+ "h1": "WAV to text on iPhone",
+ "lede": "WAV files come from field recorders, audio interfaces and editing apps. They are big, but they are also the cleanest source you can give a speech recogniser. Sayloud STT transcribes WAV and AIFF files on your iPhone or iPad.",
+ "card": "Field recorder and studio files transcribed on the device.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "Why WAV transcribes well",
+   "p": [
+    "A WAV or AIFF file is uncompressed audio. Nothing has been thrown away to save space, so consonants and quiet syllables are still there for the recogniser. If you recorded an interview on a dedicated recorder or a lavalier microphone, transcribing the original WAV usually gives better text than a compressed copy made for sharing.",
+    "The cost is size: an hour of WAV can be several hundred megabytes. Move it to the iPhone over a cable, AirDrop or a cloud drive and keep enough free space for the copy Sayloud makes while it works."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Transcribe a WAV file",
+   "items": [
+    [
+     "Move the file to your iPhone or iPad",
+     "Save the WAV in the Files app, on the device or in a cloud drive you can open from Files."
+    ],
+    [
+     "Open it in Sayloud STT",
+     "On the Transcribe tab, tap <strong>Transcribe a file</strong>, then <strong>Transcribe an audio or video file</strong>, and pick the recording in the Files app."
+    ],
+    [
+     "Watch the progress",
+     "The progress bar shows the position in the recording. Leave Sayloud open until it is done."
+    ],
+    [
+     "Export what you need",
+     "Share the transcript as text, a PDF or subtitles. If you also need the audio, Sayloud can share it as WAV or as a smaller M4A."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Recordings from two microphones",
+   "p": [
+    "Many recorders write a stereo WAV with one person on each channel. Sayloud transcribes the mixed sound, so both voices end up in one transcript. To tell them apart afterwards, use <strong>Identify speakers</strong> with a Sayloud plan and name each voice."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Recorder settings that help",
+   "items": [
+    "48 kHz or 44.1 kHz at 16 or 24 bits is more than enough for speech. Higher sample rates make the file bigger without improving the text.",
+    "Set the input level so speech peaks well below clipping. Distorted audio is hard to recognise.",
+    "Use a low cut filter against rumble and handling noise if your recorder has one.",
+    "Keep the microphone a hand's width from the speaker's mouth for interviews."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Keeping or dropping the audio",
+   "p": [
+    "Sayloud keeps the recording beside the transcript so you can replay any segment. Kept audio is stored in a compressed form, not as the original WAV, which saves space. If you archive your WAV files elsewhere, turn on <strong>Delete audio after transcription</strong> and keep only the text in Sayloud."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Does Sayloud read AIFF too?",
+   "Yes. WAV and AIFF files both open in Sayloud STT."
+  ],
+  [
+   "Can I export the audio as WAV?",
+   "Yes. The recording format setting offers M4A or WAV for shared audio."
+  ],
+  [
+   "Is a large WAV a problem?",
+   "Only for storage. Sayloud reads long files with a progress bar; make sure the device has free space."
+  ],
+  [
+   "Does it cost anything?",
+   "Sayloud STT is free to try, with an optional subscription."
+  ]
+ ]
+}

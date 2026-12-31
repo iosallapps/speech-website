@@ -1,0 +1,41 @@
+{
+ "title": "Speech to text app alternatives for iPhone, compared honestly",
+ "desc": "How Sayloud STT compares with Otter, LoroNote, Whisper Notes and other iPhone transcription apps: on-device recognition, speakers, exports and how each is paid for.",
+ "h1": "Speech to text alternatives for iPhone",
+ "lede": "There is no single best transcription app. Some live in the cloud and shine in online meetings, others run entirely on the iPhone, some are a one-time purchase. These pages compare Sayloud STT with one app at a time, using only what each developer states in its own listing.",
+ "card": "Side by side comparisons with other iPhone transcription apps.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "How we compare",
+   "p": [
+    "Every fact about another app comes from its App Store listing or website, checked on December 31, 2026, and each comparison page links its sources. If a listing does not state something, we say so instead of guessing. Facts about Sayloud come from the app itself.",
+    "We wrote these pages, so read them as the view of one developer. Try the apps that fit your needs; most of them, Sayloud included, can be tried for free."
+   ]
+  },
+  {
+   "type": "children"
+  },
+  {
+   "type": "list",
+   "h": "Questions to ask before choosing",
+   "items": [
+    "Do you need the audio to stay on your device, or is a cloud service fine?",
+    "Do you transcribe online meetings, or recordings and conversations in a room?",
+    "Which languages, and do you need them live or only for files?",
+    "Which exports do you need: plain text, subtitles, documents?",
+    "Do you prefer a subscription or a one-time purchase?"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which app is the most private?",
+   "Apps that transcribe on the device, such as Sayloud STT, keep the audio on your iPhone. Check each app's listing and privacy policy."
+  ],
+  [
+   "Are these comparisons sponsored?",
+   "No. Sayloud is not affiliated with the other apps."
+  ]
+ ]
+}

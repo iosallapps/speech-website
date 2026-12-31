@@ -1,0 +1,105 @@
+{
+ "title": "Best speech to text apps for iPhone (2027)",
+ "desc": "Seven speech to text apps for iPhone compared: Otter, Notta, Just Press Record, LoroNote, Aiko, Whisper Notes and Sayloud STT. What each is best for, with sources.",
+ "h1": "The best speech to text apps for iPhone in 2027",
+ "lede": "Transcription apps for iPhone split into two families: cloud services built around meetings and teams, and apps that run speech recognition on the iPhone itself. Here are seven worth knowing, including ours, and what each one is actually best at.",
+ "card": "Seven transcription apps and what each one is best at.",
+ "blocks": [
+  {
+   "type": "glance"
+  },
+  {
+   "type": "p",
+   "h": "Otter: for online meetings and teams",
+   "p": [
+    "Otter's listing describes a meeting assistant with notes for Zoom, Google Meet and Microsoft Teams, live transcription, summaries, an AI chat and shared notes with comments and action items. It is available in English, Spanish, French and Japanese, and also on the web. Choose it when your meetings are online and your team works in shared notes."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Notta: for many languages and translation",
+   "p": [
+    "Notta lists live and file transcription in 58 languages, translation into 42, transcription of web meetings, and exports to TXT, DOCX, Excel, PDF and SRT. Choose it for multilingual work and office formats."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Just Press Record: for a simple recorder with iCloud",
+   "p": [
+    "Just Press Record is a paid recorder with one tap recording, transcription in over 30 languages, an Apple Watch app that records on its own, audio trimming and iCloud sync across iPhone, iPad and Mac. Choose it if recording comes first and transcripts second."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "LoroNote: on-device models included",
+   "p": [
+    "LoroNote includes two on-device models in the app, Cohere Transcribe 2 Nano and Whisper large v3 turbo, so it works offline from the first launch. It lists speaker labels, Apple Intelligence summaries, TXT and SRT export, Apple Watch and iCloud sync."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Aiko: Whisper, nothing else",
+   "p": [
+    "Aiko is a paid app that runs Whisper on the device for 100 languages and exports subtitles. Its listing is clear about what it skips: no live transcription while recording, no speaker detection and no editing in the app. Choose it when you only need accurate text from files."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Whisper Notes: pay once, many models",
+   "p": [
+    "Whisper Notes is a one-time purchase with no in-app purchases. Its listing describes live transcription, several on-device models to choose from, speaker labels, a voice keyboard for dictating into any app, on-device translation and TXT, Markdown and SRT export."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Sayloud STT: on-device, free to try, strong exports",
+   "p": [
+    "Our app transcribes live and from audio or video files on the device, with Apple's speech recognition and an on-device Whisper model for files in 100 languages. It identifies and names speakers on the device with a plan, tidies transcripts with Apple Intelligence where available, and exports text, paragraphs, PDF, SRT, WebVTT and the audio. There is no account and no upload. It is free to try, with an optional subscription."
+   ]
+  },
+  {
+   "type": "table",
+   "h": "Quick pick",
+   "head": [
+    "If you need",
+    "Look at"
+   ],
+   "rows": [
+    [
+     "Notes from Zoom, Meet or Teams calls",
+     "Otter, Notta"
+    ],
+    [
+     "Audio that never leaves the iPhone",
+     "Sayloud STT, LoroNote, Aiko, Whisper Notes"
+    ],
+    [
+     "A one-time purchase",
+     "Whisper Notes, Aiko, Just Press Record"
+    ],
+    [
+     "Subtitles from video",
+     "Sayloud STT, Aiko, LoroNote, Whisper Notes, Notta"
+    ],
+    [
+     "To try everything before paying",
+     "Sayloud STT and the free apps above"
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which speech to text app works offline?",
+   "Apps that run on the device: Sayloud STT, LoroNote, Aiko and Whisper Notes say they transcribe on the iPhone."
+  ],
+  [
+   "Which app is best for meetings?",
+   "For online meetings, cloud apps like Otter and Notta. For meetings in a room with private audio, an on-device app like Sayloud STT."
+  ],
+  [
+   "Is this list sponsored?",
+   "No. We make Sayloud and are not affiliated with the other apps."
+  ]
+ ]
+}

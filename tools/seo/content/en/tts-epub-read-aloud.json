@@ -1,0 +1,81 @@
+{
+ "title": "EPUB read aloud on iPhone: listen to your ebooks",
+ "desc": "Listen to DRM-free EPUB books on iPhone and iPad with Sayloud TTS. Natural on-device voices, chapters, a sleep timer, speed control and Lock Screen playback.",
+ "h1": "EPUB read aloud on iPhone",
+ "lede": "An ebook you cannot read right now can still be listened to. Sayloud TTS opens EPUB files and reads them aloud with natural voices generated on your iPhone or iPad, chapter by chapter, with the word highlighted as it goes.",
+ "card": "Turn DRM-free EPUB books into listening, chapter by chapter.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "Which ebooks work",
+   "p": [
+    "Sayloud reads EPUB files that are free of DRM: books from publishers and shops that sell without copy protection, public domain classics, and your own documents exported as EPUB. Books protected with DRM, such as most purchases inside Apple Books or Kindle, cannot be opened by any other app, Sayloud included. The import screen says so too: DRM-protected books cannot be read."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Listen to an EPUB",
+   "items": [
+    [
+     "Add the book",
+     "Tap <strong>Choose a file</strong> and pick the EPUB in Files, or share it to Sayloud from another app."
+    ],
+    [
+     "Open a chapter",
+     "The book arrives in your library with its chapters. Start at the beginning or jump to any chapter."
+    ],
+    [
+     "Choose voice and speed",
+     "Pick a natural voice and a speed from half speed to 4x."
+    ],
+    [
+     "Listen anywhere",
+     "Lock the screen and keep going, with play, pause and 15 second skips on the Lock Screen and in a Live Activity."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Built for long listening",
+   "p": [
+    "A book is hours of listening, so the details matter. Sayloud remembers your place in every book. The sleep timer can stop after a set time or at the end of a chapter, so you do not lose your place when you fall asleep. Home Screen and Lock Screen widgets take you back to what you were listening to, and Siri and Shortcuts can start it.",
+    "The natural voices are generated on the device, sentence by sentence, a little ahead of where you are. That is why they work in airplane mode on a long flight."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Tips",
+   "items": [
+    "Pick a voice you like for hours, not the one that impresses in ten seconds. Preview a few before a long book.",
+    "Add pronunciations for the characters' names in fantasy and historical novels.",
+    "Use 1.2x to 1.5x for non fiction you know well, and normal speed for fiction.",
+    "Put books in folders by series or by course to find them again."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Other languages",
+   "p": [
+    "Natural voices read English, Spanish, French and Brazilian Portuguese. A book in another language is read with your device's built-in voice for that language, which you can add in the iOS Settings app under Accessibility, Spoken Content, Voices."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Can Sayloud read Kindle or Apple Books purchases?",
+   "No. Those books are protected with DRM. Sayloud reads DRM-free EPUB files."
+  ],
+  [
+   "Does it remember where I stopped?",
+   "Yes. Each book keeps its place in your library."
+  ],
+  [
+   "Does it work offline?",
+   "Yes. The voices run on your device."
+  ],
+  [
+   "Is it free?",
+   "Sayloud TTS is free to try, with an optional subscription."
+  ]
+ ]
+}

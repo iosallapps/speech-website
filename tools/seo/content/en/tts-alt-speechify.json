@@ -1,0 +1,114 @@
+{
+ "title": "Sayloud TTS vs Speechify: on-device voices or a cloud reading service",
+ "desc": "Sayloud TTS and Speechify compared for iPhone: voices, offline reading, file types, word highlighting, exports and accounts, from each app's own listing.",
+ "h1": "Sayloud TTS vs Speechify",
+ "lede": "Speechify is one of the best known read aloud apps, with a library that syncs between phone and desktop. Sayloud TTS takes a narrower approach: natural voices generated on your iPhone, no account, and audio you can export. Which one fits depends on how and where you listen.",
+ "card": "A synced reading service against natural voices on the device.",
+ "blocks": [
+  {
+   "type": "glance"
+  },
+  {
+   "type": "table",
+   "h": "Feature by feature",
+   "head": [
+    "",
+    "Sayloud TTS",
+    "Speechify"
+   ],
+   "rows": [
+    [
+     "What it reads",
+     "PDF, EPUB, TXT, RTF, web pages by link, pasted text, scans and photos of pages",
+     "Docs, articles, PDFs, email and other formats"
+    ],
+    [
+     "Photo of a page",
+     "Yes, with the camera or from a photo",
+     "Yes"
+    ],
+    [
+     "Word highlighting",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Where the voices run",
+     "Natural voices and built-in voices on the device",
+     "Not stated in its listing"
+    ],
+    [
+     "Offline reading",
+     "Yes, with every voice",
+     "Not stated in its listing"
+    ],
+    [
+     "Speed",
+     "Half speed to 4x",
+     "Speeds well above normal reading speed"
+    ],
+    [
+     "Account and sync",
+     "No account; documents stay on the device",
+     "A library that syncs across devices, desktop and mobile"
+    ],
+    [
+     "Audio export",
+     "M4A with SRT subtitles, with a plan",
+     "Not stated in its listing"
+    ],
+    [
+     "Voiceover for videos",
+     "Make a voiceover: script to M4A and SRT",
+     "Not stated in its listing"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When Speechify is the better choice",
+   "p": [
+    "If you read on a computer and a phone and want the same library and position everywhere, Speechify's syncing across desktop and mobile is the point of the service. It also offers many voices and very high speeds for fast listeners."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When Sayloud TTS fits better",
+   "p": [
+    "If your documents should stay on your device, if you listen on planes, trains or anywhere without a reliable connection, or if you want to keep the result as an audio file with subtitles, Sayloud TTS is built for that. There is no account to create, and reading themes include the OpenDyslexic font."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Comparing them yourself",
+   "p": [
+    "Pick one document you know well, a chapter or a long article, and listen to the same page in both apps at the same speed. Pay attention to how each reads names, numbers and headings, and to how tired your ears feel after twenty minutes. Then try it once in airplane mode."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Coming soon",
+   "p": [
+    "Sayloud TTS is coming soon to the App Store. Until then, our Speech to Text and Teleprompter apps are available."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Does Sayloud TTS need an account?",
+   "No. None of the Sayloud apps has an account."
+  ],
+  [
+   "Does Sayloud work offline?",
+   "Yes. Its natural voices and the built-in voices run on the device."
+  ],
+  [
+   "Can Sayloud export audio?",
+   "Yes, with a plan: the whole document as M4A, with an SRT file if you want it."
+  ],
+  [
+   "Is Sayloud TTS free?",
+   "It will be free to try, with an optional subscription."
+  ]
+ ]
+}

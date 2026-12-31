@@ -1,0 +1,89 @@
+{
+ "title": "Text to speech voices and languages in Sayloud TTS",
+ "desc": "The natural voices of Sayloud TTS by language: American and British English, Spanish, French and Brazilian Portuguese, all generated on the device, plus your iPhone's built-in voices.",
+ "h1": "Voices and languages in Sayloud TTS",
+ "lede": "Sayloud TTS has two kinds of voices. Natural voices are generated on your iPhone or iPad by a neural model and sound close to a person reading. Built-in voices are the ones iOS already has, in many more languages. Both work offline.",
+ "card": "Natural voices in five accents, plus every built-in iOS voice.",
+ "blocks": [
+  {
+   "type": "table",
+   "h": "Natural voices by language",
+   "head": [
+    "Language",
+    "Accent",
+    "Voices"
+   ],
+   "rows": [
+    [
+     "English",
+     "American",
+     "20 voices, among them Heart, Michael, Bella and Nicole"
+    ],
+    [
+     "English",
+     "British",
+     "8 voices, among them Emma, Isabella, George and Daniel"
+    ],
+    [
+     "Spanish",
+     "Spain",
+     "3 voices: Dora, Alex and Santa"
+    ],
+    [
+     "French",
+     "France",
+     "1 voice: Siwis"
+    ],
+    [
+     "Portuguese",
+     "Brazil",
+     "3 voices: Dora, Alex and Santa"
+    ]
+   ],
+   "note": "35 natural voices in all. Some are free; a Sayloud plan includes every one."
+  },
+  {
+   "type": "p",
+   "h": "How the natural voices work",
+   "p": [
+    "The natural voices come from Kokoro, an open speech model, running on the device. Sayloud prepares each sentence a moment before it is read, so playback starts quickly and keeps going without a connection. Before a sentence is spoken, numbers, prices, dates and common abbreviations are turned into words, with rules for each of the five languages, so a price or a date is read the way a person would say it.",
+    "Each voice has a short preview in its own language. Listen to a few before you settle on one for a long book."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Every other language",
+   "p": [
+    "Text in a language without a natural voice is read with your device's built-in voice for that language. iOS has voices for many languages, and you can download more, including higher quality versions, in the iOS Settings app under Accessibility, Spoken Content, Voices. When a document's language has no voice installed, Sayloud tells you where to get one."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Choosing a voice",
+   "items": [
+    "For long listening, choose a calm voice at a speed that feels slightly slow at first. You will speed up naturally.",
+    "For voiceovers, try the same script with two or three voices; the right one depends on the video.",
+    "Use pronunciations to fix a name once, for every voice.",
+    "Speed goes from half speed to 4x with every voice."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which languages have natural voices?",
+   "English with American and British accents, Spanish from Spain, French and Brazilian Portuguese."
+  ],
+  [
+   "Do the natural voices need the internet?",
+   "No. They are generated on your iPhone or iPad."
+  ],
+  [
+   "Can Sayloud read German or Japanese?",
+   "Yes, with the built-in iOS voice for that language."
+  ],
+  [
+   "Is it free?",
+   "Sayloud TTS is free to try, with an optional subscription."
+  ]
+ ]
+}

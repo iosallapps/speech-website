@@ -1,0 +1,81 @@
+{
+ "title": "PDF to speech on iPhone: have any PDF read aloud",
+ "desc": "Sayloud TTS reads PDFs aloud on iPhone and iPad with natural voices that run on the device. Word highlighting, speed up to 4x, a sleep timer and Lock Screen controls.",
+ "h1": "PDF to speech on iPhone",
+ "lede": "Reports, papers, contracts and course notes mostly arrive as PDFs, and most of them are easier to listen to than to read on a phone. Sayloud TTS opens a PDF and reads it aloud with a natural voice, highlighting each word, on your iPhone or iPad.",
+ "card": "Open a PDF and listen, with word highlighting and natural voices.",
+ "blocks": [
+  {
+   "type": "steps",
+   "h": "Listen to a PDF",
+   "items": [
+    [
+     "Add the PDF",
+     "In Sayloud TTS, tap <strong>Choose a file</strong> and pick the PDF in the Files app, or share it from Mail, Safari or another app to Sayloud. Files up to 50 MB open."
+    ],
+    [
+     "Pick a voice",
+     "Choose a natural voice or one of your device's built-in voices. Natural voices run on the device, so they also work offline."
+    ],
+    [
+     "Press play",
+     "Sayloud reads from the start, highlighting the word it is saying."
+    ],
+    [
+     "Set your pace",
+     "Choose any speed from half speed to 4x. Lock the screen and keep listening with the controls on the Lock Screen."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "PDFs that are only pictures",
+   "p": [
+    "Some PDFs are scans: each page is a picture with no text layer. Sayloud tells you when a file may contain only images. For those, photograph or scan the printed pages with the camera instead, and Sayloud reads the text it recognises, or paste the text if you have it elsewhere."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Long documents",
+   "p": [
+    "Everything you add is kept in your library, with folders, and Sayloud remembers where you stopped. For a long report, set a sleep timer or a stop at the end of a chapter, and pick up where you left off the next day.",
+    "If you would rather listen in another app or offline on a walk, a Sayloud plan adds <strong>Download audio</strong>: the whole document as one M4A file, with an SRT subtitle file if you want it."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Make it sound right",
+   "items": [
+    "Teach Sayloud how to say a name, a brand or a technical term in its pronunciations, and it reads it your way every time.",
+    "Numbers, prices, dates and common abbreviations are read as words by the natural voices.",
+    "Choose a reading theme and a font, including OpenDyslexic, if you follow the highlighted text.",
+    "For a PDF in a language without a natural voice, Sayloud uses the built-in voice of your device for that language."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Privacy",
+   "p": [
+    "Your PDFs stay on your device. Sayloud does not upload documents to read them, and the natural voices are generated on the iPhone or iPad."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Can Sayloud read a scanned PDF?",
+   "Not when the pages are only pictures. Scan the printed pages with the camera instead, or paste the text."
+  ],
+  [
+   "Does reading a PDF need the internet?",
+   "No. The natural voices and the built-in voices run on the device."
+  ],
+  [
+   "How fast can it read?",
+   "From half speed up to 4x."
+  ],
+  [
+   "Is it free?",
+   "Sayloud TTS is free to try, with an optional subscription."
+  ]
+ ]
+}

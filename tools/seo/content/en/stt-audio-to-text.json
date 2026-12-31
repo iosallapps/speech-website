@@ -1,0 +1,116 @@
+{
+ "title": "Audio to text converter for iPhone, on the device",
+ "desc": "Convert audio files to text on iPhone and iPad with Sayloud STT: M4A, MP3, WAV, AAC, FLAC and AIFF, transcribed on the device and exported as text or subtitles.",
+ "h1": "Audio to text converter for iPhone",
+ "lede": "Sayloud STT turns a recording into text on your iPhone or iPad. Pick a file, wait for the progress bar, and edit the transcript when it is done. Nothing is uploaded: the speech recognition runs on the device.",
+ "card": "Every audio format Sayloud STT reads, and what you can export afterwards.",
+ "blocks": [
+  {
+   "type": "table",
+   "h": "Formats it reads",
+   "head": [
+    "Format",
+    "Where it usually comes from",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "M4A",
+     "Voice Memos, recorder apps, messaging apps",
+     "The iPhone's own format. Opens as it is."
+    ],
+    [
+     "MP3",
+     "Podcasts, downloads, older recorders",
+     "Read directly. Sayloud does not export MP3."
+    ],
+    [
+     "WAV and AIFF",
+     "Field recorders, audio editors, Macs",
+     "Uncompressed and large, but the clearest source."
+    ],
+    [
+     "AAC",
+     "Some file apps and recorders",
+     "Accepted even when another app labels it only as AAC."
+    ],
+    [
+     "FLAC",
+     "Music tools, archives",
+     "Accepted even when another app labels it only as FLAC."
+    ],
+    [
+     "Video with sound",
+     "Camera, screen recordings, MOV and MP4 files",
+     "Sayloud takes the sound from the video and transcribes it."
+    ]
+   ],
+   "note": "The file picker shows audio and video files. A file another app labels only as FLAC or AAC can still be picked."
+  },
+  {
+   "type": "steps",
+   "h": "From file to text",
+   "items": [
+    [
+     "Pick the recording",
+     "On the Transcribe tab, tap <strong>Transcribe a file</strong>, then <strong>Transcribe an audio or video file</strong>, and pick the recording in the Files app. Or share it from another app and choose <strong>Sayloud STT</strong>."
+    ],
+    [
+     "Let it transcribe",
+     "A progress bar shows how far the app has got. Keep Sayloud open while it works. The first time, the app may need to download its speech model once."
+    ],
+    [
+     "Read and correct",
+     "The transcript opens in the editor, split into timed segments. Tap one to replay it and fix a word."
+    ],
+    [
+     "Export",
+     "Share the text, a PDF, or SRT and WebVTT subtitles. The audio itself can be shared as M4A or WAV."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Two engines, one result",
+   "p": [
+    "Sayloud uses Apple's on-device speech recognition for the languages your iPhone recognises, and an on-device Whisper model for files in other languages or when you turn on <strong>Detect the language</strong>. The Whisper model is downloaded once, the first time a file needs it, and then works without a connection.",
+    "On devices with enough memory, the app can also offer its most accurate setting, which uses the larger Whisper model for files. You do not have to understand any of this to use the app: the file screen tells you when a download is needed and how big it is."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "What happens to the audio",
+   "p": [
+    "The recording is copied into Sayloud and kept beside its transcript on your device, so you can play it back while you edit. If you prefer to keep only the text, the setting <strong>Delete audio after transcription</strong> removes the audio once the transcript is done. Your files are never sent to us or to a speech service."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Good to know before you start",
+   "items": [
+    "Clear speech close to the microphone gives the best text in any format. Background music and crosstalk lower accuracy.",
+    "Several transcripts can be selected and shared at once as SRT or text files, or as one ZIP.",
+    "Find and replace works across all your transcripts, which helps when a name was misheard everywhere.",
+    "A file in a language neither engine knows on your device cannot be transcribed. The language screen shows what works."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which audio formats can Sayloud STT transcribe?",
+   "M4A, MP3, WAV, AIFF, AAC and FLAC, plus videos with sound such as MOV and MP4."
+  ],
+  [
+   "Does it work offline?",
+   "Yes, once the speech model for your language is on the device. Downloading a model needs a connection once."
+  ],
+  [
+   "Can I transcribe several files at once?",
+   "Files are transcribed one at a time. You can then select several transcripts and share them together."
+  ],
+  [
+   "Is there a free version?",
+   "Yes. Sayloud STT is free to try, with an optional subscription."
+  ]
+ ]
+}

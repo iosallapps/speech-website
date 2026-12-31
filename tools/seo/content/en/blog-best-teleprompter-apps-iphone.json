@@ -1,0 +1,87 @@
+{
+ "title": "Best teleprompter apps for iPhone (2027)",
+ "desc": "Teleprompter apps for iPhone compared: BIGVU, PromptSmart and Sayloud Cue. Voice following, recording, captions, scripts and price models, with sources.",
+ "h1": "The best teleprompter apps for iPhone in 2027",
+ "lede": "A teleprompter app has one job, keeping your words in front of you while you look at the lens, but the apps around that job differ a lot. Some are full video studios, some focus on following your voice. Here are three worth knowing, including ours.",
+ "card": "Three teleprompter apps and what each is built for.",
+ "blocks": [
+  {
+   "type": "glance"
+  },
+  {
+   "type": "p",
+   "h": "BIGVU: a video studio with a prompter",
+   "p": [
+    "BIGVU's listing describes a teleprompter while recording, scroll speed control, an eye contact fix, front and rear cameras, several takes, automatic captions, green screen replacement, posting to social networks and a cloud editor. Choose it if you want to record, caption and post in one place."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "PromptSmart: voice following with file import",
+   "p": [
+    "PromptSmart's VoiceTrack follows the speaker's voice and holds the place when you go off script. The paid app records HD video beside the text, inverts text for teleprompter glass, imports DOCX, PDF, RTF, TXT and Google Docs and syncs scripts with cloud drives, with an optional subscription for a remote control. Choose it if your scripts live in files and the cloud."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Sayloud Cue: voice follow and recording, free to try",
+   "p": [
+    "Our app moves the script with your voice using on-device speech recognition, or at a steady pace from 80 to 220 words per minute. It records with the front camera in Full HD, or 4K with a plan on supported devices, and saves takes to Photos. A countdown, horizontal and vertical mirroring, a reading line, adjustable text size and line spacing, and keyboard control are built in. Scripts are typed or pasted into a library. It is free to try, with an optional subscription."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "How to test a teleprompter quickly",
+   "p": [
+    "Paste the same one minute script into each app, prop the phone at eye level and record a take. Watch it back and look only at your eyes: the app that keeps them closest to the lens, with the fewest glances, is the one to keep."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "What we left out",
+   "p": [
+    "There are many more teleprompter apps on the App Store, including several with similar names. We limited this list to apps whose listings we checked in detail; names alone are not enough to compare features."
+   ]
+  },
+  {
+   "type": "table",
+   "h": "Quick pick",
+   "head": [
+    "If you need",
+    "Look at"
+   ],
+   "rows": [
+    [
+     "Captions, green screen and posting in one app",
+     "BIGVU"
+    ],
+    [
+     "Scripts imported from Word or cloud drives",
+     "PromptSmart"
+    ],
+    [
+     "Text that follows your voice, recorded to Photos",
+     "Sayloud Cue, PromptSmart"
+    ],
+    [
+     "To try before paying anything",
+     "Sayloud Cue, BIGVU"
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which teleprompter app follows your voice?",
+   "PromptSmart's VoiceTrack and Sayloud Cue's voice follow both move the text with your speech."
+  ],
+  [
+   "Can I use an iPhone teleprompter with glass?",
+   "Yes. PromptSmart and Sayloud Cue both mirror the text for teleprompter glass."
+  ],
+  [
+   "Is this list sponsored?",
+   "No. We make Sayloud and are not affiliated with the other apps."
+  ]
+ ]
+}

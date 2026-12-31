@@ -1,0 +1,91 @@
+{
+ "title": "Interview transcription on iPhone, with speaker names",
+ "desc": "Transcribe interviews on your iPhone with Sayloud STT: record live or import the file, identify each speaker on the device and export quotes with timestamps.",
+ "h1": "Interview transcription on iPhone",
+ "lede": "Typing up an interview takes hours for every hour of talk. Sayloud STT does the first draft on your iPhone or iPad: it transcribes the recording, tells the voices apart and lets you export the text with each person's name and the time of every line.",
+ "card": "Record or import, name each voice, export quotes with times.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "Before the interview",
+   "p": [
+    "Put the iPhone between you and your guest, a little closer to the guest, on a soft surface so it does not pick up table knocks. Do a ten second test and play it back. If you use an external microphone or a recorder, keep the original file: you can import it afterwards.",
+    "Add your guest's name, their company and any unusual terms to the <strong>Custom dictionary</strong> in <strong>Transcribe settings</strong>. Sayloud then expects those words and spells them your way."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Transcribe and label the interview",
+   "items": [
+    [
+     "Record or import",
+     "Tap <strong>Start transcription</strong> to record live, or <strong>Meeting mode</strong> with a Sayloud plan. For a recording you already have, tap <strong>Transcribe a file</strong>, then <strong>Transcribe an audio or video file</strong>."
+    ],
+    [
+     "Let it finish",
+     "Live, the text appears as you talk; tap <strong>Stop</strong> at the end. A file shows a progress bar; keep the app open."
+    ],
+    [
+     "Identify the speakers",
+     "Tap <strong>More</strong>, then <strong>Speakers</strong>. Leave <strong>Voices in the recording</strong> on <strong>Automatic</strong> or set it to 2, and tap <strong>Identify speakers</strong>. After Meeting mode this runs by itself."
+    ],
+    [
+     "Name them",
+     "Type a name for each voice. Every part of the transcript is labelled with it."
+    ],
+    [
+     "Export",
+     "Tap <strong>More</strong>, then <strong>Export</strong>. <strong>Text in paragraphs</strong> starts each paragraph with the speaker's name; SRT keeps the time of every line."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Checking quotes",
+   "p": [
+    "Never publish a quote from a machine transcript without listening to it. In the editor, each segment has its time and plays the recording from there, so checking a sentence takes seconds instead of scrubbing through an hour of audio. Correct the words in place; the time stays attached.",
+    "Find and replace fixes a name that was misheard throughout, in this transcript or across all of them."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Keeping sources safe",
+   "p": [
+    "The recording is transcribed and the speakers are identified on your device. Nothing is sent to us or to any speech service, which matters when the interview is confidential. The audio stays beside the transcript until you delete it, or you can have Sayloud delete the audio once the text is done."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "After the transcript",
+   "p": [
+    "Where Apple Intelligence is available, the editor can write a <strong>Title</strong>, a <strong>Summary</strong>, <strong>Key points</strong> or <strong>Action items</strong>, or <strong>Clean up</strong> punctuation and paragraphs, on the device. A summary is a good start for show notes or an article outline, but read it against the transcript before you rely on it."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "What is free and what needs a plan",
+   "items": [
+    "Recording, importing, transcribing, editing and exporting are part of the free version, which is free to try.",
+    "Identifying and naming speakers and Meeting mode come with a Sayloud subscription or the lifetime purchase."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Can Sayloud tell me and my guest apart?",
+   "Yes, with a Sayloud plan. Speaker identification runs on the device, then you name each voice."
+  ],
+  [
+   "Can I transcribe a phone call?",
+   "Sayloud transcribes audio files and what its microphone hears. iOS does not let apps record calls, so record the call with a method you are allowed to use and import the file."
+  ],
+  [
+   "Is the interview uploaded?",
+   "No. It is transcribed on your iPhone or iPad."
+  ],
+  [
+   "Which languages work?",
+   "The languages your device recognises on the device, and for files, the 100 languages of the on-device Whisper model."
+  ]
+ ]
+}

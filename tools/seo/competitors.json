@@ -1,0 +1,164 @@
+{
+ "_about": "Public facts about other apps, used by the alternatives, vs and roundup pages. Checked on checked_on from the US App Store lookup (lookup_url: price to download, average rating and rating count) and from the developer's own App Store listing text (listing_url, the description). facts holds only what that listing states, each with a short quote as evidence; anything not found there is left out of the site. Names are the short brand names: the full store titles of some apps contain words the site does not use. Prices of in-app subscriptions are not recorded: the lookup does not return them.",
+ "checked_on": "2026-12-31",
+ "apps": {
+  "otter": {
+   "name": "Otter", "developer": "Otter.ai, Inc.", "store_id": "1276437113", "site": "https://otter.ai",
+   "price_usd": 0.0, "rating": 4.8, "rating_count": 93440,
+   "facts": [
+    ["live transcription", "Record & transcribe live ... Transcribe in real time"],
+    ["imports audio and video files", "Import audio and video files"],
+    ["meeting notes for Zoom, Google Meet and Microsoft Teams", "Automated meeting notes for Zoom, Google Meet, Microsoft Teams, and more"],
+    ["summaries and AI chat", "Generate summary, outline and keywords after all meetings"],
+    ["speaker tagging", "Tag the speakers to label the paragraphs and train Otter to identify speakers too"],
+    ["sharing and collaboration", "Invite group members to view, edit, and highlight collaboratively"],
+    ["languages", "Available in English, Spanish, French and Japanese"],
+    ["web version", "Otter AI is also available on the web"]
+   ]
+  },
+  "notta": {
+   "name": "Notta", "developer": "Mind Cruiser Limited", "store_id": "1480649572", "site": "https://www.notta.ai/en",
+   "price_usd": 0.0, "rating": 4.1, "rating_count": 1525,
+   "facts": [
+    ["live and file transcription", "Notta supports both live transcription and automatic processing of pre-recorded files"],
+    ["58 transcription languages", "Supports real-time audio transcription in 58 languages"],
+    ["translation into 42 languages", "Translate text into 42 languages"],
+    ["exports", "Save text in TXT, DOCX, Excel, PDF, or SRT"],
+    ["web meeting transcription", "Auto-transcription for web meetings (Zoom, Teams, Meet, Webex)"],
+    ["certifications", "SOC 2 Type II and ISO/IEC 27001:2013 certifications"]
+   ]
+  },
+  "just-press-record": {
+   "name": "Just Press Record", "developer": "Open Planet Software Limited", "store_id": "1033342465", "site": "https://www.openplanetsoftware.com/just-press-record",
+   "price_usd": 6.99, "rating": 4.3, "rating_count": 1539,
+   "facts": [
+    ["one tap recorder", "One tap to start, stop, pause and resume recording"],
+    ["transcription languages", "Support for over 30 languages, independent of your device's language setting"],
+    ["iCloud sync on iPhone, iPad, Mac and Apple Watch", "Recordings stored in iCloud Drive automatically sync across all your devices"],
+    ["Apple Watch recording", "Record independently on Apple Watch and sync later"],
+    ["audio editing", "cut out the parts you don't need"],
+    ["audio formats", "File types include WAV, AIF or standard iTunes M4A"]
+   ]
+  },
+  "loronote": {
+   "name": "LoroNote", "developer": "Rich Soft Co., Ltd", "store_id": "6749249346", "site": "https://loronote.com",
+   "price_usd": 0.0, "rating": 4.5, "rating_count": 59,
+   "facts": [
+    ["two on-device models included", "Both AI models are included with the app"],
+    ["Whisper large v3 turbo, 100 languages", "OpenAI Whisper Large v3 Turbo, 100 Languages"],
+    ["works offline", "Transcribe recordings without internet access, even in Airplane Mode"],
+    ["speaker labels", "Speaker Labels: See who said what, rename speakers"],
+    ["imports", "audio or video files, including MP3, M4A, and MP4"],
+    ["exports", "Export and share your transcripts as TXT files or SRT subtitles"],
+    ["Apple Intelligence summaries", "Use Apple Intelligence to summarize key points and extract action items"],
+    ["Apple Watch, widgets, iCloud sync", "Record on Apple Watch ... Home Screen and Lock Screen widgets, along with iCloud sync"],
+    ["supported iPhones", "iPhone 13 or later and iPhone SE (3rd generation)"]
+   ]
+  },
+  "aiko": {
+   "name": "Aiko", "developer": "Sindre Sorhus", "store_id": "1672085276", "site": "https://sindresorhus.com/aiko",
+   "price_usd": 26.0, "rating": 4.7, "rating_count": 351,
+   "facts": [
+    ["Whisper on the device", "powered by OpenAI's Whisper running locally on your device"],
+    ["100 languages", "Supports audio in 100 different languages"],
+    ["subtitle export", "You can export the transcription as subtitles too"],
+    ["word replacement", "a word-replacement feature"],
+    ["no live transcription", "It does not do live transcription while recording"],
+    ["no speaker detection", "It does not currently have speaker detection"],
+    ["no editing in the app", "I don't plan to support any editing"]
+   ]
+  },
+  "whisper-notes": {
+   "name": "Whisper Notes", "developer": "SmashMelon LLC", "store_id": "6447090616", "site": "https://whispernotes.app",
+   "price_usd": 7.99, "rating": 4.7, "rating_count": 794,
+   "facts": [
+    ["one-time purchase", "One-time purchase, no subscription"],
+    ["no in-app purchases, no ads", "No subscription, no in-app purchases, no ads"],
+    ["live transcription", "Live transcription: words appear as you speak"],
+    ["speaker labels", "Speaker labels (speaker diarization) show who said what"],
+    ["several on-device models", "Parakeet (built in); download Whisper (OpenAI), Cohere Transcribe 2 Nano, Qwen3-ASR 0.6B or SenseVoice"],
+    ["voice keyboard", "Dictate into any app: switch to the Whisper Notes keyboard"],
+    ["exports", "Export TXT, Markdown or SRT subtitles with timestamps and speaker labels"],
+    ["on-device translation", "Translate a note into 20 languages, on device"],
+    ["Apple Watch", "Record from the Lock Screen, widgets, Control Center, the Action button, Apple Watch"]
+   ]
+  },
+  "speechify": {
+   "name": "Speechify", "developer": "Speechify Inc.", "store_id": "1209815023", "site": "https://speechify.com",
+   "price_usd": 0.0, "rating": 4.7, "rating_count": 531219,
+   "facts": [
+    ["reads docs, articles, PDFs, email", "listen to docs, articles, PDFs, email, and various other formats"],
+    ["word highlighting", "The text is highlighted and perfectly synced, word for word"],
+    ["photo of a page", "snap a pic of a page in any book or printed material"],
+    ["sync between desktop and mobile", "Anything you've saved to your Speechify library instantly syncs across devices"]
+   ]
+  },
+  "naturalreader": {
+   "name": "NaturalReader", "developer": "NaturalSoft", "store_id": "1487572960", "site": "https://www.naturalreaders.com",
+   "price_usd": 0.0, "rating": 4.6, "rating_count": 9403,
+   "facts": [
+    ["many file types", "PDF, Cloud Files (Google Drive, Dropbox, OneDrive), MS Word (.doc & .docx), MS PowerPoint, Mac documents, RTF, TXT, DRM-free EPUB eBooks, and image files"],
+    ["camera scanner", "OCR Camera Scanner"],
+    ["MP3 download", "Save audio files in MP3 format"],
+    ["voices", "10,000+ AI voices in 90+ languages"],
+    ["speed 0.5x to 5x", "Speed up playback (up to 5x) ... or slow down (0.5x)"],
+    ["dyslexia-friendly fonts", "dyslexia-friendly fonts and customizable reading modes"],
+    ["voice cloning", "Create a custom AI voice that sounds just like you"],
+    ["account for sync", "Create a free account to sync your history across devices"]
+   ]
+  },
+  "elevenreader": {
+   "name": "ElevenReader", "developer": "Eleven Labs Inc.", "store_id": "6479373050", "site": "https://elevenreader.io",
+   "price_usd": 0.0, "rating": 4.7, "rating_count": 12929,
+   "facts": [
+    ["PDF, docs, ePub, links, pasted text", "Upload any PDF, doc, ePub, or article link"],
+    ["voices", "Choose from 1,000+ voices in 30+ languages"],
+    ["audiobook catalog", "Bestselling audiobooks, eBooks, and hidden gems"],
+    ["speed 0.25x to 4x", "Adjustable speed, 0.25x to 4x playback"],
+    ["offline listening after download", "Offline listening, download and listen anywhere"],
+    ["sleep timer, pronunciation dictionary", "Sleep timer ... Pronunciation dictionary"],
+    ["sync across devices", "start on phone, continue on tablet or web"]
+   ]
+  },
+  "voice-dream": {
+   "name": "Voice Dream", "developer": "Voice Dream LLC", "store_id": "496177674", "site": "http://www.voicedream.com",
+   "price_usd": 0.0, "rating": 4.5, "rating_count": 14640,
+   "facts": [
+    ["many document formats", "PDF, Plain text, MS Word, MS PowerPoint, RTF, and Google Docs ... EPUB eBooks. (DRM-free books only ...) DAISY"],
+    ["built-in iOS voices free", "36 built-in iOS voices in 27 languages are also available for free"],
+    ["more voices in 30 languages", "additional ... voices in 30 languages from Acapela, NeoSpeech and Ivona"],
+    ["voices offline, screen locked", "All voices work offline and play in the background even with the screen locked"],
+    ["pronunciation dictionary", "Correct pronunciation with your own pronunciation dictionary"],
+    ["on-device scanner, Latin alphabets", "Scan paper documents with the camera ... Only languages using Latin alphabets are currently supported"],
+    ["VoiceOver and Braille", "Optimized for VoiceOver, Braille and switch control"]
+   ]
+  },
+  "bigvu": {
+   "name": "BIGVU", "developer": "BIGVU INC", "store_id": "1124958568", "site": "https://www.bigvu.tv",
+   "price_usd": 0.0, "rating": 4.7, "rating_count": 37121,
+   "facts": [
+    ["teleprompter while recording", "read text while scrolling in your screen & record video at the same time"],
+    ["scroll speed, eye contact fix", "AI eye contact fix, change text scrolling speed on the prompter"],
+    ["front and rear cameras", "switch between front-facing and rear cameras"],
+    ["several takes", "Capture multiple takes & choose the best"],
+    ["automatic captions", "Add automatic captions"],
+    ["green screen", "replace the green background with any image or video loop"],
+    ["posting and cloud", "Post in one click to YouTube, Facebook, Instagram, and Twitter ... BIGVU Cloud"]
+   ]
+  },
+  "promptsmart": {
+   "name": "PromptSmart", "developer": "Belleau Technologies, LLC", "store_id": "894811756", "site": "https://promptsmart.com",
+   "price_usd": 39.99, "rating": 4.6, "rating_count": 12280,
+   "facts": [
+    ["VoiceTrack voice scrolling", "VoiceTrack, Speech-recognition based scrolling"],
+    ["holds place off script", "If you go off-script, VoiceTrack knows and will hold your place"],
+    ["mirrored text for glass", "Invert text to reflect off two-way teleprompter glass"],
+    ["records HD video beside the text", "Selfie Mode: fix text next to the camera and record HD video simultaneously"],
+    ["script import", "DOCX, PDF (must be OCR-scanned first), RTF, TXT, GDOC"],
+    ["cloud scripts", "Import and export scripts to and from the cloud: Google Drive, One Drive, Box, Dropbox, or iCloud"],
+    ["optional subscription for remote and sync", "optional, paid Extended subscription service ... Remote Control, File Sync, and Scroll Assist"]
+   ],
+   "note": "The developer also lists a free Lite app (id922921003); the page compares the paid app named above."
+  }
+ }
+}

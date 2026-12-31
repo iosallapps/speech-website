@@ -1,0 +1,105 @@
+{
+ "title": "Voice follow teleprompter: a script that scrolls as you speak",
+ "desc": "Sayloud Cue's voice follow listens on your iPhone and moves the script with your words, waiting when you pause. How it works, when to use a steady pace, and tips.",
+ "h1": "Voice follow: a teleprompter that listens",
+ "lede": "A teleprompter at a fixed speed is either too fast or too slow. With voice follow, Sayloud Cue listens to you with on-device speech recognition and moves the script to the words you are saying. When you pause, it waits. When you speed up, it keeps up.",
+ "card": "The script moves with your words and waits when you pause.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "How voice follow works",
+   "p": [
+    "While you read, Cue recognises your speech on the device and matches it against the script just ahead of where you are. When it finds the words, it moves the text so the current line stays at the reading line. It looks a short way ahead, about 25 words, so a skipped sentence or an ad lib does not throw it off, and it can step back if you go back to repeat a line.",
+    "Numbers are matched the way you say them: a year written as 1999 is recognised when you say nineteen ninety nine. Your voice is not recorded for this and is not uploaded."
+   ]
+  },
+  {
+   "type": "table",
+   "h": "Voice follow or a steady pace",
+   "head": [
+    "",
+    "Voice follow",
+    "Steady pace"
+   ],
+   "rows": [
+    [
+     "Moves",
+     "With your words",
+     "At a set speed, 80 to 220 words per minute"
+    ],
+    [
+     "When you pause",
+     "Waits",
+     "Keeps scrolling"
+    ],
+    [
+     "Best for",
+     "Talking head videos, speeches, presentations",
+     "Music cues, very fast delivery, noisy rooms"
+    ],
+    [
+     "Needs",
+     "On-device speech recognition for the script's language",
+     "Nothing extra"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Use voice follow",
+   "items": [
+    [
+     "Open a script",
+     "Pick a script from your library or paste a new one."
+    ],
+    [
+     "Turn on voice follow",
+     "Choose voice follow as the way the text moves. The first time, allow the microphone and speech recognition."
+    ],
+    [
+     "Start reading",
+     "Begin with the first line. The text moves as soon as Cue hears it."
+    ],
+    [
+     "Pause freely",
+     "Stop to think or to smile at the camera. The script waits for you."
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Tips for the smoothest scroll",
+   "items": [
+    "Speak clearly toward the iPhone; a microphone close to you helps in an echoing room.",
+    "Read the script as written for the first sentence so Cue locks on quickly.",
+    "Very loud background music can make recognition harder. Use a steady pace for those takes.",
+    "A connected keyboard can step a line back or forward with the arrow keys, and the space bar pauses."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Languages",
+   "p": [
+    "Voice follow works in the languages your iPhone or iPad recognises on the device. Which languages those are depends on your device and iOS version; if a language is not available on the device, Cue tells you and you can use a steady pace instead."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Does voice follow send my voice anywhere?",
+   "No. Recognition runs on your device."
+  ],
+  [
+   "What happens if I go off script?",
+   "Cue looks for your words a little ahead and waits until you are back on the text."
+  ],
+  [
+   "Can I record video with voice follow on?",
+   "Yes. Voice follow and recording work together."
+  ],
+  [
+   "Is it free?",
+   "Sayloud Cue is free to try, with voice follow included, and an optional subscription."
+  ]
+ ]
+}

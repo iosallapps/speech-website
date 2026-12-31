@@ -1,0 +1,123 @@
+{
+ "title": "Sayloud STT vs LoroNote: two on-device transcription apps",
+ "desc": "Sayloud STT and LoroNote compared: both transcribe on the iPhone. Models, languages, speaker labels, exports, Apple Watch and syncing, from each app's own listing.",
+ "h1": "Sayloud STT vs LoroNote",
+ "lede": "LoroNote and Sayloud STT share the same idea: transcription that runs on your iPhone or iPad, without uploading recordings. They differ in which models they use, how those models get onto the device, and what you can do with a transcript afterwards.",
+ "card": "Two on-device transcribers: models, exports and syncing compared.",
+ "blocks": [
+  {
+   "type": "glance"
+  },
+  {
+   "type": "table",
+   "h": "Feature by feature",
+   "head": [
+    "",
+    "Sayloud STT",
+    "LoroNote"
+   ],
+   "rows": [
+    [
+     "Where speech is recognised",
+     "On the device",
+     "On the device"
+    ],
+    [
+     "Models",
+     "Apple speech recognition, plus Whisper for files, downloaded once",
+     "Cohere Transcribe 2 Nano and Whisper large v3 turbo, included in the app"
+    ],
+    [
+     "Live transcription",
+     "Yes, words appear as you speak",
+     "Not stated in its listing"
+    ],
+    [
+     "Languages",
+     "Live in your device's on-device languages; files in 100 languages",
+     "14 languages with Nano, 100 with Whisper"
+    ],
+    [
+     "Speakers",
+     "Two to six or Automatic, named, with a plan",
+     "Speaker labels, rename speakers"
+    ],
+    [
+     "Summaries",
+     "Apple Intelligence where available",
+     "Apple Intelligence on supported devices"
+    ],
+    [
+     "Exports",
+     "Text, paragraphs, PDF, SRT, WebVTT, M4A or WAV",
+     "TXT and SRT"
+    ],
+    [
+     "Apple Watch and widgets",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Syncing",
+     "No iCloud sync; transcripts stay on the device",
+     "iCloud sync"
+    ],
+    [
+     "Supported devices",
+     "iPhone and iPad with iOS 18 or later",
+     "iPhone 13 or later and iPhone SE (3rd generation), with listed iPads"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When LoroNote is the better choice",
+   "p": [
+    "If you want every model on the device from the first launch, with no download at all, or you need your transcripts to sync between devices with iCloud, LoroNote's listing covers both."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When Sayloud STT fits better",
+   "p": [
+    "Sayloud STT shows the words live while you record, exports WebVTT, PDF and the audio as well as text and SRT, and runs on any iPhone or iPad with iOS 18. Its download is smaller up front because the Whisper model only comes when a file needs it, sized to your device. Find and replace across all transcripts, a custom dictionary, folders and a calendar view help when you transcribe a lot."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Trying Sayloud with your LoroNote habits",
+   "items": [
+    [
+     "Bring a recording",
+     "Export a recording you know well from your current app as an audio file, then share it to <strong>Sayloud STT</strong> or pick it with <strong>Transcribe a file</strong>."
+    ],
+    [
+     "Compare the text",
+     "Read both transcripts side by side. Look at names, numbers and punctuation, not only the overall impression."
+    ],
+    [
+     "Try the exports you need",
+     "Export text in paragraphs, SRT or WebVTT, and open them where you normally work."
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Are both apps private?",
+   "Both say they transcribe on the device. Sayloud STT keeps recordings and transcripts on your iPhone; it has no cloud sync."
+  ],
+  [
+   "Which has more languages?",
+   "Both reach 100 languages for files through Whisper. For live transcription, Sayloud uses the languages your device recognises."
+  ],
+  [
+   "Does Sayloud bundle the Whisper model?",
+   "No. It downloads the model once, the first time a file needs it."
+  ],
+  [
+   "Can I try Sayloud for free?",
+   "Yes. Sayloud STT is free to try, with an optional subscription."
+  ]
+ ]
+}

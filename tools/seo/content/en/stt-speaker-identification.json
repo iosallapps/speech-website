@@ -1,0 +1,102 @@
+{
+ "title": "Speaker identification on iPhone: who said what",
+ "desc": "Sayloud STT tells speakers apart on your iPhone or iPad. Choose Automatic or two to six voices, name each one, and export transcripts and subtitles with the names.",
+ "h1": "Speaker identification on iPhone",
+ "lede": "A transcript of a conversation is only half useful if you cannot see who said what. Sayloud STT identifies the different voices in a recording on your device, lets you name them, and carries the names into every export.",
+ "card": "Tell voices apart on the device and export transcripts with names.",
+ "blocks": [
+  {
+   "type": "steps",
+   "h": "Identify the speakers in a transcript",
+   "items": [
+    [
+     "Open the transcript",
+     "Open a transcript that still has its audio. Speaker identification listens to the recording, so it needs the sound."
+    ],
+    [
+     "Open Speakers",
+     "Tap <strong>More</strong>, then <strong>Speakers</strong>."
+    ],
+    [
+     "Set the number of voices",
+     "Leave <strong>Voices in the recording</strong> on <strong>Automatic</strong> or choose a number from two to six if you know it."
+    ],
+    [
+     "Identify and name",
+     "Tap <strong>Identify speakers</strong>. When it is done, type a name for each voice. The transcript shows the names on its segments."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Automatic for every recording",
+   "p": [
+    "Turn on <strong>Identify speakers</strong> in <strong>Transcribe settings</strong> and each new recording or file is labelled when it is done. Meeting mode does the same for a live session. The first time, Sayloud downloads its speaker model once, about 22 MB."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "How it works",
+   "p": [
+    "The app finds the stretches where someone speaks, makes a voice print of each and groups the prints that sound like the same person. It is tuned so a person who speaks only a little still keeps their own label instead of being merged into someone else. All of this runs on your iPhone or iPad."
+   ]
+  },
+  {
+   "type": "table",
+   "h": "Where the names show up",
+   "head": [
+    "Export",
+    "How the names appear"
+   ],
+   "rows": [
+    [
+     "Text in paragraphs",
+     "Each paragraph starts with the speaker's name; a new paragraph starts when the speaker changes"
+    ],
+    [
+     "Subtitles (SRT) and (WebVTT)",
+     "A caption starts with the name where a speaker starts talking"
+    ],
+    [
+     "Editor",
+     "Each segment shows its speaker"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Getting good results",
+   "items": [
+    "Choose the exact number of voices when you know it. It is the single biggest help.",
+    "Voices that sound alike, or people talking over each other, are the hard cases for any system.",
+    "Short back and forth answers like yes and no are attached to the nearest speaker; check them in a quick read.",
+    "Names can be up to 40 characters, enough for a full name and a role."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Plan",
+   "p": [
+    "Speaker identification is part of a Sayloud subscription or the lifetime purchase. Transcribing, editing and exporting are free to try."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "How many speakers can Sayloud identify?",
+   "Automatic, or from two to six voices that you choose."
+  ],
+  [
+   "Is speaker identification done online?",
+   "No. It runs on your device after a one-time model download."
+  ],
+  [
+   "Can I rename a speaker later?",
+   "Yes. Open Speakers in the transcript and change the name."
+  ],
+  [
+   "Does it work on files and live recordings?",
+   "Yes, on any transcript that has its audio."
+  ]
+ ]
+}

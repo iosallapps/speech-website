@@ -1,0 +1,118 @@
+{
+ "title": "Sayloud STT vs Whisper Notes: on-device transcription apps compared",
+ "desc": "Sayloud STT and Whisper Notes compared for iPhone: live transcription, models, speaker labels, voice keyboard, exports and payment, from each app's own listing.",
+ "h1": "Sayloud STT vs Whisper Notes",
+ "lede": "Whisper Notes is a paid app with several on-device models, a voice keyboard and no in-app purchases. Sayloud STT is free to try with an optional subscription and focuses on recordings, files and the exports around them. Both keep your recordings on the device.",
+ "card": "A one-time purchase with many models against a free to try transcriber.",
+ "blocks": [
+  {
+   "type": "glance"
+  },
+  {
+   "type": "table",
+   "h": "Feature by feature",
+   "head": [
+    "",
+    "Sayloud STT",
+    "Whisper Notes"
+   ],
+   "rows": [
+    [
+     "Where speech is recognised",
+     "On the device",
+     "On the device"
+    ],
+    [
+     "How you pay",
+     "Free to try, optional subscription or lifetime purchase",
+     "One-time purchase, no in-app purchases"
+    ],
+    [
+     "Live transcription",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Models",
+     "Apple speech recognition and Whisper",
+     "Parakeet built in; Whisper, Cohere Transcribe 2 Nano, Qwen3-ASR or SenseVoice to download; Apple Speech on iOS 26"
+    ],
+    [
+     "Speakers",
+     "Two to six or Automatic, named, with a plan",
+     "Speaker labels, rename speakers"
+    ],
+    [
+     "Voice keyboard",
+     "No",
+     "Yes, dictate into any app"
+    ],
+    [
+     "Translation",
+     "No",
+     "On the device, into 20 languages"
+    ],
+    [
+     "Exports",
+     "Text, paragraphs, PDF, SRT, WebVTT, M4A or WAV",
+     "TXT, Markdown, SRT"
+    ],
+    [
+     "Apple Watch",
+     "Yes",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When Whisper Notes is the better choice",
+   "p": [
+    "If you want to pay once and never see a subscription, if you dictate into other apps all day with a keyboard, or if you want to choose between several speech models yourself, Whisper Notes offers all of that according to its listing."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "When Sayloud STT fits better",
+   "p": [
+    "If you want to try everything before paying anything, Sayloud STT is free to download and use, with an optional subscription. It exports WebVTT and PDF and the recording itself, tidies transcripts with Apple Intelligence where available, and keeps a library with folders, a calendar view and find and replace across transcripts. The model choice is made for you, which keeps the app simple."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Trying Sayloud with your Whisper Notes habits",
+   "items": [
+    [
+     "Bring a recording",
+     "Export a recording you know well from your current app as an audio file, then share it to <strong>Sayloud STT</strong> or pick it with <strong>Transcribe a file</strong>."
+    ],
+    [
+     "Compare the text",
+     "Read both transcripts side by side. Look at names, numbers and punctuation, not only the overall impression."
+    ],
+    [
+     "Try the exports you need",
+     "Export text in paragraphs, SRT or WebVTT, and open them where you normally work."
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Do both apps work offline?",
+   "Both say they transcribe on the device. Sayloud needs a one-time model download for some languages and for files."
+  ],
+  [
+   "Does Sayloud have a keyboard?",
+   "No. Sayloud STT records in the app, from widgets, Control Center and Apple Watch, and transcribes files."
+  ],
+  [
+   "Is Sayloud a one-time purchase?",
+   "Sayloud STT is free to try, with an optional subscription or a lifetime purchase."
+  ],
+  [
+   "Which app exports subtitles?",
+   "Both export SRT. Sayloud also exports WebVTT."
+  ]
+ ]
+}

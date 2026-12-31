@@ -1,0 +1,81 @@
+{
+ "title": "Meeting transcription on iPhone, private and on the device",
+ "desc": "Record and transcribe meetings on your iPhone or iPad with Sayloud STT. Live text, speaker names, summaries with Apple Intelligence and nothing sent to a server.",
+ "h1": "Meeting transcription on iPhone",
+ "lede": "Sayloud STT turns the iPhone on the meeting table into a note taker that keeps everything on the device. The text appears while people talk, the speakers can be told apart and named, and the transcript is ready to share when the meeting ends.",
+ "card": "A note taker on the table: live text, speaker names, a summary.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "In the room, not in the call",
+   "p": [
+    "Sayloud records with your iPhone's microphone. It does not join Zoom, Teams or Google Meet as a bot and it does not read calendars. That makes it a good fit for meetings in a room, for site visits and one to one conversations, and for anyone who cannot send meeting audio to a cloud service. For a video call, place the iPhone next to your computer's speaker, or record the call with a tool you are allowed to use and import the file."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Record a meeting",
+   "items": [
+    [
+     "Start",
+     "On the Transcribe tab, tap <strong>Meeting mode</strong> with a Sayloud plan, or <strong>Start transcription</strong>. The first time, allow the microphone and speech recognition."
+    ],
+    [
+     "Place the iPhone",
+     "Put it in the middle of the table, screen up. If the screen locks, it keeps listening. Turn on <strong>Keep the screen awake</strong> in <strong>Transcribe settings</strong> if you want to watch the text."
+    ],
+    [
+     "Pause if you need to",
+     "Pause and resume between agenda items. Each resume starts a new paragraph."
+    ],
+    [
+     "Stop",
+     "Tap <strong>Stop</strong>. The transcript is saved with its audio and opens in the editor. After Meeting mode, the speakers are identified by themselves."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Turning a transcript into minutes",
+   "p": [
+    "Where Apple Intelligence is available, tap <strong>Summary</strong>, <strong>Key points</strong> or <strong>Action items</strong> in the editor. They are written on the device from the transcript. Read them before you send them: a summary is a draft, and you know what was decided better than any model does.",
+    "Export <strong>Text in paragraphs</strong> to get the discussion with each paragraph starting with the speaker's name, or a PDF to share a clean copy."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "For better meeting transcripts",
+   "items": [
+    "Keep the iPhone closer to the people who speak quietly than to the projector fan.",
+    "Ask people not to talk over each other for the parts that matter, such as decisions.",
+    "Add project names and acronyms to the <strong>Custom dictionary</strong>.",
+    "A live session stops by itself after two hours. For a longer workshop, stop at a break and start a new one."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Privacy",
+   "p": [
+    "Recognition, speaker identification and summaries run on your device. Recordings stay in Sayloud on your iPhone or iPad until you delete them. Always tell people when you record a meeting, and follow the rules where you work."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Does Sayloud join online meetings?",
+   "No. It records with the iPhone's microphone or transcribes a file you import."
+  ],
+  [
+   "Can it write meeting minutes?",
+   "Where Apple Intelligence is available it writes a summary, key points and action items on the device."
+  ],
+  [
+   "How many speakers can it tell apart?",
+   "Leave it on Automatic, or choose from two to six voices."
+  ],
+  [
+   "Is it free?",
+   "Sayloud STT is free to try. Meeting mode and speaker identification come with a plan."
+  ]
+ ]
+}

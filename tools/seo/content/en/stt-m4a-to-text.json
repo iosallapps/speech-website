@@ -1,0 +1,82 @@
+{
+ "title": "M4A to text on iPhone: transcribe M4A files on the device",
+ "desc": "Convert an M4A file to text on your iPhone or iPad with Sayloud STT. The recording is transcribed on the device, then export plain text, SRT or WebVTT.",
+ "h1": "M4A to text on iPhone",
+ "lede": "M4A is the format your iPhone already records in: Voice Memos, many recorder apps and most messaging apps save audio this way. Sayloud STT reads an M4A file and writes out every word on your iPhone or iPad, without uploading the recording.",
+ "card": "Turn Voice Memos and other M4A recordings into editable text, on the device.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "Why M4A is the easy case",
+   "p": [
+    "An M4A file holds AAC audio in an MPEG 4 container. iOS opens it natively, so there is nothing to convert first: you pick the file and transcription starts. Sayloud also keeps its own recordings as M4A, so a live session and an imported file end up in the same shape, with the audio kept beside the text.",
+    "Recordings in M4A are usually small even when they are long, which makes them easy to move from a Mac, a cloud drive or an email into the Files app before you transcribe them."
+   ]
+  },
+  {
+   "type": "steps",
+   "h": "Transcribe an M4A file",
+   "items": [
+    [
+     "Open the file in Sayloud STT",
+     "On the Transcribe tab, tap <strong>Transcribe a file</strong>, then <strong>Transcribe an audio or video file</strong>, and pick the M4A in the Files app. From another app, share the file and choose <strong>Sayloud STT</strong> in the share sheet."
+    ],
+    [
+     "Choose the language",
+     "Sayloud uses your device's language unless you pick another one in the transcription settings. For a recording in a different language, choose it under <strong>Language</strong>, or turn on <strong>Detect the language</strong>."
+    ],
+    [
+     "Wait for the progress bar",
+     "The file is read on your iPhone with a progress bar. Keep the app open while it works. The first time, the app may download its speech model once."
+    ],
+    [
+     "Check and export",
+     "The transcript opens in the editor. Fix a word, then share it as plain text, as a PDF, or as SRT or WebVTT subtitles with the time of every line."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "What you get back",
+   "p": [
+    "The editor shows the transcript as timed segments or as full text. Tap a segment to hear that part of the recording again, which is the fastest way to check a name or a number. A new paragraph starts wherever the speaker paused for more than two seconds, so long recordings do not arrive as one block of text.",
+    "The original M4A stays with the transcript on your device, so you can play it back or share the audio later. If you only want the words, turn on the setting that deletes the audio after transcription."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Tips for a cleaner transcript",
+   "items": [
+    "Record close to the person speaking. Distance and room echo cost more accuracy than file format ever will.",
+    "Add names, brands and technical terms to the <strong>Custom dictionary</strong> in the transcription settings before you start.",
+    "If the recording mixes two speakers, you can identify and name them afterwards with a Sayloud plan.",
+    "For a recording in a language your iPhone cannot recognise on the device, the file is transcribed with the on-device Whisper model instead."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Limits worth knowing",
+   "p": [
+    "Sayloud does not remove noise from a recording. Music under speech, wind or several people talking at once lower the quality of any transcript, so the best fix is a better recording."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Is an M4A file uploaded to transcribe it?",
+   "No. Sayloud STT transcribes the file on your iPhone or iPad. The recording and the text stay on the device."
+  ],
+  [
+   "Can I export the transcript as subtitles?",
+   "Yes. Export SRT or WebVTT, with the start and end time of every line, or plain text and PDF."
+  ],
+  [
+   "Can I convert M4A to MP3 with Sayloud?",
+   "No. Sayloud exports recordings as M4A or WAV. iOS has no MP3 encoder, so the app does not offer MP3."
+  ],
+  [
+   "Is it free?",
+   "Sayloud STT is free to try, with an optional subscription for more."
+  ]
+ ]
+}

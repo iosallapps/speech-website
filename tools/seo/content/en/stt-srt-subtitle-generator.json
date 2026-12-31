@@ -1,0 +1,81 @@
+{
+ "title": "SRT subtitle generator for iPhone: captions from any recording",
+ "desc": "Generate SRT subtitles on your iPhone with Sayloud STT. Transcribe a video or recording on the device and export an SRT file with the timing of every line.",
+ "h1": "SRT subtitle generator for iPhone",
+ "lede": "An SRT file is plain text with a number, a start and end time and the words for each caption. Sayloud STT writes one for you from a video or an audio file, on your iPhone or iPad, ready to drop into a video editor or upload next to a video.",
+ "card": "Make an SRT caption file from a video or recording, on the device.",
+ "blocks": [
+  {
+   "type": "steps",
+   "h": "Make an SRT file",
+   "items": [
+    [
+     "Transcribe the video or recording",
+     "Tap <strong>Transcribe a file</strong> on the Transcribe tab and pick the video or the audio, or record live with <strong>Start transcription</strong>."
+    ],
+    [
+     "Correct the words",
+     "Subtitles are read on screen, so fix names and spelling in the editor first. Edits in the timed segments carry into the export."
+    ],
+    [
+     "Export the subtitles",
+     "Tap <strong>More</strong>, then <strong>Export</strong>, then <strong>Subtitles (SRT)</strong>. Save the file to Files or send it to your editing app."
+    ],
+    [
+     "Add it to your video",
+     "Import the SRT as a caption track in your editor, or upload it as subtitles next to your video on the platform you use."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "How Sayloud times the captions",
+   "p": [
+    "Each caption keeps the time it was spoken in the recording, written with hours, minutes, seconds and milliseconds, the way the SRT format expects. A long sentence is split at word boundaries into captions of at most two subtitle lines, and each caption ends before the next one starts, so players never stack two of them on screen.",
+    "When you have identified the speakers in a transcript, each caption where a new person starts talking begins with their name. That helps for interviews and podcasts, and you can remove the names in a text editor if you do not want them."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "SRT or WebVTT",
+   "p": [
+    "SRT is the format most video editors and upload forms accept. WebVTT is the format of web video players, with a header line and dots before the milliseconds. Sayloud exports both from the same transcript, so pick whichever your tool asks for."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "Captions that are easy to read",
+   "items": [
+    "Record clean audio. Captions inherit every misheard word, so a good microphone is worth more than editing time.",
+    "Check names and numbers in the editor before exporting.",
+    "For short vertical videos, short spoken sentences make short captions.",
+    "If you need captions in a language your device cannot recognise live, the file can still be transcribed with the on-device Whisper model."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Several videos at once",
+   "p": [
+    "In the list of transcripts you can select several and share them together as SRT files, or as one ZIP. That is handy when you caption a series of clips from the same shoot."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Is the SRT file standard?",
+   "Yes. It uses numbered cues with times like 00:01:02,500 and works in common editors and platforms."
+  ],
+  [
+   "Can I edit the subtitles?",
+   "Edit the transcript in Sayloud before you export, or open the SRT in any text editor afterwards."
+  ],
+  [
+   "Does Sayloud add the captions to the video?",
+   "No. It exports the caption file. Your editor or platform shows it with the video."
+  ],
+  [
+   "Is it free to try?",
+   "Yes. Sayloud STT is free to try, with an optional subscription."
+  ]
+ ]
+}

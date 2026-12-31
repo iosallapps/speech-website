@@ -1,0 +1,40 @@
+{
+ "title": "Teleprompter app alternatives for iPhone, compared honestly",
+ "desc": "How Sayloud Cue compares with PromptSmart, BIGVU and other iPhone teleprompter apps: voice scrolling, recording, mirroring, scripts and how each is paid for.",
+ "h1": "Teleprompter alternatives for iPhone",
+ "lede": "Teleprompter apps range from simple scrolling text to full video studios with captions and cloud editing. These pages compare Sayloud Cue with one app at a time, using what each developer states in its own App Store listing.",
+ "card": "Side by side comparisons with other iPhone teleprompter apps.",
+ "blocks": [
+  {
+   "type": "p",
+   "h": "How we compare",
+   "p": [
+    "Facts about other apps come from their listings and websites, checked on December 31, 2026, with sources on each page. If a listing does not say something, we leave it out. Facts about Sayloud Cue come from the app."
+   ]
+  },
+  {
+   "type": "children"
+  },
+  {
+   "type": "list",
+   "h": "What to look at",
+   "items": [
+    "Does the text follow your voice, or only scroll at a set speed?",
+    "Do you record in the app, or read from a separate device or a glass rig?",
+    "How do your scripts get in: typing and pasting, files, cloud drives?",
+    "Do you need captions, editing and posting in the same app, or only the prompter?",
+    "Do you prefer a one-time purchase or a subscription?"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which teleprompter follows my voice?",
+   "Sayloud Cue's voice follow and PromptSmart's VoiceTrack both move the text with speech."
+  ],
+  [
+   "Is Sayloud affiliated with these apps?",
+   "No."
+  ]
+ ]
+}

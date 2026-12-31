@@ -1,0 +1,81 @@
+{
+ "title": "Video to text on iPhone: transcribe MOV and MP4 videos",
+ "desc": "Transcribe the speech in a video on your iPhone or iPad with Sayloud STT. Pick a MOV, MP4 or M4V file or a video from Photos and export text, SRT or WebVTT.",
+ "h1": "Video to text on iPhone",
+ "lede": "A talk you filmed, a screen recording with narration, a clip someone sent you: the words are in the soundtrack. Sayloud STT takes the sound from a video and transcribes it on your iPhone or iPad, then exports plain text or timed subtitles.",
+ "card": "Get the words out of a MOV, MP4 or Photos video, with timed subtitles.",
+ "blocks": [
+  {
+   "type": "steps",
+   "h": "Transcribe a video",
+   "items": [
+    [
+     "Pick the video",
+     "On the Transcribe tab, tap <strong>Transcribe a video from Photos</strong> for a video in your library, or <strong>Transcribe an audio or video file</strong> for a MOV, MP4 or M4V file in the Files app. You can also share a video from another app to <strong>Sayloud STT</strong>."
+    ],
+    [
+     "Let Sayloud read the sound",
+     "The app takes the audio track from the video and transcribes it on the device, with a progress bar. Keep the app open while it works."
+    ],
+    [
+     "Review the transcript",
+     "The text opens in the editor as timed segments. Tap a segment to hear it and correct a word."
+    ],
+    [
+     "Export",
+     "Share the text or a PDF, or export <strong>Subtitles (SRT)</strong> or <strong>Subtitles (WebVTT)</strong> to add captions to the video in an editor."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Text for reading, subtitles for watching",
+   "p": [
+    "If you want to quote what was said, export <strong>Text in paragraphs</strong>: a new paragraph starts at every longer pause, and with speakers identified each paragraph begins with a name. If you want captions, export SRT or WebVTT. Every cue keeps the time it was spoken, and long sentences are split into cues of at most two subtitle lines.",
+    "The subtitle times come from the audio of the video you picked, so they line up when you import the file into a video editor, as long as you have not trimmed the start of the clip."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "What stays on your iPhone",
+   "p": [
+    "Sayloud reads only the video you pick: it asks for that one item, not your whole photo library. The sound is kept as an M4A beside the transcript so you can replay it, and the video itself is not copied into your transcripts. Nothing is uploaded for recognition."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "When video transcription works less well",
+   "items": [
+    "Music videos and clips with a loud soundtrack under the voice.",
+    "Footage filmed far from the speaker, where the camera microphone picks up the room more than the voice.",
+    "Several people talking over each other, as in a busy vlog or a group call recording.",
+    "Videos in a language your device cannot recognise and the Whisper model does not cover."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Making captions for your own videos",
+   "p": [
+    "For social videos, keep sentences short when you film and export SRT afterwards. Most editors and platforms accept an SRT file as a caption track, and WebVTT is the format web players use. If you are writing the script first, our teleprompter app Sayloud Cue can show it beside the lens while you record."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Which video formats work?",
+   "MOV, MP4 and M4V files, and videos from your Photos library. Any video with a sound track that iOS can open."
+  ],
+  [
+   "Does Sayloud burn captions into the video?",
+   "No. It exports SRT and WebVTT files that your video editor or platform adds as captions."
+  ],
+  [
+   "Is the video uploaded?",
+   "No. Sayloud transcribes the sound on your device."
+  ],
+  [
+   "Is it free to try?",
+   "Yes. Sayloud STT is free to try, with an optional subscription."
+  ]
+ ]
+}

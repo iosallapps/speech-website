@@ -1,0 +1,81 @@
+{
+ "title": "Scan text to speech: photograph a page and hear it read",
+ "desc": "Photograph a printed page, a letter or a handout and Sayloud TTS reads it aloud on your iPhone. Text recognition and natural voices on the device, no upload.",
+ "h1": "Scan text to speech on iPhone",
+ "lede": "Printed pages do not have a play button. With Sayloud TTS you scan a page with the camera, or pick a photo of one, and the app recognises the text and reads it aloud with a natural voice. The scan and the reading both happen on your iPhone or iPad.",
+ "card": "Point the camera at a page and listen to it.",
+ "blocks": [
+  {
+   "type": "steps",
+   "h": "Scan and listen",
+   "items": [
+    [
+     "Start a scan",
+     "In Sayloud TTS, choose to scan with the camera. Hold the iPhone over the page; the scanner finds the edges and takes the shot."
+    ],
+    [
+     "Add more pages",
+     "Scan the next pages of a letter or a chapter in the same session."
+    ],
+    [
+     "Or use a photo",
+     "Already photographed the page? Choose <strong>Choose a file</strong> and pick the photo. Images are read like a one-page scan."
+    ],
+    [
+     "Listen",
+     "Sayloud recognises the text and starts reading, highlighting each word. The scan is saved in your library."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "h": "What it is good for",
+   "p": [
+    "Mail and letters, school handouts, a page of a library book, menus, instructions, a printed article someone gave you. For people with low vision or dyslexia, scanning is often the quickest way from paper to listening, and the highlighted words help to follow along on screen."
+   ]
+  },
+  {
+   "type": "list",
+   "h": "For a clean scan",
+   "items": [
+    "Good light and a flat page matter most. Avoid shadows across the text.",
+    "Scan one page at a time from straight above.",
+    "Columns, tables and handwriting are harder to read in the right order; check the text in the reader.",
+    "Glossy paper reflects light: tilt the page slightly to avoid glare.",
+    "If a word is read oddly, check it in the reader: a smudge or a fold may have changed a letter."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Text recognition on the device",
+   "p": [
+    "Sayloud uses the iPhone's own text recognition, so the photo is not uploaded to read it. After the scan, the text is a document like any other: you can change the voice and the speed, add pronunciations and keep it in a folder."
+   ]
+  },
+  {
+   "type": "p",
+   "h": "Scanned PDFs",
+   "p": [
+    "A PDF made of page images has no text to read. If you still have the paper, scan it with Sayloud instead. If not, take screenshots of the pages and add them as photos."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Does scanning need an internet connection?",
+   "No. Text recognition and reading run on the device."
+  ],
+  [
+   "Can it read handwriting?",
+   "Neat handwriting sometimes works, but Sayloud is made for printed text."
+  ],
+  [
+   "Which languages can it read after a scan?",
+   "English, Spanish, French and Brazilian Portuguese with natural voices, and other languages with your device's built-in voices."
+  ],
+  [
+   "Is it free?",
+   "Sayloud TTS is free to try, with an optional subscription."
+  ]
+ ]
+}
